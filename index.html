@@ -693,10 +693,14 @@
 
     /* 已选连续包月商品下方增加自动续费说明 */
     .auto-renew-order-tip {
-      margin-top: 6px;
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: #f0f5ff;
+      border: 1px solid #d6e4ff;
+      border-radius: 6px;
       font-size: 12px;
-      color: #8f959e;
-      line-height: 1.5;
+      color: #1d39c4;
+      line-height: 1.6;
     }
 
     .order-extra-row {
@@ -3601,6 +3605,660 @@
       background: #f53f3f;
       color: #ffffff;
     }
+
+    /* ==================== 购买页：弹窗样式（复刻截图1 + 连续包月与自动续费说明） ==================== */
+    .layout-style-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: #4e5969;
+    }
+
+    #page-purchase-modal {
+      display: none;
+      min-height: calc(100vh - 106px);
+      background: rgba(15, 20, 30, 0.48);
+      padding: 24px 20px 48px;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .pmodal-dialog {
+      width: 960px;
+      max-width: 96vw;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.22);
+      overflow: hidden;
+      position: relative;
+      border: 1px solid #e5e6eb;
+    }
+
+    .pmodal-topbar {
+      height: 52px;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 65%, #eef2ff 100%);
+    }
+
+    .pmodal-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 18px;
+      font-weight: 800;
+      color: #1f2329;
+      letter-spacing: -0.5px;
+    }
+
+    .pmodal-logo-w {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-style: italic;
+      font-weight: 900;
+    }
+
+    .pmodal-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: #646a73;
+    }
+
+    .pmodal-top-actions a {
+      color: #646a73;
+    }
+
+    .pmodal-top-actions a:hover {
+      color: #3b5ff6;
+    }
+
+    .pmodal-close-btn {
+      font-size: 18px;
+      color: #8f959e;
+      cursor: pointer;
+      margin-left: 6px;
+      line-height: 1;
+    }
+
+    .pmodal-body {
+      padding: 8px 28px 24px;
+      position: relative;
+    }
+
+    .pmodal-heading {
+      font-size: 16px;
+      font-weight: 600;
+      color: #5438dc;
+    }
+
+    .pmodal-subhead {
+      font-size: 12px;
+      color: #8f959e;
+      margin-top: 4px;
+      margin-bottom: 16px;
+    }
+
+    .pmodal-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .pmodal-card {
+      border: 1px solid #e5e6eb;
+      border-radius: 10px;
+      background: #ffffff;
+      cursor: pointer;
+      overflow: hidden;
+      transition: all 0.15s ease;
+    }
+
+    .pmodal-card.active {
+      border: 1.5px solid #1f2329;
+      box-shadow: 0 4px 12px rgba(31, 35, 41, 0.08);
+    }
+
+    .pmodal-card-head {
+      padding: 16px 18px 12px;
+      background: #ffffff;
+      border-bottom: 1px dashed #e5e6eb;
+    }
+
+    .pmodal-card.active .pmodal-card-head {
+      background: #f5f6fa;
+    }
+
+    .pmodal-card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1f2329;
+    }
+
+    .pmodal-card-points {
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #4f46e5;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .pmodal-card-list {
+      list-style: none;
+      padding: 12px 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 12px;
+      color: #4e5969;
+    }
+
+    .pmodal-card-list li::before {
+      content: "• ";
+      color: #646a73;
+      font-weight: bold;
+    }
+
+    .pmodal-controls-box {
+      margin-top: 16px;
+      background: #f7f8fa;
+      border-radius: 8px;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .pmodal-ctrl-block {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pmodal-ctrl-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: #1f2329;
+    }
+
+    .pmodal-promo-tag {
+      display: inline-block;
+      margin-top: 4px;
+      background: #fff1f0;
+      color: #f04134;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      width: fit-content;
+    }
+
+    .pmodal-dur-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .pmodal-dur-btn-wrap {
+      position: relative;
+      display: inline-flex;
+    }
+
+    .pmodal-dur-btn {
+      min-width: 158px;
+      height: 44px;
+      padding: 0 14px;
+      border: 1px solid #dcdfe6;
+      border-radius: 8px;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      position: relative;
+      font-size: 13px;
+      color: #1f2329;
+      transition: all 0.15s ease;
+    }
+
+    .pmodal-dur-btn.active {
+      border: 1.5px solid #1f2329;
+      background: #ffffff;
+      font-weight: 600;
+    }
+
+    .pmodal-dur-btn.disabled {
+      border: 1px solid #e5e6eb;
+      background: #f2f3f5;
+      color: #c9cdd4;
+      cursor: not-allowed;
+    }
+
+    .pmodal-dur-btn.disabled .pmodal-dur-price {
+      color: #c9cdd4;
+    }
+
+    .pmodal-dur-btn-wrap.show-tooltip:hover .duration-tooltip {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .pmodal-dur-badge-top {
+      position: absolute;
+      top: -10px;
+      right: 8px;
+      background: linear-gradient(90deg, #ffba5a 0%, #ffa033 100%);
+      color: #613400;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 4px 4px 4px 0;
+      line-height: 15px;
+      white-space: nowrap;
+    }
+
+    .pmodal-dur-badge-top.sub-badge {
+      background: linear-gradient(90deg, #4b6ef6 0%, #305ef5 100%);
+      color: #ffffff;
+    }
+
+    .pmodal-dur-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .pmodal-dur-save {
+      background: #f04134;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 500;
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    .pmodal-dur-price {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1f2329;
+    }
+
+    .pmodal-validity {
+      font-size: 12px;
+      color: #8f959e;
+      margin-top: 2px;
+    }
+
+    .pmodal-auto-renew-box {
+      margin-top: 4px;
+      padding: 10px 12px;
+      background: #eef4ff;
+      border: 1px solid #bedaff;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #1d39c4;
+      line-height: 1.6;
+    }
+
+    .pmodal-phone-fab {
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #1677ff;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      box-shadow: 0 4px 12px rgba(22, 119, 255, 0.35);
+      cursor: pointer;
+    }
+
+    .pmodal-footer {
+      border-top: 1px solid #f0f1f5;
+      padding: 14px 28px;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .pmodal-footer-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .pmodal-submit-btn {
+      height: 42px;
+      padding: 0 56px;
+      background: #1f2329;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pmodal-submit-btn:hover {
+      background: #333842;
+    }
+
+    .pmodal-price-summary {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .pmodal-payable-line {
+      font-size: 13px;
+      color: #1f2329;
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .pmodal-payable-num {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1f2329;
+    }
+
+    /* ==================== 更换扣款人扫码签约弹窗 ==================== */
+    .payer-qr-box {
+      margin-top: 14px;
+      padding: 18px;
+      background: #f7f9fc;
+      border: 1px solid #e5e9f2;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .payer-qr-frame {
+      width: 144px;
+      height: 144px;
+      background: #ffffff;
+      border: 1px solid #dcdfe6;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .payer-qr-center {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      background: #1677ff;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 6px;
+      border: 2px solid #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ==================== 系统后台：代客解约 & 线上订单（复刻截图1-5） ==================== */
+    .sys-proxy-panel {
+      margin-top: 18px;
+      border: 1px solid #e8e8e8;
+      border-radius: 4px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .sys-proxy-header {
+      padding: 12px 18px;
+      background: #fafafa;
+      border-bottom: 1px solid #f0f0f0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .sys-proxy-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1f2329;
+    }
+
+    .sys-proxy-body {
+      padding: 16px 18px 20px;
+    }
+
+    .sys-proxy-scope-tabs {
+      display: inline-flex;
+      border: 1px solid #d9d9d9;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .sys-proxy-scope-btn {
+      height: 28px;
+      padding: 0 14px;
+      border: none;
+      border-right: 1px solid #d9d9d9;
+      background: #ffffff;
+      font-size: 12px;
+      color: #595959;
+      cursor: pointer;
+    }
+
+    .sys-proxy-scope-btn:last-child {
+      border-right: none;
+    }
+
+    .sys-proxy-scope-btn.active {
+      background: #e6f7ff;
+      color: #1890ff;
+      font-weight: 600;
+    }
+
+    .sys-status-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .sys-status-pill.active {
+      background: #e8ffea;
+      color: #009a29;
+      border: 1px solid #aff0b5;
+    }
+
+    .sys-status-pill.canceled {
+      background: #f2f3f5;
+      color: #86909c;
+      border: 1px solid #e5e6eb;
+    }
+
+    /* 线上订单 - 新增订单表单（复刻截图2） */
+    .sys-order-section {
+      margin-top: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .sys-order-section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #262626;
+      margin-bottom: 14px;
+    }
+
+    .sys-order-form-grid3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(220px, 1fr));
+      gap: 14px 28px;
+      align-items: center;
+    }
+
+    .sys-order-field {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: #595959;
+    }
+
+    .sys-order-field-label {
+      width: 100px;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .sys-order-content-box {
+      border: 1px solid #e8e8e8;
+      border-radius: 4px;
+      display: flex;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .sys-order-content-left {
+      width: 96px;
+      flex-shrink: 0;
+      background: #fafafa;
+      border-right: 1px solid #e8e8e8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #595959;
+    }
+
+    .sys-order-content-right {
+      flex: 1;
+      padding: 18px 22px;
+    }
+
+    .sys-order-totals-bar {
+      border: 1px solid #e8e8e8;
+      border-top: none;
+      background: #ffffff;
+      padding: 10px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      font-size: 12px;
+      color: #595959;
+    }
+
+    /* 线上订单 - 退订弹窗（复刻截图5） */
+    .sys-refund-group-bar {
+      margin-top: 10px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: #262626;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .sys-refund-table-wrap {
+      border: 1px solid #f0f0f0;
+      border-radius: 4px;
+      max-height: 260px;
+      overflow: auto;
+    }
+
+    .sys-refund-input-addon {
+      display: inline-flex;
+      align-items: center;
+      height: 28px;
+    }
+
+    .sys-refund-input-addon input {
+      width: 78px;
+      height: 28px;
+      border: 1px solid #d9d9d9;
+      border-right: none;
+      border-radius: 3px 0 0 3px;
+      padding: 0 6px;
+      font-size: 12px;
+      outline: none;
+    }
+
+    .sys-refund-input-addon span {
+      height: 28px;
+      padding: 0 8px;
+      background: #fafafa;
+      border: 1px solid #d9d9d9;
+      border-radius: 0 3px 3px 0;
+      font-size: 12px;
+      color: #8c8c8c;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* 双端通知结果弹窗（原付款人 & 现付款人） */
+    .dual-notify-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .dual-notify-card {
+      border: 1px solid #e5e8ef;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fafbfc;
+    }
+
+    .dual-notify-head {
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .dual-notify-head.old {
+      background: #fff2f0;
+      color: #cf1322;
+      border-bottom: 1px solid #ffccc7;
+    }
+
+    .dual-notify-head.new {
+      background: #e6f4ff;
+      color: #0958d9;
+      border-bottom: 1px solid #bae0ff;
+    }
+
+    .dual-notify-body {
+      padding: 12px 14px;
+      font-size: 12px;
+      color: #4e5969;
+      line-height: 1.7;
+    }
   </style>
 </head>
 <body>
@@ -3617,17 +4275,26 @@
       <button type="button" class="demo-console-tab active" id="console-tab-purchase" onclick="switchConsoleView('purchase')">购买页</button>
       <button type="button" class="demo-console-tab" id="console-tab-admin" onclick="switchConsoleView('admin')">管理后台</button>
       <button type="button" class="demo-console-tab" id="console-tab-sys" onclick="switchConsoleView('sys')">系统后台</button>
-      <button type="button" class="demo-console-tab" id="console-tab-notify" onclick="switchConsoleView('notify')">用户通知</button>
+      <button type="button" class="demo-console-tab" id="console-tab-notify" onclick="switchConsoleView('notify')">用户通知<span id="notify-tab-badge" style="display:none;margin-left:5px;background:#ff4d4f;color:#ffffff;border-radius:10px;padding:0 6px;font-size:10px;font-weight:700;line-height:16px;">0</span></button>
       <button type="button" class="demo-console-tab" id="console-tab-member" onclick="switchConsoleView('member')">成员订单中心</button>
     </div>
     <div class="demo-console-right">支持在「购买页 / 管理后台 / 系统后台 / 用户通知 / 成员订单中心」间完整闭环体验</div>
   </div>
 
-  <!-- 购买页场景切换栏：新购场景 / 变更签约 -->
+  <!-- 购买页场景切换栏：新购场景 / 变更签约 + 样式切换（正常样式 / 弹窗样式） -->
   <div class="purchase-scenario-bar" id="purchase-scenario-bar">
-    <div class="scenario-pills">
-      <button type="button" class="scenario-pill-btn active" id="scenario-tab-new" onclick="switchPurchaseScenario('new')">新购场景</button>
-      <button type="button" class="scenario-pill-btn" id="scenario-tab-upgrade" onclick="switchPurchaseScenario('upgrade')">变更签约（套餐A → 套餐B 升级重签）</button>
+    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+      <div class="scenario-pills">
+        <button type="button" class="scenario-pill-btn active" id="scenario-tab-new" onclick="switchPurchaseScenario('new')">新购场景</button>
+        <button type="button" class="scenario-pill-btn" id="scenario-tab-upgrade" onclick="switchPurchaseScenario('upgrade')">变更签约（套餐A → 套餐B 升级重签）</button>
+      </div>
+      <div class="layout-style-switcher">
+        <span>页面样式：</span>
+        <div class="scenario-pills">
+          <button type="button" class="scenario-pill-btn active" id="layout-tab-normal" onclick="switchPurchaseLayout('normal')">正常样式</button>
+          <button type="button" class="scenario-pill-btn" id="layout-tab-modal" onclick="switchPurchaseLayout('modal')">弹窗样式</button>
+        </div>
+      </div>
     </div>
     <div style="font-size:12px;color:#646a73;" id="purchase-scenario-hint">
       当前演示：新购连续包月 AI 额度包流程
@@ -3841,7 +4508,8 @@
             </div>
             <div class="order-item-sub" id="summary-quota-sub">1套 × 连续包月</div>
             <div class="auto-renew-order-tip" id="auto-renew-order-tip">
-              *自动续费下次扣款时间:<span id="next-deduct-date">2026/11/20</span> 金额￥<span id="next-deduct-amount">833</span>元
+              <div><strong>自动续费说明：</strong>下次扣款时间 <span id="next-deduct-date">2026/11/20</span>，扣款金额 ￥<span id="next-deduct-amount">816.67</span> 元</div>
+              <div>扣款前X日提醒，随时可关。</div>
             </div>
             <div class="upgrade-summary-box" id="upgrade-summary-box">
               <div><strong>变更签约明细：</strong></div>
@@ -3897,6 +4565,154 @@
           <span class="custom-checkbox checked" id="agree-renew-checkbox" onclick="toggleCheckbox('agree-renew-checkbox')"></span>
           <span onclick="toggleCheckbox('agree-renew-checkbox')" style="cursor:pointer;">我已阅读并同意</span>
           <a href="javascript:void(0)" onclick="openAgreementModal(event)" id="agree-renew-link-text">《自动续费协议》</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 页面 1B：额度包购买页（弹窗样式，复刻截图1 + 连续包月与自动续费说明） ==================== -->
+  <div id="page-purchase-modal">
+    <div class="pmodal-dialog">
+      <!-- 顶部栏 -->
+      <div class="pmodal-topbar">
+        <div class="pmodal-logo">
+          <span class="pmodal-logo-w">W</span><span>365</span>
+        </div>
+        <div class="pmodal-top-actions">
+          <a href="javascript:void(0)" onclick="showToast('已下载合同模板（含连续订阅条款）')">下载合同</a>
+          <span style="color:#dcdfe6;">|</span>
+          <a href="javascript:void(0)" onclick="showToast('请在完成支付后前往管理后台下载发票')">下载发票</a>
+          <span style="color:#dcdfe6;">|</span>
+          <a href="javascript:void(0)" onclick="showToast('已下载报价单 PDF')">下载报价单</a>
+          <span class="pmodal-close-btn" title="关闭弹窗，返回正常样式" onclick="switchPurchaseLayout('normal')">×</span>
+        </div>
+      </div>
+
+      <!-- 主内容区 -->
+      <div class="pmodal-body">
+        <div class="pmodal-heading">AI额度包·全企业共享</div>
+        <div class="pmodal-subhead">免费企业最多支持50人共享,更多席位或其他WPS365付费权益请按需购买套餐</div>
+
+        <!-- 三栏额度包卡片 -->
+        <div class="pmodal-cards-grid">
+          <div class="pmodal-card active" id="pmodal-card-starter" onclick="selectModalQuotaPack('starter')">
+            <div class="pmodal-card-head">
+              <div class="pmodal-card-title">AI 团队智点启航包</div>
+              <div class="pmodal-card-points">✦ 5000智点/月，全员共享</div>
+            </div>
+            <ul class="pmodal-card-list">
+              <li>WPS Comate 智能办公助手</li>
+              <li>企业智能体、Skill及专家</li>
+              <li>企业连接能力：连接器、API Hub</li>
+              <li>企业空间1T、基础开放API 10万次/月</li>
+            </ul>
+          </div>
+
+          <div class="pmodal-card" id="pmodal-card-basic" onclick="selectModalQuotaPack('basic')">
+            <div class="pmodal-card-head">
+              <div class="pmodal-card-title">AI 智点基础包</div>
+              <div class="pmodal-card-points">✦ 48万智点/年，全员共享</div>
+            </div>
+            <ul class="pmodal-card-list">
+              <li>WPS Comate 智能办公助手</li>
+              <li>企业智能体、Skill及专家</li>
+              <li>企业连接能力：连接器、API Hub</li>
+              <li>企业空间2T、基础开放API 20万次/月</li>
+            </ul>
+          </div>
+
+          <div class="pmodal-card" id="pmodal-card-pro" onclick="selectModalQuotaPack('pro')">
+            <div class="pmodal-card-head">
+              <div class="pmodal-card-title">AI 智点高级包</div>
+              <div class="pmodal-card-points">✦ 480万智点/年，全员共享</div>
+            </div>
+            <ul class="pmodal-card-list">
+              <li>WPS Comate 智能办公助手</li>
+              <li>企业智能体、Skill及专家</li>
+              <li>企业连接能力：连接器、API Hub</li>
+              <li>企业空间2T、基础开放API 20万次/月</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 购买套数 & 购买时长灰底框 -->
+        <div class="pmodal-controls-box">
+          <div class="pmodal-ctrl-block">
+            <div class="pmodal-ctrl-label">购买套数</div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <div class="stepper">
+                <button class="stepper-btn" type="button" onclick="changeQuotaSets(-1)">-</button>
+                <input class="stepper-input" id="pmodal-sets-input" type="text" value="1" readonly />
+                <button class="stepper-btn" type="button" onclick="changeQuotaSets(1)">+</button>
+              </div>
+              <span class="help-icon" title="按套数叠加企业共享AI智点额度">i</span>
+            </div>
+            <div class="pmodal-promo-tag">【双11特惠】再买2套，低至85折</div>
+          </div>
+
+          <div class="pmodal-ctrl-block">
+            <div class="pmodal-ctrl-label">购买时长</div>
+            <div class="pmodal-dur-row">
+              <!-- 新增：连续包月选项 -->
+              <div class="pmodal-dur-btn-wrap" id="pmodal-dur-continuous-wrap">
+                <button type="button" class="pmodal-dur-btn active" id="pmodal-dur-continuous" onclick="selectModalQuotaDuration('continuous')">
+                  <span class="pmodal-dur-badge-top sub-badge" id="pmodal-cont-badge">自动续费</span>
+                  <span class="pmodal-dur-left">
+                    <span>连续包月</span>
+                  </span>
+                  <span class="pmodal-dur-price" id="pmodal-price-continuous">¥140</span>
+                </button>
+                <div class="duration-tooltip" id="pmodal-dur-tooltip">订单金额超过2000元，无法选择自动续费，可选择单次采购</div>
+              </div>
+
+              <!-- 1个月 -->
+              <button type="button" class="pmodal-dur-btn" id="pmodal-dur-month" onclick="selectModalQuotaDuration('month')">
+                <span class="pmodal-dur-badge-top" id="pmodal-month-gift">赠 5000 智点</span>
+                <span class="pmodal-dur-left">
+                  <span>1个月</span>
+                </span>
+                <span class="pmodal-dur-price" id="pmodal-price-month">¥168</span>
+              </button>
+
+              <!-- 1年 -->
+              <button type="button" class="pmodal-dur-btn" id="pmodal-dur-year" onclick="selectModalQuotaDuration('year')">
+                <span class="pmodal-dur-badge-top" id="pmodal-year-gift">赠 60000 智点</span>
+                <span class="pmodal-dur-left">
+                  <span>1年</span>
+                  <span class="pmodal-dur-save">省16.6%</span>
+                </span>
+                <span class="pmodal-dur-price" id="pmodal-price-year">¥1,680</span>
+              </button>
+            </div>
+            <div class="pmodal-validity" id="pmodal-validity-text">自动续期（每1个月自动扣款，本期有效期至2026年12月30日）</div>
+
+            <!-- 补全：弹窗样式下的自动续费说明 -->
+            <div class="pmodal-auto-renew-box" id="pmodal-auto-renew-box">
+              <strong>自动续费说明：</strong>本次购买后按月自动续费，下次扣款时间 <span id="pmodal-next-deduct-date">2026/11/20</span>，扣款金额 ￥<span id="pmodal-next-deduct-amount">140.00</span> 元，<strong>扣款前X日提醒，随时可关。</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧悬浮咨询电话 -->
+        <div class="pmodal-phone-fab" title="电话咨询企业顾问" onclick="showToast('企业专属咨询热线：400-677-5005')">📞</div>
+      </div>
+
+      <!-- 底部提交栏 -->
+      <div class="pmodal-footer">
+        <div class="pmodal-footer-left">
+          <button type="button" class="pmodal-submit-btn" onclick="goToPaymentPage()">提交订单</button>
+          <div class="pmodal-price-summary">
+            <div class="pmodal-payable-line">
+              <span>应付：</span>
+              <span class="pmodal-payable-num">¥<span id="pmodal-total-price">140.00</span></span>
+            </div>
+            <a class="price-detail-link" href="javascript:void(0)" onclick="openPriceDetailDrawer()">价格明细 ⌄</a>
+          </div>
+        </div>
+        <div class="agreement-row" id="pmodal-agreement-row" style="margin-top:0;">
+          <span class="custom-checkbox checked" id="pmodal-agree-checkbox" onclick="toggleCheckbox('pmodal-agree-checkbox')"></span>
+          <span onclick="toggleCheckbox('pmodal-agree-checkbox')" style="cursor:pointer;">我已阅读并同意</span>
+          <a href="javascript:void(0)" onclick="openAgreementModal(event)">《自动续费协议》</a>
         </div>
       </div>
     </div>
@@ -4532,12 +5348,20 @@
     <!-- 主体：左侧导航菜单 + 右侧内容卡片 -->
     <div class="sys-body">
       <aside class="sys-sidebar">
-        <div class="sys-nav-parent" onclick="showToast('当前演示重点为「运营管理」下的企业信息、套餐配置与连续订阅设置')">
+        <div class="sys-nav-parent" onclick="showToast('当前演示重点为「线上订单」「企业信息」「套餐配置」与「连续订阅设置」')">
           <span>🧩 CRM</span>
         </div>
-        <div class="sys-nav-parent" onclick="showToast('当前演示重点为「运营管理」下的企业信息、套餐配置与连续订阅设置')">
+        <div class="sys-nav-parent" onclick="toggleSysOrderGroup()">
           <span>📋 订单管理<span style="color:#ff4d4f;">*</span></span>
-          <span style="font-size:11px;color:#8c8c8c;">▾</span>
+          <span style="font-size:11px;color:#8c8c8c;" id="sys-order-arrow">^</span>
+        </div>
+        <div id="sys-order-nav-group">
+          <div class="sys-nav-item" id="sys-nav-online-order" onclick="switchSysSubPage('onlineOrder')">线上订单</div>
+          <div class="sys-nav-item" onclick="showToast('当前演示重点为「线上订单」「企业信息」「套餐配置」与「连续订阅设置」')">汇款支付审批</div>
+          <div class="sys-nav-item" onclick="showToast('当前演示重点为「线上订单」「企业信息」「套餐配置」与「连续订阅设置」')">线下订单</div>
+          <div class="sys-nav-item" onclick="showToast('当前演示重点为「线上订单」「企业信息」「套餐配置」与「连续订阅设置」')">兑换码管理</div>
+          <div class="sys-nav-item" onclick="showToast('当前演示重点为「线上订单」「企业信息」「套餐配置」与「连续订阅设置」')">叠加包订单</div>
+          <div class="sys-nav-item" onclick="showToast('当前演示重点为「线上订单」「企业信息」「套餐配置」与「连续订阅设置」')">发票申请管理</div>
         </div>
         <div class="sys-nav-parent">
           <span>📊 运营管理<span style="color:#ff4d4f;">*</span></span>
@@ -4564,7 +5388,7 @@
 
       <main class="sys-main">
         <div class="sys-card">
-          <!-- 子视图 1：连续订阅设置（去掉搜索栏和表格） -->
+          <!-- 子视图 1：连续订阅设置（全局扣款上限 + 代客解约入口） -->
           <div id="sys-subview-sub">
             <div class="sys-title-row">
               <span class="sys-page-title">连续订阅设置</span>
@@ -4589,6 +5413,360 @@
                 <button type="button" class="sys-btn-clear" style="border-color:#91caff;color:#1890ff;" onclick="quickTestOverLimitOnPurchase()">
                   ⚡ 一键模拟超限并跳转购买页预览
                 </button>
+              </div>
+            </div>
+
+            <!-- 需求 4：代客解约入口（支持指定企业或指定企业成员解除自动续费协议） -->
+            <div class="sys-proxy-panel">
+              <div class="sys-proxy-header">
+                <div>
+                  <div class="sys-proxy-title">🔓 代客解约管理（客诉应急解除连续包月协议）</div>
+                  <div style="font-size:12px;color:#8c8c8c;margin-top:2px;">
+                    支持为指定企业或指定企业成员调用支付平台（支付宝）解约接口，解除连续包月协议并同步更新产品内与平台方续约状态
+                  </div>
+                </div>
+                <div class="sys-proxy-scope-tabs">
+                  <button type="button" class="sys-proxy-scope-btn active" id="proxy-scope-all" onclick="switchProxyCancelScope('all')">全部协议</button>
+                  <button type="button" class="sys-proxy-scope-btn" id="proxy-scope-enterprise" onclick="switchProxyCancelScope('enterprise')">指定企业</button>
+                  <button type="button" class="sys-proxy-scope-btn" id="proxy-scope-member" onclick="switchProxyCancelScope('member')">指定企业成员</button>
+                </div>
+              </div>
+
+              <div class="sys-proxy-body">
+                <div class="sys-filter-box" style="margin-top:0;">
+                  <div class="sys-filter-grid">
+                    <div class="sys-filter-item">
+                      <span class="sys-filter-label" style="width:84px;">查询主体：</span>
+                      <input type="text" class="sys-filter-control" id="proxy-cancel-kw" placeholder="输入企业名称/ID 或 成员姓名/手机号/协议号" oninput="renderProxyCancelTable()" />
+                    </div>
+                    <div class="sys-filter-item">
+                      <span class="sys-filter-label" style="width:84px;">协议状态：</span>
+                      <select class="sys-filter-control" id="proxy-cancel-status-filter" onchange="renderProxyCancelTable()">
+                        <option value="all">全部</option>
+                        <option value="active">签约生效中</option>
+                        <option value="canceled">已解约</option>
+                      </select>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;">
+                      <button type="button" class="sys-btn-query" onclick="renderProxyCancelTable()">查询</button>
+                      <button type="button" class="sys-btn-clear" onclick="resetProxyCancelFilter()">清空</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sys-result-count">共 <span id="proxy-cancel-count">4</span> 条连续订阅签约记录</div>
+
+                <table class="sys-table">
+                  <thead>
+                    <tr>
+                      <th>协议编号</th>
+                      <th>主体类型</th>
+                      <th>企业 / 成员信息</th>
+                      <th>连续订阅商品</th>
+                      <th>支付渠道与扣款账号</th>
+                      <th>每期金额</th>
+                      <th>产品内续约状态</th>
+                      <th>平台方(支付宝)协议状态</th>
+                      <th>操作</th>
+                    </tr>
+                  </thead>
+                  <tbody id="sys-proxy-cancel-tbody">
+                    <!-- 由 JS 渲染 -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- 子视图 1B（新增）：订单管理 > 线上订单（复刻截图1-5 + 融入连续包月下单与退订流程） -->
+          <div id="sys-subview-online-order" style="display:none;">
+            <!-- 1B-1：线上订单列表视图（复刻截图1 & 截图4） -->
+            <div id="sys-online-order-list-view">
+              <div class="sys-title-row">
+                <span class="sys-page-title">线上订单</span>
+                <button type="button" class="sys-top-btn" onclick="openSysOnlineOrderCreate()">新增订单</button>
+                <button type="button" class="sys-top-btn" onclick="showToast('当前演示重点为「新增订单」与「订单退订」中的连续包月适配')">操作审批工单</button>
+              </div>
+
+              <!-- 4×3 筛选区（复刻截图1） -->
+              <div class="sys-filter-box">
+                <div class="sys-filter-grid" style="grid-template-columns: repeat(4, minmax(180px, 1fr));gap:10px 16px;">
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">关键字：</span>
+                    <input type="text" class="sys-filter-control" id="online-order-kw" placeholder="请输入订单编号、企业ID/名称" oninput="renderSysOnlineOrdersTable()" />
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">订购内容：</span>
+                    <select class="sys-filter-control" id="online-order-content-filter" onchange="renderSysOnlineOrdersTable()">
+                      <option value="all">全部</option>
+                      <option value="权益包">权益包</option>
+                      <option value="套餐">套餐</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">订单类型：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                      <option>新购</option>
+                      <option>续费(续期+增购)</option>
+                      <option>仅新购</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">业绩类型：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                      <option>新购</option>
+                      <option>续费(增购)</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">购买类型：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                      <option>企业购买</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">商品类型：</span>
+                    <select class="sys-filter-control" id="online-order-sub-filter" onchange="renderSysOnlineOrdersTable()">
+                      <option value="all">全部</option>
+                      <option value="continuous">仅连续包月商品</option>
+                      <option value="normal">普通商品</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">支付方式：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                      <option>支付宝</option>
+                      <option>支付宝（商家扣款）</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">付费来源：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">业绩归属小组：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">状态：</span>
+                    <select class="sys-filter-control">
+                      <option>全部</option>
+                      <option>已支付</option>
+                    </select>
+                  </div>
+                  <div class="sys-filter-item">
+                    <span class="sys-filter-label" style="width:78px;">支付时间：</span>
+                    <input type="text" class="sys-filter-control" value="2026-11-20 ~ 2026-11-29" readonly />
+                  </div>
+                </div>
+                <div class="sys-filter-btns" style="padding-left:88px;">
+                  <button type="button" class="sys-btn-query" onclick="renderSysOnlineOrdersTable()">查询</button>
+                  <button type="button" class="sys-btn-clear" onclick="resetSysOnlineOrderFilter()">清空</button>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:14px;margin-bottom:10px;">
+                <div class="sys-result-count" style="margin:0;">共 <span id="sys-online-order-count">8</span> 条结果</div>
+                <a href="javascript:void(0)" style="font-size:12px;color:#1890ff;" onclick="showToast('已导出线上订单报表')">📋 导出</a>
+              </div>
+
+              <table class="sys-table">
+                <thead>
+                  <tr>
+                    <th>订单编号</th>
+                    <th>企业ID</th>
+                    <th>企业名称</th>
+                    <th>订购内容</th>
+                    <th>权益包类型</th>
+                    <th>订单类型</th>
+                    <th>业绩类型</th>
+                    <th>购买类型</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody id="sys-online-orders-tbody">
+                  <!-- 由 JS 渲染 -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- 1B-2：新增线上订单页面（复刻截图2 + 连续包月购买时长/生效时间动态联动） -->
+            <div id="sys-online-order-create-view" style="display:none;">
+              <div class="sys-edit-subbar" style="padding-top:0;border-bottom:1px solid #f0f0f0;">
+                <a href="javascript:void(0)" class="sys-edit-back" onclick="closeSysOnlineOrderCreate()">&lt; 返回</a>
+                <span style="color:#d9d9d9;">|</span>
+                <span style="font-weight:600;color:#262626;">新增线上订单</span>
+              </div>
+
+              <!-- 订购企业 -->
+              <div class="sys-order-section">
+                <div class="sys-order-section-title">订购企业</div>
+                <div class="sys-order-form-grid3">
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 企业名称：</span>
+                    <select class="sys-edit-control" id="online-create-ent-select" onchange="onOnlineOrderEntChange()">
+                      <option value="金小猿的企业">金小猿的企业</option>
+                      <option value="香香的测试企业">香香的测试企业</option>
+                      <option value="测试分配">测试分配</option>
+                    </select>
+                  </div>
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 企业ID：</span>
+                    <input type="text" class="sys-edit-control" id="online-create-ent-id" value="687279086" disabled />
+                  </div>
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 当前套餐：</span>
+                    <input type="text" class="sys-edit-control" id="online-create-ent-plan" value="WPS 365 体验版" disabled />
+                  </div>
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 联系人：</span>
+                    <input type="text" class="sys-edit-control" id="online-create-contact" value="金小猿" disabled />
+                  </div>
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 联系电话：</span>
+                    <input type="text" class="sys-edit-control" id="online-create-phone" value="13241839861" disabled />
+                  </div>
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label">联系邮箱：</span>
+                    <input type="text" class="sys-edit-control" id="online-create-email" placeholder="请输入" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- 折算订单支付 -->
+              <div class="sys-order-section">
+                <div class="sys-order-section-title">折算订单支付</div>
+                <div class="sys-order-field" style="padding-left:28px;">
+                  <span>折算订单：</span>
+                  <input type="checkbox" id="online-create-convert-cb" />
+                </div>
+              </div>
+
+              <!-- 订购内容 -->
+              <div class="sys-order-section" style="border-bottom:none;padding-bottom:8px;">
+                <div class="sys-order-section-title">订购内容</div>
+                <div class="sys-order-content-box">
+                  <div class="sys-order-content-left">内容1</div>
+                  <div class="sys-order-content-right">
+                    <div class="sys-order-form-grid3">
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label">订购内容：</span>
+                        <select class="sys-edit-control" id="online-create-content-type">
+                          <option value="权益包">权益包</option>
+                          <option value="套餐">套餐</option>
+                        </select>
+                      </div>
+                      <div></div>
+                      <div></div>
+
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 套餐类型：</span>
+                        <select class="sys-edit-control" id="online-create-pack-select" onchange="recalcOnlineCreateOrder()">
+                          <option value="WPS 365 AI智点基础包1">WPS 365 AI智点基础包1</option>
+                          <option value="WPS 365 AI智点高级包">WPS 365 AI智点高级包</option>
+                          <option value="WPS 365 商业旗舰版">WPS 365 商业旗舰版</option>
+                        </select>
+                      </div>
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label">订单类型：</span>
+                        <select class="sys-edit-control" id="online-create-ordertype">
+                          <option value="新购">新购</option>
+                          <option value="续费">续费</option>
+                        </select>
+                      </div>
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label">自定义生效时间：</span>
+                        <select class="sys-edit-control" id="online-create-custom-time" onchange="recalcOnlineCreateOrder()">
+                          <option value="否">否</option>
+                          <option value="是">是</option>
+                        </select>
+                      </div>
+
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 套餐单价：</span>
+                        <div class="sys-edit-unit-group">
+                          <input type="text" id="online-create-unit-price" value="816.67" disabled style="background:#f5f5f5;color:#8c8c8c;" />
+                          <span class="sys-edit-unit-addon" id="online-create-unit-addon">元/月</span>
+                        </div>
+                      </div>
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label">购买时长：</span>
+                        <div style="flex:1;display:flex;align-items:center;gap:6px;">
+                          <input type="number" class="sys-edit-control" id="online-create-dur-num" value="1" min="1" oninput="recalcOnlineCreateOrder()" style="width:76px;flex:none;" />
+                          <select class="sys-edit-control" id="online-create-dur-unit" onchange="recalcOnlineCreateOrder()">
+                            <option value="continuous">连续包月</option>
+                            <option value="month">个月</option>
+                            <option value="year">年</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 生效时间：</span>
+                        <input type="text" class="sys-edit-control" id="online-create-effect-time" value="签约支付后立即生效（按月自动续期）" disabled style="background:#f0f7ff;color:#1890ff;border-color:#bae0ff;font-size:11px;" />
+                      </div>
+
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 购买套数：</span>
+                        <div class="stepper" style="height:30px;">
+                          <button class="stepper-btn" type="button" style="height:28px;" onclick="changeOnlineCreateSets(-1)">-</button>
+                          <input class="stepper-input" id="online-create-sets" type="text" value="1" style="height:28px;" readonly />
+                          <button class="stepper-btn" type="button" style="height:28px;" onclick="changeOnlineCreateSets(1)">+</button>
+                        </div>
+                      </div>
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 应付金额：</span>
+                        <div class="sys-edit-unit-group">
+                          <input type="number" id="online-create-payable" value="816.67" step="0.01" oninput="syncOnlineCreateTotals()" />
+                          <span class="sys-edit-unit-addon">元</span>
+                        </div>
+                      </div>
+                      <div class="sys-order-field">
+                        <span class="sys-order-field-label"><span class="sys-edit-req">*</span> 实收金额：</span>
+                        <div class="sys-edit-unit-group">
+                          <input type="number" id="online-create-actual" value="816.67" step="0.01" oninput="syncOnlineCreateTotals()" />
+                          <span class="sys-edit-unit-addon">元</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div id="online-create-continuous-tip" style="margin-top:12px;padding:8px 12px;background:#f0f7ff;border:1px solid #bae0ff;border-radius:4px;font-size:12px;color:#0958d9;">
+                      💡 当前已选「连续包月」：按月自动扣款续期，无需人工选定截止日期；提交生成支付链接后，需由企业用户自行打开链接并扫码完成连续扣款签约（不支持代客上传凭证）。
+                    </div>
+                  </div>
+                </div>
+                <div class="sys-order-totals-bar">
+                  <div>应付总金额：<strong id="online-create-total-payable" style="color:#262626;">¥ 816.67 元</strong></div>
+                  <div>实收总金额：<strong id="online-create-total-actual" style="color:#262626;">¥ 816.67 元</strong></div>
+                </div>
+                <div style="margin-top:8px;">
+                  <a href="javascript:void(0)" style="font-size:12px;color:#1890ff;" onclick="showToast('当前演示支持单笔订购内容提交')">添加订购内容</a>
+                </div>
+              </div>
+
+              <!-- 其他信息 -->
+              <div class="sys-order-section" style="border-bottom:none;">
+                <div class="sys-order-section-title">其他信息 <span style="color:#8c8c8c;font-size:12px;">ⓘ</span></div>
+                <div style="display:flex;flex-direction:column;gap:14px;padding-left:24px;">
+                  <div class="sys-order-field">
+                    <span class="sys-order-field-label">代理商订单：</span>
+                    <input type="checkbox" />
+                  </div>
+                  <div class="sys-order-field" style="align-items:flex-start;">
+                    <span class="sys-order-field-label">订单备注：</span>
+                    <textarea class="sys-edit-textarea" style="max-width:460px;" id="online-create-remark" placeholder="请输入"></textarea>
+                  </div>
+                  <div style="padding-left:110px;">
+                    <button type="button" class="sys-btn-query" style="height:32px;padding:0 22px;" onclick="submitSysOnlineOrder()">提交</button>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -4766,7 +5944,7 @@
                     <div class="sys-edit-field">
                       <span class="sys-edit-label"><span class="sys-edit-req">*</span>年单价</span>
                       <div class="sys-edit-unit-group">
-                        <input type="number" id="edit-pkg-year-price" value="9800" />
+                        <input type="number" id="edit-pkg-year-price" value="9800" oninput="onEditPkgYearPriceInput()" />
                         <span class="sys-edit-unit-addon">元/人/年</span>
                       </div>
                     </div>
@@ -4833,15 +6011,21 @@
                     </div>
 
                     <div class="sys-edit-field" id="edit-pkg-continuous-row" style="grid-column: 1 / 2;">
-                      <span class="sys-edit-label">连续包月价格</span>
-                      <div class="sys-edit-unit-group">
-                        <input type="number" id="edit-pkg-continuous-price" value="833" min="0" placeholder="留空则按月单价收费" />
-                        <span class="sys-edit-unit-addon">元/月</span>
-                      </div>
+                      <span class="sys-edit-label"><span class="sys-edit-req">*</span>连续包月价格</span>
+                      <select class="sys-edit-control" id="edit-pkg-continuous-mode" onchange="onContinuousPriceModeChange()">
+                        <option value="standard">标准月套餐价格</option>
+                        <option value="custom">运营配置价格</option>
+                      </select>
                     </div>
 
                     <div class="sys-edit-field" id="edit-pkg-continuous-hint" style="grid-column: 2 / 3;">
-                      <span style="font-size:12px;color:#8c8c8c;">留空则按套餐定价中的“月单价”收费</span>
+                      <div id="edit-pkg-continuous-standard-preview" style="font-size:12px;color:#595959;background:#f5f7fa;border:1px solid #e8e8e8;border-radius:3px;padding:5px 10px;width:100%;">
+                        按套餐定价「年单价 / 12」计算：<strong id="edit-pkg-standard-calc-val" style="color:#1890ff;">¥816.67</strong> 元/月
+                      </div>
+                      <div class="sys-edit-unit-group" id="edit-pkg-continuous-custom-group" style="display:none;">
+                        <input type="number" id="edit-pkg-continuous-price" value="833" min="0" step="0.01" placeholder="请输入运营配置的连续包月价格" />
+                        <span class="sys-edit-unit-addon">元/月</span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -5015,6 +6199,7 @@
       </div>
       <div class="notify-filter-pills">
         <button type="button" class="notify-filter-btn active" id="notify-filter-all" onclick="filterNotifyScene('all')">全部通知（3）</button>
+        <button type="button" class="notify-filter-btn" id="notify-filter-payer" onclick="filterNotifyScene('payer')">更换扣款人通知<span id="notify-payer-count" style="display:none;margin-left:4px;background:#ff4d4f;color:#ffffff;border-radius:10px;padding:0 5px;font-size:10px;">0</span></button>
         <button type="button" class="notify-filter-btn" id="notify-filter-success" onclick="filterNotifyScene('success')">扣款成功权益生效</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-fail" onclick="filterNotifyScene('fail')">扣款失败提醒</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-renew" onclick="filterNotifyScene('renew')">断约续购邀请</button>
@@ -5159,6 +6344,10 @@
         <span>🧾</span>
         <span>发票管理</span>
       </div>
+      <div class="member-nav-item" id="member-nav-paysettings" onclick="switchMemberSubPage('paysettings')">
+        <span>💳</span>
+        <span>支付设置</span>
+      </div>
     </aside>
 
     <main class="member-main">
@@ -5173,8 +6362,8 @@
               <span>当前生效：WPS 365超级会员（2026-08-01到期）</span>
               <a href="javascript:void(0)" style="margin-left:10px;" onclick="switchConsoleView('purchase')">立即续费</a>
               <span style="margin:0 12px;color:#d0d7e7;">|</span>
-              <span>连续订阅生效中：<strong>AI 智点基础包（连续包月 · 下次扣款 2026-11-20 · ¥833.00/月）</strong></span>
-              <a href="javascript:void(0)" style="margin-left:8px;" onclick="switchConsoleView('admin');switchAdminSubPage('paysettings');">管理自动续费</a>
+              <span>连续订阅生效中：<strong>WPS 超级会员 Pro（连续包月 · 下次扣款 2026-11-28 · ¥25.00/月）</strong></span>
+              <a href="javascript:void(0)" style="margin-left:8px;" onclick="switchMemberSubPage('paysettings')">管理自动续费</a>
             </div>
             <button type="button" class="member-inv-btn-primary" style="height:28px;padding:0 12px;font-size:12px;" onclick="jumpToMemberMergedInvoice()">
               连续订阅订单合并开票
@@ -5303,6 +6492,39 @@
             </table>
           </div>
         </div>
+
+        <!-- 子页面 3（新增）：成员订单中心 > 支付设置（管理成员自助购买时的连续订阅产品和状态） -->
+        <div id="member-subview-paysettings" style="display:none;">
+          <div class="member-page-title" style="margin-bottom:6px;">支付设置</div>
+          <div style="font-size:13px;color:#646a73;padding-bottom:16px;border-bottom:1px solid #f0f1f5;">
+            管理您个人自助购买的连续订阅产品、扣款账户与自动续费状态，支持随时关闭自动续费或重新扫码签约。
+          </div>
+
+          <div id="member-paysettings-cards" style="margin-top:18px;display:flex;flex-direction:column;gap:14px;">
+            <!-- 由 JS 动态渲染成员连续订阅产品卡片 -->
+          </div>
+
+          <div class="admin-section-title" style="margin-top:26px;">
+            <span>成员自助连续订阅扣款记录</span>
+          </div>
+          <table class="pay-table">
+            <thead>
+              <tr>
+                <th>履约单号</th>
+                <th>订阅产品</th>
+                <th>计费周期</th>
+                <th>扣款时间</th>
+                <th>扣款账户</th>
+                <th>扣款金额</th>
+                <th>状态</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="member-paysettings-logs-tbody">
+              <!-- 由 JS 渲染 -->
+            </tbody>
+          </table>
+        </div>
       </div>
     </main>
   </div>
@@ -5369,39 +6591,72 @@
     </div>
   </div>
 
-  <!-- 管理后台：更换扣款人信息弹窗 -->
+  <!-- 管理后台：更换扣款人信息弹窗（立即取消旧协议 → 新账号扫码重签） -->
   <div class="modal-mask" id="change-payer-modal">
-    <div class="modal-box">
+    <div class="modal-box" style="width:560px;">
       <div class="modal-header">
-        <span>更换扣款人信息</span>
+        <span>更换扣款人信息（扫码重新签约）</span>
         <span class="modal-close" onclick="closeChangePayerModal()">×</span>
       </div>
       <div class="modal-body">
-        <p style="font-size:12px;color:#646a73;background:#f7f8fa;padding:8px 12px;border-radius:6px;">
-          更换扣款人将由新管理员扫码签署新的连续包月代扣协议，新协议生效后系统自动解约原扣款人协议，过渡期企业智点权益不中断。
-        </p>
-
-        <div class="form-field">
-          <label>新扣款人姓名（企业管理员）</label>
-          <input type="text" class="form-input" id="input-payer-name" value="李明" placeholder="请输入新扣款人姓名" />
+        <div style="font-size:12px;color:#d46b08;background:#fff9eb;border:1px solid #ffe7ba;padding:10px 12px;border-radius:6px;line-height:1.65;">
+          <strong>⚠️ 变更规则说明：</strong>因代扣协议强绑定原扣款人支付宝账号，更换扣款人将<strong>立即取消原扣款人代扣协议（当期已扣费用不退还，当期权益正常保留至周期末）</strong>，并由新扣款人立即使用支付宝扫码签署新协议（本次签约扣款 ¥0.00，下个周期起按期扣款）。
         </div>
 
-        <div class="form-field">
-          <label>扣款支付渠道</label>
-          <select class="form-select" id="input-payer-channel">
-            <option value="支付宝">支付宝（推荐）</option>
-            <option value="微信支付">微信支付</option>
-          </select>
+        <!-- 步骤 1：确认立即解约旧协议 -->
+        <div id="change-payer-step1">
+          <div style="margin-top:14px;padding:12px 14px;background:#f7f8fa;border-radius:6px;font-size:13px;display:flex;flex-direction:column;gap:6px;">
+            <div><span style="color:#8f959e;">当前签约商品：</span><strong id="cp-current-product">AI 智点基础包（连续包月）</strong></div>
+            <div><span style="color:#8f959e;">当前扣款人：</span><strong id="cp-current-payer">支付宝（138****4247 · 张珊）</strong></div>
+            <div><span style="color:#8f959e;">原协议编号：</span><span>SUB20261020098001</span></div>
+          </div>
+          <div style="margin-top:12px;font-size:12px;color:#646a73;line-height:1.6;">
+            点击下方按钮后，系统将立即解约原协议并生成新的签约二维码，请安排新扣款人在现场或通过转发链接完成扫码签约。
+          </div>
         </div>
 
-        <div class="form-field">
-          <label>新扣款人手机号 / 支付账号</label>
-          <input type="text" class="form-input" id="input-payer-phone" value="139****8866" placeholder="请输入绑定手机号或账号" />
+        <!-- 步骤 2：新扣款人扫码重签 -->
+        <div id="change-payer-step2" style="display:none;">
+          <div style="margin-top:12px;font-size:12px;color:#009a29;background:#e8ffea;border:1px solid #aff0b5;padding:8px 12px;border-radius:6px;">
+            ✅ 原扣款人代扣协议已立即解约（当期权益保留至 2026-11-20），请新扣款人立即扫码完成重签：
+          </div>
+          <div class="payer-qr-box">
+            <div class="payer-qr-frame">
+              <svg width="124" height="124" viewBox="0 0 33 33" fill="#000000" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+                <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2z"/>
+                <path d="M26 0h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2z"/>
+                <path d="M0 26h7v7H0v-7zm1 1v5h5v-5H1zm1 1h3v3H2v-3z"/>
+                <rect x="8" y="0" width="2" height="1"/><rect x="11" y="0" width="1" height="2"/><rect x="14" y="0" width="3" height="1"/><rect x="19" y="0" width="2" height="2"/><rect x="23" y="0" width="1" height="1"/>
+                <rect x="8" y="2" width="1" height="2"/><rect x="10" y="3" width="3" height="1"/><rect x="15" y="2" width="2" height="2"/><rect x="18" y="3" width="1" height="2"/><rect x="21" y="2" width="3" height="1"/>
+                <rect x="9" y="5" width="2" height="1"/><rect x="12" y="5" width="2" height="2"/><rect x="16" y="5" width="1" height="1"/><rect x="20" y="5" width="2" height="2"/><rect x="24" y="5" width="1" height="2"/>
+                <rect x="0" y="8" width="2" height="2"/><rect x="3" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="2"/><rect x="8" y="8" width="2" height="1"/><rect x="11" y="8" width="3" height="1"/><rect x="16" y="8" width="2" height="2"/><rect x="20" y="8" width="1" height="1"/><rect x="23" y="8" width="2" height="2"/><rect x="27" y="8" width="2" height="1"/><rect x="31" y="8" width="2" height="2"/>
+                <rect x="1" y="11" width="2" height="1"/><rect x="4" y="10" width="2" height="2"/><rect x="8" y="10" width="1" height="2"/><rect x="10" y="11" width="2" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="19" y="11" width="2" height="1"/><rect x="22" y="10" width="1" height="2"/><rect x="25" y="11" width="3" height="1"/><rect x="29" y="10" width="2" height="2"/>
+                <rect x="0" y="13" width="1" height="2"/><rect x="3" y="13" width="2" height="1"/><rect x="6" y="13" width="2" height="2"/><rect x="9" y="14" width="2" height="1"/><rect x="22" y="13" width="2" height="1"/><rect x="26" y="13" width="1" height="2"/><rect x="28" y="14" width="3" height="1"/><rect x="32" y="13" width="1" height="2"/>
+                <rect x="1" y="16" width="2" height="2"/><rect x="5" y="16" width="1" height="1"/><rect x="8" y="16" width="2" height="2"/><rect x="11" y="16" width="1" height="1"/><rect x="21" y="16" width="2" height="1"/><rect x="24" y="16" width="2" height="2"/><rect x="27" y="17" width="2" height="1"/><rect x="30" y="16" width="2" height="2"/>
+                <rect x="0" y="19" width="2" height="1"/><rect x="3" y="20" width="3" height="1"/><rect x="7" y="19" width="1" height="2"/><rect x="10" y="20" width="2" height="1"/><rect x="22" y="19" width="1" height="2"/><rect x="25" y="20" width="2" height="1"/><rect x="29" y="19" width="1" height="2"/><rect x="31" y="20" width="2" height="1"/>
+                <rect x="1" y="22" width="1" height="2"/><rect x="4" y="22" width="2" height="1"/><rect x="8" y="22" width="2" height="2"/><rect x="11" y="22" width="2" height="1"/><rect x="14" y="22" width="2" height="2"/><rect x="18" y="22" width="2" height="1"/><rect x="21" y="22" width="2" height="2"/><rect x="24" y="23" width="2" height="1"/><rect x="27" y="22" width="2" height="2"/><rect x="31" y="23" width="2" height="1"/>
+                <rect x="8" y="25" width="2" height="1"/><rect x="12" y="25" width="1" height="2"/><rect x="15" y="25" width="3" height="1"/><rect x="19" y="25" width="1" height="2"/><rect x="22" y="25" width="2" height="1"/><rect x="25" y="25" width="2" height="2"/><rect x="29" y="25" width="2" height="1"/><rect x="32" y="26" width="1" height="2"/>
+                <rect x="9" y="28" width="2" height="2"/><rect x="13" y="28" width="2" height="1"/><rect x="16" y="27" width="1" height="2"/><rect x="18" y="28" width="2" height="1"/><rect x="21" y="28" width="2" height="2"/><rect x="24" y="28" width="1" height="1"/><rect x="27" y="28" width="3" height="1"/><rect x="31" y="29" width="2" height="1"/>
+                <rect x="8" y="31" width="3" height="2"/><rect x="12" y="30" width="2" height="2"/><rect x="15" y="31" width="2" height="1"/><rect x="19" y="30" width="2" height="2"/><rect x="23" y="31" width="2" height="2"/><rect x="26" y="30" width="2" height="2"/><rect x="29" y="31" width="3" height="2"/>
+              </svg>
+              <div class="payer-qr-center">支</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;gap:8px;font-size:12px;color:#4e5969;">
+              <div style="font-size:14px;font-weight:600;color:#1f2329;">请新扣款人使用支付宝扫码签约</div>
+              <div>· 本次重签仅绑定代扣授权（首笔扣款 <strong style="color:#1f2329;">¥0.00</strong>）</div>
+              <div>· 下个扣款周期（2026-11-20）起将从新签约账户自动扣款</div>
+              <div>· 二维码有效期：<span style="color:#f04134;font-weight:600;">14:58</span></div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:4px;">
+                <button type="button" class="admin-btn primary" onclick="simulateNewPayerScanSign()">📱 模拟新扣款人扫码签约</button>
+                <button type="button" class="admin-btn" onclick="showToast('已复制新扣款人签约链接，可发送给新管理员')">复制签约链接</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
       <div class="modal-footer">
         <button type="button" class="modal-btn secondary" onclick="closeChangePayerModal()">取消</button>
-        <button type="button" class="modal-btn" onclick="confirmChangePayer()">确认更换并完成签约</button>
+        <button type="button" class="modal-btn" id="cp-step1-btn" onclick="proceedChangePayerQrStep()">立即解约旧协议并生成签约码</button>
       </div>
     </div>
   </div>
@@ -5476,17 +6731,253 @@
     </div>
   </div>
 
+  <!-- 需求 1：成员订单中心 > 支付设置：重新开启自动续费扫码重签弹窗 -->
+  <div class="modal-mask" id="member-resign-modal">
+    <div class="modal-box" style="width:520px;">
+      <div class="modal-header">
+        <span>重新开启自动续费（扫码重签）</span>
+        <span class="modal-close" onclick="closeMemberResignModal()">×</span>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:12px;color:#0958d9;background:#f0f7ff;border:1px solid #bae0ff;padding:10px 12px;border-radius:6px;line-height:1.6;">
+          原连续订阅协议已关闭解约，重新开启自动续费需使用支付宝重新扫码签署代扣协议（本次签约扣款 ¥0.00，将从下个周期 <strong id="mresign-next-date">2026-12-05</strong> 起按期自动扣款）。
+        </div>
+        <div class="payer-qr-box">
+          <div class="payer-qr-frame">
+            <svg width="124" height="124" viewBox="0 0 33 33" fill="#000000" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+              <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2z"/>
+              <path d="M26 0h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2z"/>
+              <path d="M0 26h7v7H0v-7zm1 1v5h5v-5H1zm1 1h3v3H2v-3z"/>
+              <rect x="8" y="0" width="2" height="1"/><rect x="11" y="0" width="1" height="2"/><rect x="14" y="0" width="3" height="1"/><rect x="19" y="0" width="2" height="2"/><rect x="23" y="0" width="1" height="1"/>
+              <rect x="8" y="2" width="1" height="2"/><rect x="10" y="3" width="3" height="1"/><rect x="15" y="2" width="2" height="2"/><rect x="18" y="3" width="1" height="2"/><rect x="21" y="2" width="3" height="1"/>
+              <rect x="9" y="5" width="2" height="1"/><rect x="12" y="5" width="2" height="2"/><rect x="16" y="5" width="1" height="1"/><rect x="20" y="5" width="2" height="2"/><rect x="24" y="5" width="1" height="2"/>
+              <rect x="0" y="8" width="2" height="2"/><rect x="3" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="2"/><rect x="8" y="8" width="2" height="1"/><rect x="11" y="8" width="3" height="1"/><rect x="16" y="8" width="2" height="2"/><rect x="20" y="8" width="1" height="1"/><rect x="23" y="8" width="2" height="2"/><rect x="27" y="8" width="2" height="1"/><rect x="31" y="8" width="2" height="2"/>
+              <rect x="1" y="11" width="2" height="1"/><rect x="4" y="10" width="2" height="2"/><rect x="8" y="10" width="1" height="2"/><rect x="10" y="11" width="2" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="19" y="11" width="2" height="1"/><rect x="22" y="10" width="1" height="2"/><rect x="25" y="11" width="3" height="1"/><rect x="29" y="10" width="2" height="2"/>
+              <rect x="0" y="13" width="1" height="2"/><rect x="3" y="13" width="2" height="1"/><rect x="6" y="13" width="2" height="2"/><rect x="9" y="14" width="2" height="1"/><rect x="22" y="13" width="2" height="1"/><rect x="26" y="13" width="1" height="2"/><rect x="28" y="14" width="3" height="1"/><rect x="32" y="13" width="1" height="2"/>
+              <rect x="1" y="16" width="2" height="2"/><rect x="5" y="16" width="1" height="1"/><rect x="8" y="16" width="2" height="2"/><rect x="11" y="16" width="1" height="1"/><rect x="21" y="16" width="2" height="1"/><rect x="24" y="16" width="2" height="2"/><rect x="27" y="17" width="2" height="1"/><rect x="30" y="16" width="2" height="2"/>
+              <rect x="0" y="19" width="2" height="1"/><rect x="3" y="20" width="3" height="1"/><rect x="7" y="19" width="1" height="2"/><rect x="10" y="20" width="2" height="1"/><rect x="22" y="19" width="1" height="2"/><rect x="25" y="20" width="2" height="1"/><rect x="29" y="19" width="1" height="2"/><rect x="31" y="20" width="2" height="1"/>
+              <rect x="1" y="22" width="1" height="2"/><rect x="4" y="22" width="2" height="1"/><rect x="8" y="22" width="2" height="2"/><rect x="11" y="22" width="2" height="1"/><rect x="14" y="22" width="2" height="2"/><rect x="18" y="22" width="2" height="1"/><rect x="21" y="22" width="2" height="2"/><rect x="24" y="23" width="2" height="1"/><rect x="27" y="22" width="2" height="2"/><rect x="31" y="23" width="2" height="1"/>
+              <rect x="8" y="25" width="2" height="1"/><rect x="12" y="25" width="1" height="2"/><rect x="15" y="25" width="3" height="1"/><rect x="19" y="25" width="1" height="2"/><rect x="22" y="25" width="2" height="1"/><rect x="25" y="25" width="2" height="2"/><rect x="29" y="25" width="2" height="1"/><rect x="32" y="26" width="1" height="2"/>
+              <rect x="9" y="28" width="2" height="2"/><rect x="13" y="28" width="2" height="1"/><rect x="16" y="27" width="1" height="2"/><rect x="18" y="28" width="2" height="1"/><rect x="21" y="28" width="2" height="2"/><rect x="24" y="28" width="1" height="1"/><rect x="27" y="28" width="3" height="1"/><rect x="31" y="29" width="2" height="1"/>
+              <rect x="8" y="31" width="3" height="2"/><rect x="12" y="30" width="2" height="2"/><rect x="15" y="31" width="2" height="1"/><rect x="19" y="30" width="2" height="2"/><rect x="23" y="31" width="2" height="2"/><rect x="26" y="30" width="2" height="2"/><rect x="29" y="31" width="3" height="2"/>
+            </svg>
+            <div class="payer-qr-center">支</div>
+          </div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:8px;font-size:12px;color:#4e5969;">
+            <div style="font-size:14px;font-weight:600;color:#1f2329;" id="mresign-product-name">WPS AI 成员个人智点包（连续包月）</div>
+            <div>· 每期扣款金额：<strong style="color:#f04134;" id="mresign-amount">¥39.00 / 月</strong></div>
+            <div>· 请打开手机支付宝扫码完成授权签约</div>
+            <div style="margin-top:4px;">
+              <button type="button" class="admin-btn primary" onclick="confirmMemberResignScan()">📱 模拟扫码完成重签</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="modal-btn secondary" onclick="closeMemberResignModal()">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 需求 2：更换扣款人扫码重签完成后的双端通知弹窗 -->
+  <div class="modal-mask" id="payer-notify-result-modal">
+    <div class="modal-box" style="width:680px;">
+      <div class="modal-header">
+        <span>✅ 更换扣款人已完成 · 已触发原/现付款人双端通知</span>
+        <span class="modal-close" onclick="closePayerNotifyResultModal()">×</span>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:12px;color:#4e5969;">
+          新扣款人已扫码完成支付宝代扣协议签署，系统已向<strong>原付款人</strong>和<strong>现付款人</strong>分别发送不同内容的站内信与短信通知（同步写入「用户通知」中心）：
+        </div>
+        <div class="dual-notify-grid">
+          <div class="dual-notify-card">
+            <div class="dual-notify-head old" id="dual-old-head">📩 发送给原付款人（张珊 · 138****4247）</div>
+            <div class="dual-notify-body" id="dual-old-body"></div>
+          </div>
+          <div class="dual-notify-card">
+            <div class="dual-notify-head new" id="dual-new-head">📩 发送给现付款人（李明 · 139****8866）</div>
+            <div class="dual-notify-body" id="dual-new-body"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="modal-btn secondary" onclick="closePayerNotifyResultModal()">我知道了</button>
+        <button type="button" class="modal-btn" onclick="closePayerNotifyResultModal();filterNotifyScene('all');switchConsoleView('notify');">前往「用户通知」查看记录</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 需求 3(1)：系统后台 - 线上订单新增成功弹窗（复刻截图3 + 连续包月不显示代客上传凭证，提示用户自行扫码签约） -->
+  <div class="modal-mask" id="sys-order-success-modal">
+    <div class="modal-box" style="width:520px;text-align:center;">
+      <div class="modal-header" style="border-bottom:none;padding-bottom:0;">
+        <span>订单新增成功</span>
+        <span class="modal-close" onclick="closeSysOrderSuccessModal()">×</span>
+      </div>
+      <div class="modal-body" style="padding-top:6px;">
+        <div style="width:48px;height:48px;border-radius:50%;background:#18c964;color:#ffffff;font-size:26px;display:inline-flex;align-items:center;justify-content:center;margin:6px auto 10px;">✓</div>
+        <div style="font-size:18px;font-weight:600;color:#262626;margin-bottom:14px;">订单新增成功！</div>
+
+        <div style="text-align:left;padding:0 18px;font-size:12px;color:#595959;display:flex;flex-direction:column;gap:8px;">
+          <div style="display:flex;gap:12px;">
+            <span style="width:68px;color:#8c8c8c;flex-shrink:0;">订购企业</span>
+            <span id="sys-succ-ent-name" style="color:#262626;">金小猿的企业</span>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <span style="width:68px;color:#8c8c8c;flex-shrink:0;">支付链接</span>
+            <div style="flex:1;word-break:break-all;color:#262626;" id="sys-succ-pay-link">
+              https://plus.wps.cn/createPay?newOrderId=P20261129065550000001&amp;comp_id=687279086&amp;source=admin_online_order
+            </div>
+          </div>
+          <div style="padding-left:80px;color:#ff4d4f;">链接将于24小时后失效，请尽量联系企业支付</div>
+        </div>
+
+        <!-- 连续包月专属签约提示（替代“代客凭证上传”） -->
+        <div id="sys-succ-continuous-tip" style="margin:14px 18px 0;padding:10px 12px;background:#f0f7ff;border:1px solid #bae0ff;border-radius:6px;text-align:left;font-size:12px;color:#0958d9;line-height:1.65;">
+          <strong>📌 连续包月签约提示：</strong>当前下单商品包含<strong>「连续包月」</strong>商品，不支持代客上传凭证，请复制上方支付链接发送给企业用户，<strong>由用户自行打开链接并扫码完成支付宝代扣签约</strong>。
+        </div>
+      </div>
+      <div class="modal-footer" style="justify-content:center;margin-top:16px;">
+        <button type="button" class="sys-btn-query" id="sys-succ-proxy-upload-btn" style="display:none;height:32px;padding:0 16px;" onclick="showToast('已打开代客凭证上传')">代客凭证上传</button>
+        <button type="button" class="sys-btn-clear" id="sys-succ-copy-btn" style="height:32px;padding:0 16px;" onclick="copySysOrderPayLink()">复制支付链接</button>
+        <button type="button" class="sys-btn-query" style="height:32px;padding:0 22px;" onclick="closeSysOrderSuccessModal()">确认</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 需求 3(2)：系统后台 - 订单退订弹窗（复刻截图5 + 适配连续包月商品样式） -->
+  <div class="modal-mask" id="sys-order-refund-modal">
+    <div class="modal-box" style="width:940px;max-width:95vw;">
+      <div class="modal-header">
+        <span>订单退订</span>
+        <span class="modal-close" onclick="closeSysOrderRefundModal()">×</span>
+      </div>
+      <div class="modal-body" style="max-height:70vh;">
+        <div style="font-size:12px;color:#262626;">
+          <span style="color:#595959;">企业名称：</span>
+          <strong id="refund-modal-ent-name">香香的测试企业</strong>
+        </div>
+
+        <div class="sys-refund-group-bar">
+          <span style="color:#595959;">订单选择：</span>
+          <span>⊖</span>
+          <strong id="refund-modal-group-title">AI 智点基础包 (1套 · 连续包月)</strong>
+          <span style="color:#8c8c8c;" id="refund-modal-group-count">[已选1条]</span>
+        </div>
+
+        <div class="sys-refund-table-wrap">
+          <table class="sys-table" style="min-width:860px;">
+            <thead>
+              <tr>
+                <th style="width:36px;"><input type="checkbox" checked disabled /></th>
+                <th>订单编号</th>
+                <th>订购内容</th>
+                <th>订单类型</th>
+                <th>套餐类型</th>
+                <th>购买数量</th>
+                <th>购买时长</th>
+                <th>退款金额</th>
+                <th>退款流水号</th>
+                <th>折算金额 ⓘ</th>
+              </tr>
+            </thead>
+            <tbody id="sys-refund-tbody">
+              <!-- 由 JS 渲染 -->
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px;">
+          <div class="sys-order-field">
+            <span class="sys-order-field-label" style="width:96px;"><span class="sys-edit-req">*</span> 邮件审批时间：</span>
+            <input type="date" class="sys-edit-control" id="refund-approval-date" value="2026-11-29" style="max-width:220px;" />
+            <span style="color:#8c8c8c;font-size:12px;">?</span>
+          </div>
+          <div class="sys-order-field" style="align-items:flex-start;">
+            <span class="sys-order-field-label" style="width:96px;"><span class="sys-edit-req">*</span> 申请原因：</span>
+            <textarea class="sys-edit-textarea" id="refund-reason-input" placeholder="请输入退订订单的原因"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="sys-btn-clear" style="height:32px;padding:0 18px;" onclick="closeSysOrderRefundModal()">取消</button>
+        <button type="button" class="sys-btn-query" style="height:32px;padding:0 18px;" onclick="submitSysOrderRefund()">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 需求 3(2)：连续包月退订提醒弹窗（引导用户自行解约或后台代客解约） -->
+  <div class="modal-mask" id="sys-refund-continuous-alert-modal">
+    <div class="modal-box" style="width:560px;">
+      <div class="modal-header">
+        <span>⚠️ 包含连续包月商品 · 协议解约提醒</span>
+        <span class="modal-close" onclick="closeRefundContinuousAlertModal()">×</span>
+      </div>
+      <div class="modal-body">
+        <div style="background:#fff9eb;border:1px solid #ffe7ba;border-radius:6px;padding:12px 14px;font-size:12px;color:#ad4e00;line-height:1.7;">
+          您当前退订的订单中包含<strong>「连续包月」</strong>商品（<span id="refund-alert-prod-info">AI 智点基础包 · 协议号 SUB20261020098001</span>）。仅对历史订单执行退款不会自动终止代扣协议，后续周期仍可能触发自动扣款。
+        </div>
+        <div style="margin-top:12px;font-size:13px;color:#1f2329;line-height:1.75;">
+          <div><strong>如需解除连续包月协议，可通过以下任一方式处理：</strong></div>
+          <div style="margin-top:4px;color:#4e5969;">1. <strong>用户自行解约</strong>：引导用户前往「管理后台 → 支付设置」（或支付宝扣款设置）自行关闭自动续费、解除协议；</div>
+          <div style="color:#4e5969;">2. <strong>系统后台代客解约</strong>：若用户已明确提出退订诉求，运营可直接点击下方「退订并立即代客解约」由系统后台调用平台接口同步解约。</div>
+        </div>
+      </div>
+      <div class="modal-footer" style="flex-wrap:wrap;">
+        <button type="button" class="modal-btn secondary" onclick="closeRefundContinuousAlertModal()">返回修改</button>
+        <button type="button" class="modal-btn secondary" onclick="finalizeSysRefundOnly()">仅退订（由用户自行解约）</button>
+        <button type="button" class="modal-btn danger" onclick="finalizeSysRefundAndProxyCancel()">退订并立即代客解约</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 需求 4：系统后台 - 连续订阅设置：代客解约确认弹窗 -->
+  <div class="modal-mask" id="sys-proxy-cancel-modal">
+    <div class="modal-box" style="width:540px;">
+      <div class="modal-header">
+        <span>代客解除连续包月协议</span>
+        <span class="modal-close" onclick="closeProxyCancelModal()">×</span>
+      </div>
+      <div class="modal-body">
+        <div style="background:#fff2f0;border:1px solid #ffccc7;border-radius:6px;padding:10px 12px;font-size:12px;color:#cf1322;line-height:1.65;">
+          确认后将通过服务端接口向支付平台（支付宝）发起<strong>立即解约请求</strong>（不退当期已扣款项），解约成功后将同步更新<strong>产品内续约状态</strong>与<strong>平台方协议状态</strong>为「已解约」。
+        </div>
+        <div style="margin-top:12px;padding:12px 14px;background:#f7f8fa;border-radius:6px;font-size:12px;color:#262626;display:flex;flex-direction:column;gap:6px;">
+          <div><span style="color:#8c8c8c;">协议编号：</span><strong id="proxy-modal-id">SUB20261020098001</strong></div>
+          <div><span style="color:#8c8c8c;">主体类型 / 名称：</span><strong id="proxy-modal-target">企业 · 香香的测试企业</strong></div>
+          <div><span style="color:#8c8c8c;">订阅商品：</span><span id="proxy-modal-product">AI 智点基础包（连续包月）</span></div>
+          <div><span style="color:#8c8c8c;">绑定支付账号：</span><span id="proxy-modal-account">支付宝（138****4247）</span></div>
+        </div>
+        <div class="form-field">
+          <label>客诉工单号 / 代客解约原因</label>
+          <input type="text" class="form-input" id="proxy-modal-reason" value="客户客诉反馈不希望继续自动续费，运营后台代客解约" />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="modal-btn secondary" onclick="closeProxyCancelModal()">取消</button>
+        <button type="button" class="modal-btn danger" onclick="confirmProxyCancel()">确认调用接口代客解约</button>
+      </div>
+    </div>
+  </div>
+
   <script>
     // 状态管理
     const state = {
       consoleView: 'purchase',     // 'purchase' | 'admin' | 'sys' | 'notify' | 'member'
       purchaseScenario: 'new',     // 'new' (新购场景) | 'upgrade' (变更签约)
+      purchaseLayoutMode: 'normal', // 'normal' (正常样式) | 'modal' (弹窗样式)
+      modalQuotaPack: 'starter',   // 'starter' | 'basic' | 'pro'
       notifyFilter: 'all',         // 'all' | 'success' | 'fail' | 'renew'
-      memberSubPage: 'orders',     // 'orders' | 'invoice'
+      memberSubPage: 'orders',     // 'orders' | 'invoice' | 'paysettings'
       memberInvoiceTab: 'apply',   // 'apply' | 'records' | 'title'
       adminSubPage: 'paysettings', // 'paysettings' | 'invoice'
       invoiceTab: 'apply',         // 'apply' | 'records' | 'title' | 'recipient'
-      sysSubPage: 'sub',           // 'sub' (连续订阅设置) | 'pkg' (套餐配置) | 'ent' (企业信息)
+      sysSubPage: 'sub',           // 'sub' (连续订阅设置) | 'pkg' (套餐配置) | 'ent' (企业信息) | 'onlineOrder' (线上订单)
+      sysProxyScope: 'all',        // 'all' | 'enterprise' | 'member'
+      pendingProxyCancelId: null,
+      pendingMemberResignId: null,
+      pendingRefundOrderNo: null,
       editingPkgCode: null,
       editingPkgAllowContinuous: true,
       sysEnterprise: '冰淇淋公司',
@@ -5504,16 +6995,169 @@
       payerName: '张珊',
       payerChannel: '支付宝',
       payerAccount: '138****4247',
+      // 系统后台：线上订单列表（融合普通订单与连续包月订单）
+      sysOnlineOrders: [
+        {
+          orderNo: 'P20261129083010000001',
+          entId: '303022330519',
+          entName: '香香的测试企业',
+          content: '权益包',
+          pkgType: '不可分配',
+          orderType: '新购(连续订阅)',
+          perfType: '新购',
+          buyType: '企业购买',
+          isContinuous: true,
+          protocolId: 'SUB20261020098001',
+          packName: 'AI 智点基础包',
+          qtyText: '1套',
+          durText: '连续包月（2026-11月期）',
+          amount: 816.67,
+          refunded: false
+        },
+        {
+          orderNo: 'P20261128100014000001',
+          entId: '658090540',
+          entName: '电子合同测试用企业',
+          content: '套餐',
+          pkgType: '-',
+          orderType: '续费(增购)',
+          perfType: '续费(增购)',
+          buyType: '企业购买',
+          isContinuous: false,
+          protocolId: null,
+          packName: 'WPS 365 商业旗舰版',
+          qtyText: '777人',
+          durText: '780天',
+          amount: 1990.00,
+          refunded: false
+        },
+        {
+          orderNo: 'P20261126174505000001',
+          entId: '692715325',
+          entName: '测试分配',
+          content: '权益包',
+          pkgType: '不可分配',
+          orderType: '新购',
+          perfType: '新购',
+          buyType: '企业购买',
+          isContinuous: false,
+          protocolId: null,
+          packName: 'AI 智点基础包',
+          qtyText: '1套',
+          durText: '1年',
+          amount: 9800.00,
+          refunded: false
+        },
+        {
+          orderNo: 'P20261126172118000001',
+          entId: '687279086',
+          entName: '金小猿的企业',
+          content: '权益包',
+          pkgType: '不可分配',
+          orderType: '续费(连续订阅)',
+          perfType: '续费(自动扣款)',
+          buyType: '企业购买',
+          isContinuous: true,
+          protocolId: 'SUB20261120004512',
+          packName: 'AI 智点高级包',
+          qtyText: '1套',
+          durText: '连续包月（2026-11月期）',
+          amount: 816.67,
+          refunded: false
+        }
+      ],
+      // 系统后台：连续订阅设置 > 代客解约协议台账（含企业与成员维度）
+      proxyCancelProtocols: [
+        {
+          id: 'SUB20261020098001',
+          scope: 'enterprise',
+          targetLabel: '香香的测试企业（ID: 303022330519）',
+          productName: 'AI 智点基础包（连续包月）',
+          channelAccount: '支付宝 · 138****4247（张珊）',
+          amount: 816.67,
+          productStatus: 'active',
+          platformStatus: 'active',
+          syncTarget: 'admin',
+          cancelReason: ''
+        },
+        {
+          id: 'SUB20261120004512',
+          scope: 'enterprise',
+          targetLabel: '金小猿的企业（ID: 687279086）',
+          productName: 'AI 智点高级包（连续包月）',
+          channelAccount: '支付宝 · 132****9861（金小猿）',
+          amount: 816.67,
+          productStatus: 'active',
+          platformStatus: 'active',
+          syncTarget: null,
+          cancelReason: ''
+        },
+        {
+          id: 'MSUB20261028001',
+          scope: 'member',
+          targetLabel: '张珊（138****4247 · 香香的测试企业成员）',
+          productName: 'WPS 超级会员 Pro（连续包月）',
+          channelAccount: '支付宝 · 138****4247（张珊）',
+          amount: 25.00,
+          productStatus: 'active',
+          platformStatus: 'active',
+          syncTarget: 'member:MSUB20261028001',
+          cancelReason: ''
+        },
+        {
+          id: 'MSUB20260905002',
+          scope: 'member',
+          targetLabel: '张珊（138****4247 · 香香的测试企业成员）',
+          productName: 'WPS AI 成员个人智点包（连续包月）',
+          channelAccount: '支付宝 · 138****4247（张珊）',
+          amount: 39.00,
+          productStatus: 'canceled',
+          platformStatus: 'canceled',
+          syncTarget: 'member:MSUB20260905002',
+          cancelReason: '成员自行关闭'
+        }
+      ],
+      // 成员订单中心 > 支付设置：成员自助购买的连续订阅产品
+      memberSubscriptions: [
+        {
+          id: 'MSUB20261028001',
+          productName: 'WPS 超级会员 Pro（连续包月）',
+          spec: '1人 × 个人AI办公全套权益（到期自动续期）',
+          active: true,
+          channel: '支付宝',
+          account: '138****4247 · 张珊',
+          cycleText: '每月 28 日定期自动扣款',
+          nextDate: '2026-11-28',
+          amount: 25.00,
+          signTime: '2026-10-28 09:15'
+        },
+        {
+          id: 'MSUB20260905002',
+          productName: 'WPS AI 成员个人智点包（连续包月）',
+          spec: '5000智点/月 · 成员自助订阅',
+          active: false,
+          channel: '支付宝',
+          account: '138****4247 · 张珊',
+          cycleText: '每月 05 日定期自动扣款',
+          nextDate: '2026-12-05',
+          amount: 39.00,
+          signTime: '2026-09-05 14:22'
+        }
+      ],
+      memberSubLogs: [
+        { orderNo: 'MINV20261028001', product: 'WPS 超级会员 Pro（连续包月）', period: '2026-10-28 至 2026-11-28', payTime: '2026-10-28 09:15:10', account: '支付宝（138****4247）', amount: 25.00, status: '扣款成功 · 权益已生效' },
+        { orderNo: 'MINV20260905001', product: 'WPS AI 成员个人智点包（连续包月）', period: '2026-09-05 至 2026-10-05', payTime: '2026-09-05 14:22:31', account: '支付宝（138****4247）', amount: 39.00, status: '扣款成功 · 权益已生效' }
+      ],
       // 系统后台商品列表（参考截图 + 连续订阅开关、首月优惠价与连续包月价格配置）
       sysProducts: [
-        { code: '33109', name: 'wps 365 AI 智点基础包001', uid: 'wps_comate_package_001', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: true, firstMonthPrice: 833, continuousMonthPrice: 833, product: '云办公（公有云）', time: '2026-10-20 11:30:23', status: '在售中', bindKey: null },
-        { code: '33107', name: '额度测试（特殊权益）', uid: 'wps_quota_test_002', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: false, firstMonthPrice: 833, continuousMonthPrice: null, product: '云办公（公有云）', time: '2026-10-19 15:30:52', status: '在售中', bindKey: null },
-        { code: '33105', name: 'WPS 365 AI 智点基础包', uid: 'wps_ai_basic_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: true, firstMonthPrice: 833, continuousMonthPrice: 833, product: '云办公（公有云）', time: '2026-10-16 17:06:45', status: '在售中', bindKey: 'basic' },
-        { code: '33104', name: 'AI 智点高级包', uid: 'wps_ai_pro_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: true, firstMonthPrice: 833, continuousMonthPrice: 833, product: '云办公（公有云）', time: '2026-10-16 14:49:12', status: '在售中', bindKey: 'pro' },
-        { code: '33102', name: '大额度权益包（套数）', uid: 'wps_large_quota_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 2980, yearPrice: 29800, allowContinuous: false, firstMonthPrice: 2533, continuousMonthPrice: null, product: '云办公（公有云）', time: '2026-10-13 16:41:49', status: '在售中', bindKey: null },
-        { code: '33096', name: '涉密文档分级保护-单权益叠加包', uid: 'wps_sec_protect_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 1500, yearPrice: 15000, allowContinuous: false, firstMonthPrice: 1275, continuousMonthPrice: null, product: '云办公（私有云）', time: '2026-09-23 14:52:28', status: '在售中', bindKey: null },
-        { code: '33095', name: '【分保】知识库', uid: 'wps_wiki_protect_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 1200, yearPrice: 12000, allowContinuous: false, firstMonthPrice: 1020, continuousMonthPrice: null, product: '云办公（公有云）', time: '2026-09-17 17:47:49', status: '在售中', bindKey: null },
-        { code: '33093', name: '【分保】模板库', uid: 'wps_tpl_protect_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 800, yearPrice: 8000, allowContinuous: false, firstMonthPrice: 680, continuousMonthPrice: null, product: '云办公（公有云）', time: '2026-09-15 10:34:05', status: '在售中', bindKey: null }
+        { code: '33109', name: 'wps 365 AI 智点基础包001', uid: 'wps_comate_package_001', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: true, firstMonthPrice: 833, continuousPriceMode: 'standard', continuousMonthPrice: 816.67, product: '云办公（公有云）', time: '2026-10-20 11:30:23', status: '在售中', bindKey: null },
+        { code: '33107', name: '额度测试（特殊权益）', uid: 'wps_quota_test_002', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: false, firstMonthPrice: 833, continuousPriceMode: 'standard', continuousMonthPrice: 816.67, product: '云办公（公有云）', time: '2026-10-19 15:30:52', status: '在售中', bindKey: null },
+        { code: '33105', name: 'WPS 365 AI 智点基础包', uid: 'wps_ai_basic_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: true, firstMonthPrice: 833, continuousPriceMode: 'standard', continuousMonthPrice: 816.67, product: '云办公（公有云）', time: '2026-10-16 17:06:45', status: '在售中', bindKey: 'basic' },
+        { code: '33104', name: 'AI 智点高级包', uid: 'wps_ai_pro_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 980, yearPrice: 9800, allowContinuous: true, firstMonthPrice: 833, continuousPriceMode: 'standard', continuousMonthPrice: 816.67, product: '云办公（公有云）', time: '2026-10-16 14:49:12', status: '在售中', bindKey: 'pro' },
+        { code: '33102', name: '大额度权益包（套数）', uid: 'wps_large_quota_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 2980, yearPrice: 29800, allowContinuous: false, firstMonthPrice: 2533, continuousPriceMode: 'standard', continuousMonthPrice: 2483.33, product: '云办公（公有云）', time: '2026-10-13 16:41:49', status: '在售中', bindKey: null },
+        { code: '33096', name: '涉密文档分级保护-单权益叠加包', uid: 'wps_sec_protect_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 1500, yearPrice: 15000, allowContinuous: false, firstMonthPrice: 1275, continuousPriceMode: 'standard', continuousMonthPrice: 1250, product: '云办公（私有云）', time: '2026-09-23 14:52:28', status: '在售中', bindKey: null },
+        { code: '33095', name: '【分保】知识库', uid: 'wps_wiki_protect_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 1200, yearPrice: 12000, allowContinuous: false, firstMonthPrice: 1020, continuousPriceMode: 'standard', continuousMonthPrice: 1000, product: '云办公（公有云）', time: '2026-09-17 17:47:49', status: '在售中', bindKey: null },
+        { code: '33093', name: '【分保】模板库', uid: 'wps_tpl_protect_pack', type: '套餐叠加包', pkgType: '不可分配', monthPrice: 800, yearPrice: 8000, allowContinuous: false, firstMonthPrice: 680, continuousPriceMode: 'standard', continuousMonthPrice: 666.67, product: '云办公（公有云）', time: '2026-09-15 10:34:05', status: '在售中', bindKey: null }
       ],
       // 成员订单中心：订单记录（包含连续订阅订单 + 普通组合订单 + 已取消订单）
       memberOrders: [
@@ -5661,7 +7305,10 @@
       document.getElementById('console-tab-member').classList.toggle('active', view === 'member');
 
       document.getElementById('purchase-scenario-bar').style.display = view === 'purchase' ? 'flex' : 'none';
-      document.getElementById('page-purchase').style.display = view === 'purchase' ? 'flex' : 'none';
+      document.getElementById('page-purchase').style.display =
+        (view === 'purchase' && state.purchaseLayoutMode === 'normal') ? 'flex' : 'none';
+      document.getElementById('page-purchase-modal').style.display =
+        (view === 'purchase' && state.purchaseLayoutMode === 'modal') ? 'flex' : 'none';
       document.getElementById('page-payment').style.display = 'none';
       document.getElementById('page-admin').style.display = view === 'admin' ? 'flex' : 'none';
       document.getElementById('page-sysadmin').style.display = view === 'sys' ? 'flex' : 'none';
@@ -5669,13 +7316,55 @@
       document.getElementById('page-member').style.display = view === 'member' ? 'flex' : 'none';
 
       updateUI();
+      if (view === 'notify') {
+        filterNotifyScene(state.notifyFilter || 'all');
+        const imFeed = document.getElementById('notify-im-feed');
+        if (imFeed) imFeed.scrollTop = 0;
+        const tabBadge = document.getElementById('notify-tab-badge');
+        if (tabBadge) {
+          tabBadge.textContent = '0';
+          tabBadge.style.display = 'none';
+        }
+      }
       if (view === 'member') {
         renderMemberOrdersList();
         renderMemberOrderDropdown();
         renderMemberInvoiceTitles();
         renderMemberInvoiceRecords();
+        renderMemberPaySettings();
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* 购买页样式切换：正常样式 vs 弹窗样式 */
+    function switchPurchaseLayout(mode) {
+      state.purchaseLayoutMode = mode;
+      document.getElementById('layout-tab-normal').classList.toggle('active', mode === 'normal');
+      document.getElementById('layout-tab-modal').classList.toggle('active', mode === 'modal');
+      if (state.consoleView === 'purchase') {
+        document.getElementById('page-purchase').style.display = mode === 'normal' ? 'flex' : 'none';
+        document.getElementById('page-purchase-modal').style.display = mode === 'modal' ? 'flex' : 'none';
+      }
+      checkAndEnforceContinuousLimit();
+      updateUI();
+    }
+
+    function selectModalQuotaPack(pack) {
+      state.modalQuotaPack = pack;
+      document.getElementById('pmodal-card-starter').classList.toggle('active', pack === 'starter');
+      document.getElementById('pmodal-card-basic').classList.toggle('active', pack === 'basic');
+      document.getElementById('pmodal-card-pro').classList.toggle('active', pack === 'pro');
+      if (pack === 'basic' || pack === 'pro') {
+        state.quotaPack = pack;
+        document.getElementById('quota-card-basic').classList.toggle('active', pack === 'basic');
+        document.getElementById('quota-card-pro').classList.toggle('active', pack === 'pro');
+      }
+      checkAndEnforceContinuousLimit();
+      updateUI();
+    }
+
+    function selectModalQuotaDuration(dur) {
+      selectQuotaDuration(dur);
     }
 
     /* 购买页场景切换：新购场景 vs 变更签约 */
@@ -5686,20 +7375,28 @@
 
       if (scenario === 'upgrade') {
         state.quotaPack = 'pro';
+        state.modalQuotaPack = 'pro';
         state.quotaDuration = 'continuous';
         state.basePkgChecked = false;
         document.getElementById('base-pkg-checkbox').classList.remove('checked');
         document.getElementById('quota-card-basic').classList.remove('active');
         document.getElementById('quota-card-pro').classList.add('active');
+        document.getElementById('pmodal-card-starter').classList.remove('active');
+        document.getElementById('pmodal-card-basic').classList.remove('active');
+        document.getElementById('pmodal-card-pro').classList.add('active');
         document.getElementById('purchase-scenario-hint').textContent =
           '当前演示：已签约连续订阅套餐A（AI 智点基础包），升级变更为连续订阅套餐B（AI 智点高级包）并重新签约';
       } else {
         state.quotaPack = 'basic';
+        state.modalQuotaPack = 'starter';
         state.quotaDuration = 'continuous';
         state.basePkgChecked = true;
         document.getElementById('base-pkg-checkbox').classList.add('checked');
         document.getElementById('quota-card-basic').classList.add('active');
         document.getElementById('quota-card-pro').classList.remove('active');
+        document.getElementById('pmodal-card-starter').classList.add('active');
+        document.getElementById('pmodal-card-basic').classList.remove('active');
+        document.getElementById('pmodal-card-pro').classList.remove('active');
         document.getElementById('purchase-scenario-hint').textContent =
           '当前演示：新购连续包月 AI 额度包流程';
       }
@@ -5741,17 +7438,48 @@
       }
     }
 
-    /* 获取当前所选商品的连续包月单价与单月原价（若系统后台“连续包月价格”留空，则按月单价收费） */
+    function calcStandardMonthPrice(yearPrice) {
+      return Math.round((Number(yearPrice) / 12) * 100) / 100;
+    }
+
+    /* 获取当前所选商品的连续包月单价与单月原价（默认按“标准月套餐价格 = 年单价/12”收费，若选择“运营配置价格”则读取手动填写值） */
     function getPackPricing(packKey) {
-      const key = packKey || state.quotaPack;
+      const key = packKey || (state.purchaseLayoutMode === 'modal' ? state.modalQuotaPack : state.quotaPack);
+      if (key === 'starter') {
+        return {
+          prodObj: { allowContinuous: true, name: 'AI 团队智点启航包' },
+          monthUnitPrice: 168,
+          yearUnitPrice: 1680,
+          continuousUnitPrice: calcStandardMonthPrice(1680), // 140
+          packTitle: 'AI 团队智点启航包',
+          giftMonthText: '赠 5000 智点',
+          giftYearText: '赠 60000 智点'
+        };
+      }
       const prodObj = state.sysProducts.find(p => p.bindKey === key);
       const monthUnitPrice = prodObj ? prodObj.monthPrice : SINGLE_MONTH_UNIT_PRICE;
       const yearUnitPrice = prodObj && prodObj.yearPrice ? prodObj.yearPrice : YEAR_UNIT_PRICE;
-      const continuousUnitPrice =
-        prodObj && prodObj.continuousMonthPrice != null && prodObj.continuousMonthPrice !== ''
-          ? Number(prodObj.continuousMonthPrice)
-          : monthUnitPrice;
-      return { prodObj, monthUnitPrice, yearUnitPrice, continuousUnitPrice };
+      let continuousUnitPrice;
+      if (
+        prodObj &&
+        prodObj.continuousPriceMode === 'custom' &&
+        prodObj.continuousMonthPrice != null &&
+        prodObj.continuousMonthPrice !== ''
+      ) {
+        continuousUnitPrice = Number(prodObj.continuousMonthPrice);
+      } else {
+        continuousUnitPrice = calcStandardMonthPrice(yearUnitPrice);
+      }
+      const packTitle = key === 'pro' ? 'AI 智点高级包' : 'AI 智点基础包';
+      return {
+        prodObj,
+        monthUnitPrice,
+        yearUnitPrice,
+        continuousUnitPrice,
+        packTitle,
+        giftMonthText: key === 'pro' ? '赠 40万 智点' : '赠 4万 智点',
+        giftYearText: key === 'pro' ? '赠 480万 智点' : '赠 48万 智点'
+      };
     }
 
     /* 判断当前所选商品是否允许连续订阅 & 是否超过自动扣款金额上限 */
@@ -5784,7 +7512,10 @@
       const next = state.quotaSets + delta;
       if (next < 1) return;
       state.quotaSets = next;
-      document.getElementById('quota-sets-input').value = next;
+      const normalInput = document.getElementById('quota-sets-input');
+      const modalInput = document.getElementById('pmodal-sets-input');
+      if (normalInput) normalInput.value = next;
+      if (modalInput) modalInput.value = next;
       checkAndEnforceContinuousLimit();
       updateUI();
     }
@@ -5882,33 +7613,47 @@
         tooltipEl.textContent = `订单金额超过${state.autoDebitLimit}元，无法选择自动续费，可选择单次采购`;
       }
 
-      // 动态更新时长按钮上的价格展示（从系统后台套餐配置读取连续包月价格，若留空则按月单价收费）
-      const { monthUnitPrice, yearUnitPrice, continuousUnitPrice } = getPackPricing();
-      const curContinuousPrice = state.quotaSets * continuousUnitPrice;
-      const curMonthlyPrice = state.quotaSets * monthUnitPrice;
-      const curYearlyPrice = state.quotaSets * yearUnitPrice;
+      // 动态更新时长按钮上的价格展示（从系统后台套餐配置读取连续包月价格）
+      const normalPricing = getPackPricing(state.quotaPack);
+      const curContinuousPrice = +(state.quotaSets * normalPricing.continuousUnitPrice).toFixed(2);
+      const curMonthlyPrice = +(state.quotaSets * normalPricing.monthUnitPrice).toFixed(2);
+      const curYearlyPrice = +(state.quotaSets * normalPricing.yearUnitPrice).toFixed(2);
       const elPriceCont = document.getElementById('dur-price-continuous');
       const elPriceMonth = document.getElementById('dur-price-month');
       const elPriceYear = document.getElementById('dur-price-year');
-      if (elPriceCont) elPriceCont.textContent = '¥' + curContinuousPrice.toLocaleString('en-US');
-      if (elPriceMonth) elPriceMonth.textContent = '¥' + curMonthlyPrice.toLocaleString('en-US');
-      if (elPriceYear) elPriceYear.textContent = '¥' + curYearlyPrice.toLocaleString('en-US');
+      if (elPriceCont) elPriceCont.textContent = '¥' + curContinuousPrice.toLocaleString('en-US', { maximumFractionDigits: 2 });
+      if (elPriceMonth) elPriceMonth.textContent = '¥' + curMonthlyPrice.toLocaleString('en-US', { maximumFractionDigits: 2 });
+      if (elPriceYear) elPriceYear.textContent = '¥' + curYearlyPrice.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
-      // 1. 计算 AI 额度包价格与文案
+      // 1. 计算 AI 额度包价格与文案（按当前激活的页面样式取值）
+      const activePricing = getPackPricing();
+      const monthUnitPrice = activePricing.monthUnitPrice;
+      const yearUnitPrice = activePricing.yearUnitPrice;
+      const continuousUnitPrice = activePricing.continuousUnitPrice;
       let unitQuotaPrice = monthUnitPrice;
       if (state.quotaDuration === 'continuous') unitQuotaPrice = continuousUnitPrice;
       if (state.quotaDuration === 'year') unitQuotaPrice = yearUnitPrice;
       const quotaTotal = state.quotaSets * unitQuotaPrice;
-      const pointsPerSet = state.quotaDuration === 'year' ? 18 : 1.5;
+      const isStarterModal = state.purchaseLayoutMode === 'modal' && state.modalQuotaPack === 'starter';
+      const pointsPerSet = isStarterModal
+        ? (state.quotaDuration === 'year' ? 6 : 0.5)
+        : (state.quotaDuration === 'year' ? 18 : 1.5);
       const totalPoints = +(state.quotaSets * pointsPerSet).toFixed(1);
-      const quotaPackTitle = state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包';
+      const quotaPackTitle = activePricing.packTitle || (state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包');
 
       document.getElementById('quota-points-pill').textContent = totalPoints + '万';
       document.getElementById('quota-validity-label').textContent =
         state.quotaDuration === 'year' ? '（有效期1年）' : '（有效期1个月）';
 
-      document.getElementById('summary-quota-name').textContent = quotaPackTitle;
-      document.getElementById('summary-quota-price').textContent = '¥' + formatMoney(quotaTotal);
+      const normalQuotaTotal = state.quotaSets * (
+        state.quotaDuration === 'continuous'
+          ? normalPricing.continuousUnitPrice
+          : state.quotaDuration === 'year'
+            ? normalPricing.yearUnitPrice
+            : normalPricing.monthUnitPrice
+      );
+      document.getElementById('summary-quota-name').textContent = state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包';
+      document.getElementById('summary-quota-price').textContent = '¥' + formatMoney(normalQuotaTotal);
 
       let durLabel = '连续包月';
       if (state.quotaDuration === 'month') durLabel = '1个月';
@@ -5922,7 +7667,7 @@
       document.getElementById('badge-plan-b').style.display = isUpgrade ? 'inline-block' : 'none';
       document.getElementById('badge-pro-rec').style.display = isUpgrade ? 'none' : 'inline-block';
       document.getElementById('upgrade-summary-box').style.display = isUpgrade ? 'block' : 'none';
-      document.getElementById('upgrade-target-name').textContent = quotaPackTitle;
+      document.getElementById('upgrade-target-name').textContent = state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包';
       document.getElementById('submit-order-btn').textContent = isUpgrade ? '确认变更并重新签约' : '提交订单';
       document.getElementById('agree-renew-link-text').textContent = isUpgrade ? '《自动续费协议》与《订阅变更解约协议》' : '《自动续费协议》';
       document.getElementById('pay-upgrade-banner').style.display = isUpgrade ? 'block' : 'none';
@@ -5937,29 +7682,87 @@
       agreeRowEl.style.display = isContinuous ? 'flex' : 'none';
 
       document.getElementById('next-deduct-date').textContent = '2026/11/20';
-      document.getElementById('next-deduct-amount').textContent = String(curContinuousPrice);
+      document.getElementById('next-deduct-amount').textContent = formatMoney(curContinuousPrice);
 
-      // 3. 计算 WPS 365 基础套餐
+      // 2B. 同步购买页「弹窗样式」UI
+      const pmodalSetsInput = document.getElementById('pmodal-sets-input');
+      if (pmodalSetsInput) pmodalSetsInput.value = state.quotaSets;
+      const pmodalPricing = getPackPricing(state.modalQuotaPack);
+      const pmContPrice = +(state.quotaSets * pmodalPricing.continuousUnitPrice).toFixed(2);
+      const pmMonthPrice = +(state.quotaSets * pmodalPricing.monthUnitPrice).toFixed(2);
+      const pmYearPrice = +(state.quotaSets * pmodalPricing.yearUnitPrice).toFixed(2);
+      const pmSelectedTotal = state.quotaDuration === 'continuous'
+        ? pmContPrice
+        : state.quotaDuration === 'year'
+          ? pmYearPrice
+          : pmMonthPrice;
+
+      const pmBtnCont = document.getElementById('pmodal-dur-continuous');
+      const pmWrapCont = document.getElementById('pmodal-dur-continuous-wrap');
+      const pmBtnMonth = document.getElementById('pmodal-dur-month');
+      const pmBtnYear = document.getElementById('pmodal-dur-year');
+      const pmTooltipEl = document.getElementById('pmodal-dur-tooltip');
+      if (pmBtnCont && pmBtnMonth && pmBtnYear) {
+        pmBtnCont.classList.toggle('disabled', !contStatus.canSelectContinuous);
+        if (pmWrapCont) pmWrapCont.classList.toggle('show-tooltip', !contStatus.canSelectContinuous);
+        pmBtnCont.classList.toggle('active', state.quotaDuration === 'continuous');
+        pmBtnMonth.classList.toggle('active', state.quotaDuration === 'month');
+        pmBtnYear.classList.toggle('active', state.quotaDuration === 'year');
+        if (pmTooltipEl) pmTooltipEl.textContent = tooltipEl.textContent;
+      }
+      const elPmPriceCont = document.getElementById('pmodal-price-continuous');
+      const elPmPriceMonth = document.getElementById('pmodal-price-month');
+      const elPmPriceYear = document.getElementById('pmodal-price-year');
+      if (elPmPriceCont) elPmPriceCont.textContent = '¥' + pmContPrice.toLocaleString('en-US', { maximumFractionDigits: 2 });
+      if (elPmPriceMonth) elPmPriceMonth.textContent = '¥' + pmMonthPrice.toLocaleString('en-US', { maximumFractionDigits: 2 });
+      if (elPmPriceYear) elPmPriceYear.textContent = '¥' + pmYearPrice.toLocaleString('en-US', { maximumFractionDigits: 2 });
+
+      const elPmMonthGift = document.getElementById('pmodal-month-gift');
+      const elPmYearGift = document.getElementById('pmodal-year-gift');
+      if (elPmMonthGift && pmodalPricing.giftMonthText) elPmMonthGift.textContent = pmodalPricing.giftMonthText;
+      if (elPmYearGift && pmodalPricing.giftYearText) elPmYearGift.textContent = pmodalPricing.giftYearText;
+
+      const elPmValidity = document.getElementById('pmodal-validity-text');
+      const elPmRenewBox = document.getElementById('pmodal-auto-renew-box');
+      const elPmAgreeRow = document.getElementById('pmodal-agreement-row');
+      if (elPmValidity) {
+        elPmValidity.textContent = state.quotaDuration === 'continuous'
+          ? '自动续期（每1个月自动扣款，本期有效期至2026年12月30日）'
+          : state.quotaDuration === 'year'
+            ? '有效期至2027年11月29日'
+            : '有效期至2026年12月30日';
+      }
+      if (elPmRenewBox) elPmRenewBox.style.display = isContinuous ? 'block' : 'none';
+      if (elPmAgreeRow) elPmAgreeRow.style.display = isContinuous ? 'flex' : 'none';
+      const elPmNextAmt = document.getElementById('pmodal-next-deduct-amount');
+      if (elPmNextAmt) elPmNextAmt.textContent = formatMoney(pmContPrice);
+      const elPmTotal = document.getElementById('pmodal-total-price');
+      if (elPmTotal) elPmTotal.textContent = formatMoney(pmSelectedTotal);
+
+      // 3. 计算 WPS 365 基础套餐（仅正常样式包含基础套餐混合勾选）
       const planInfo = PLAN_CONFIG[state.basePlan];
       document.getElementById('base-pkg-header-text').textContent =
         `WPS 365 基础套餐 · 按席位增购（${planInfo.name}，${state.seatYears}年，${state.seatCount}人）`;
 
+      const includeBasePkg = state.basePkgChecked && state.purchaseLayoutMode === 'normal';
       const basePkgBlock = document.getElementById('summary-base-pkg-block');
       basePkgBlock.style.display = state.basePkgChecked ? 'block' : 'none';
 
-      const baseTotal = state.basePkgChecked ? planInfo.price * state.seatCount * state.seatYears : 0;
+      const normalBaseTotal = state.basePkgChecked ? planInfo.price * state.seatCount * state.seatYears : 0;
+      const activeBaseTotal = includeBasePkg ? normalBaseTotal : 0;
       document.getElementById('summary-plan-name').textContent = planInfo.fullName;
-      document.getElementById('summary-plan-price').textContent = '¥' + formatMoney(baseTotal);
+      document.getElementById('summary-plan-price').textContent = '¥' + formatMoney(normalBaseTotal);
       document.getElementById('summary-plan-sub').textContent = `${state.seatCount}人 × ${state.seatYears}年`;
 
       // 4. 总计金额
-      const grandTotal = quotaTotal + baseTotal;
-      document.getElementById('summary-total-price').textContent = formatMoney(grandTotal);
+      const normalGrandTotal = normalQuotaTotal + normalBaseTotal;
+      const grandTotal = quotaTotal + activeBaseTotal;
+      document.getElementById('summary-total-price').textContent = formatMoney(normalGrandTotal);
 
       // 5. 同步支付页数据
-      const monthlyAmount = state.quotaSets * continuousUnitPrice;
+      const monthlyAmount = +(state.quotaSets * continuousUnitPrice).toFixed(2);
       document.getElementById('pay-page-amount').textContent = formatMoney(grandTotal);
-      document.getElementById('pay-monthly-deduct-text').textContent = `￥${monthlyAmount}/月`;
+      document.getElementById('pay-monthly-deduct-text').textContent = `￥${formatMoney(monthlyAmount)}/月`;
       document.getElementById('pay-auto-renew-desc').style.display = isContinuous ? 'block' : 'none';
 
       // 6. 同步手机模拟支付界面文案（WPS 365 内容，兼容新购与变更签约）
@@ -6025,6 +7828,7 @@
       renderSysEnterpriseOrdersTable();
       renderInvoiceOrderTable();
       renderInvoiceRecordsTable();
+      renderProxyCancelTable();
     }
 
     /* ==================== 购买页：价格明细上浮抽屉逻辑 ==================== */
@@ -6048,8 +7852,8 @@
       const sumBody = document.getElementById('price-drawer-summary-tbody');
       if (!tbody || !sumBody) return;
 
-      const { monthUnitPrice, yearUnitPrice, continuousUnitPrice } = getPackPricing();
-      const quotaName = state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包';
+      const { monthUnitPrice, yearUnitPrice, continuousUnitPrice, packTitle } = getPackPricing();
+      const quotaName = packTitle || (state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包');
       let durLabel = '1个月';
       let expireLabel = '2026-11-20';
       let originalQuotaPrice = state.quotaSets * monthUnitPrice;
@@ -6092,7 +7896,7 @@
       let totalDiscount = discountAmount;
       let peopleSummary = `${state.quotaSets}套`;
 
-      if (state.basePkgChecked) {
+      if (state.basePkgChecked && state.purchaseLayoutMode === 'normal') {
         const planInfo = PLAN_CONFIG[state.basePlan];
         const baseTotal = planInfo.price * state.seatCount * state.seatYears;
         const pkgExpireYear = 2026 + state.seatYears;
@@ -6129,23 +7933,507 @@
       `;
     }
 
-    /* ==================== 系统后台：子页面切换（连续订阅设置 / 套餐配置 / 企业信息） ==================== */
+    /* ==================== 系统后台：子页面切换（连续订阅设置 / 套餐配置 / 企业信息 / 线上订单） ==================== */
+    function toggleSysOrderGroup() {
+      const grp = document.getElementById('sys-order-nav-group');
+      const arrow = document.getElementById('sys-order-arrow');
+      if (!grp) return;
+      const isHidden = grp.style.display === 'none';
+      grp.style.display = isHidden ? 'block' : 'none';
+      if (arrow) arrow.textContent = isHidden ? '^' : '▾';
+    }
+
     function switchSysSubPage(sub) {
       state.sysSubPage = sub;
       document.getElementById('sys-nav-sub').classList.toggle('active', sub === 'sub');
       document.getElementById('sys-nav-pkg').classList.toggle('active', sub === 'pkg');
       document.getElementById('sys-nav-ent').classList.toggle('active', sub === 'ent');
+      const onlineNav = document.getElementById('sys-nav-online-order');
+      if (onlineNav) onlineNav.classList.toggle('active', sub === 'onlineOrder');
 
       document.getElementById('sys-subview-sub').style.display = sub === 'sub' ? 'block' : 'none';
       document.getElementById('sys-subview-pkg').style.display = sub === 'pkg' ? 'block' : 'none';
       document.getElementById('sys-subview-ent').style.display = sub === 'ent' ? 'block' : 'none';
+      const onlineView = document.getElementById('sys-subview-online-order');
+      if (onlineView) onlineView.style.display = sub === 'onlineOrder' ? 'block' : 'none';
 
-      if (sub === 'pkg') {
+      if (sub === 'sub') {
+        renderProxyCancelTable();
+      } else if (sub === 'pkg') {
         closeSysPkgEdit();
         renderSysProductTable();
       } else if (sub === 'ent') {
         renderSysEnterpriseOrdersTable();
+      } else if (sub === 'onlineOrder') {
+        closeSysOnlineOrderCreate();
+        renderSysOnlineOrdersTable();
       }
+    }
+
+    /* 需求 4：系统后台 - 连续订阅设置 > 代客解约管理 */
+    function switchProxyCancelScope(scope) {
+      state.sysProxyScope = scope;
+      document.getElementById('proxy-scope-all').classList.toggle('active', scope === 'all');
+      document.getElementById('proxy-scope-enterprise').classList.toggle('active', scope === 'enterprise');
+      document.getElementById('proxy-scope-member').classList.toggle('active', scope === 'member');
+      renderProxyCancelTable();
+    }
+
+    function resetProxyCancelFilter() {
+      const kw = document.getElementById('proxy-cancel-kw');
+      const st = document.getElementById('proxy-cancel-status-filter');
+      if (kw) kw.value = '';
+      if (st) st.value = 'all';
+      renderProxyCancelTable();
+    }
+
+    function syncProtocolStateToViews(protocolId, isActive, payerAccountDisplay) {
+      const target = state.proxyCancelProtocols.find(p => p.id === protocolId);
+      if (!target) return;
+      target.productStatus = isActive ? 'active' : 'canceled';
+      target.platformStatus = isActive ? 'active' : 'canceled';
+      if (payerAccountDisplay) target.channelAccount = payerAccountDisplay;
+
+      if (target.syncTarget === 'admin') {
+        state.subActive = isActive;
+      } else if (target.syncTarget && target.syncTarget.startsWith('member:')) {
+        const mId = target.syncTarget.split(':')[1];
+        const mSub = state.memberSubscriptions.find(s => s.id === mId);
+        if (mSub) mSub.active = isActive;
+      }
+    }
+
+    function renderProxyCancelTable() {
+      const tbody = document.getElementById('sys-proxy-cancel-tbody');
+      const countEl = document.getElementById('proxy-cancel-count');
+      if (!tbody) return;
+
+      const kwEl = document.getElementById('proxy-cancel-kw');
+      const stEl = document.getElementById('proxy-cancel-status-filter');
+      const kw = kwEl ? kwEl.value.trim().toLowerCase() : '';
+      const stFilter = stEl ? stEl.value : 'all';
+
+      // 保证表格与当前管理后台/成员中心实时状态一致
+      const adminProto = state.proxyCancelProtocols.find(p => p.id === 'SUB20261020098001');
+      if (adminProto) {
+        adminProto.productStatus = state.subActive ? 'active' : 'canceled';
+        adminProto.platformStatus = state.subActive ? 'active' : 'canceled';
+        adminProto.channelAccount = `${state.payerChannel} · ${state.payerAccount}（${state.payerName}）`;
+      }
+      state.memberSubscriptions.forEach(ms => {
+        const mp = state.proxyCancelProtocols.find(p => p.id === ms.id);
+        if (mp) {
+          mp.productStatus = ms.active ? 'active' : 'canceled';
+          mp.platformStatus = ms.active ? 'active' : 'canceled';
+        }
+      });
+
+      const list = state.proxyCancelProtocols.filter(p => {
+        if (state.sysProxyScope !== 'all' && p.scope !== state.sysProxyScope) return false;
+        if (stFilter === 'active' && p.productStatus !== 'active') return false;
+        if (stFilter === 'canceled' && p.productStatus !== 'canceled') return false;
+        if (kw) {
+          const hay = `${p.id} ${p.targetLabel} ${p.productName} ${p.channelAccount}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      if (countEl) countEl.textContent = String(list.length);
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="9" style="text-align:center;padding:32px;color:#8c8c8c;">暂无匹配的连续订阅签约协议</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = list.map(p => {
+        const isActive = p.productStatus === 'active';
+        return `
+          <tr>
+            <td style="font-weight:500;">${p.id}</td>
+            <td>
+              <span class="invoice-type-tag ${p.scope === 'enterprise' ? 'sub' : 'onetime'}">
+                ${p.scope === 'enterprise' ? '指定企业' : '企业成员'}
+              </span>
+            </td>
+            <td>${p.targetLabel}</td>
+            <td>${p.productName}</td>
+            <td>${p.channelAccount}</td>
+            <td style="font-weight:600;color:#262626;">¥${formatMoney(p.amount)}/月</td>
+            <td>
+              <span class="sys-status-pill ${isActive ? 'active' : 'canceled'}">
+                ${isActive ? '● 自动续费生效中' : '● 已解约（已停扣）'}
+              </span>
+            </td>
+            <td>
+              <span class="sys-status-pill ${p.platformStatus === 'active' ? 'active' : 'canceled'}">
+                ${p.platformStatus === 'active' ? '● 支付宝签约中' : '● 支付宝已解约'}
+              </span>
+            </td>
+            <td>
+              ${isActive
+                ? `<a href="javascript:void(0)" style="color:#ff4d4f;font-weight:500;" onclick="openProxyCancelModal('${p.id}')">代客解约</a>`
+                : `<span style="color:#bfbfbf;">已解约</span>`}
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function openProxyCancelModal(protocolId) {
+      const target = state.proxyCancelProtocols.find(p => p.id === protocolId);
+      if (!target) return;
+      state.pendingProxyCancelId = protocolId;
+      document.getElementById('proxy-modal-id').textContent = target.id;
+      document.getElementById('proxy-modal-target').textContent = `${target.scope === 'enterprise' ? '企业' : '企业成员'} · ${target.targetLabel}`;
+      document.getElementById('proxy-modal-product').textContent = target.productName;
+      document.getElementById('proxy-modal-account').textContent = target.channelAccount;
+      document.getElementById('sys-proxy-cancel-modal').style.display = 'flex';
+    }
+
+    function closeProxyCancelModal() {
+      document.getElementById('sys-proxy-cancel-modal').style.display = 'none';
+    }
+
+    function confirmProxyCancel() {
+      const id = state.pendingProxyCancelId;
+      const target = state.proxyCancelProtocols.find(p => p.id === id);
+      if (!target) return;
+      const reason = document.getElementById('proxy-modal-reason').value.trim() || '客诉申请代客解约';
+      target.cancelReason = reason;
+      syncProtocolStateToViews(id, false);
+      closeProxyCancelModal();
+      renderProxyCancelTable();
+      updateUI();
+      if (state.consoleView === 'member') renderMemberPaySettings();
+      showToast(`接口解约成功！协议 ${id} 产品内状态与支付宝平台状态均已同步更新为「已解约」`);
+    }
+
+    /* 需求 3：系统后台 - 订单管理 > 线上订单（列表、新增下单、订单退订） */
+    const ONLINE_ENT_MAP = {
+      '金小猿的企业': { id: '687279086', plan: 'WPS 365 体验版', contact: '金小猿', phone: '13241839861' },
+      '香香的测试企业': { id: '303022330519', plan: 'WPS 365 体验版', contact: '张珊', phone: '13800134247' },
+      '测试分配': { id: '692715325', plan: 'WPS 365 商业基础版', contact: '测试管理员', phone: '13900131234' }
+    };
+
+    function resetSysOnlineOrderFilter() {
+      const kw = document.getElementById('online-order-kw');
+      const ct = document.getElementById('online-order-content-filter');
+      const sf = document.getElementById('online-order-sub-filter');
+      if (kw) kw.value = '';
+      if (ct) ct.value = 'all';
+      if (sf) sf.value = 'all';
+      renderSysOnlineOrdersTable();
+    }
+
+    function renderSysOnlineOrdersTable() {
+      const tbody = document.getElementById('sys-online-orders-tbody');
+      const countEl = document.getElementById('sys-online-order-count');
+      if (!tbody) return;
+
+      const kw = (document.getElementById('online-order-kw')?.value || '').trim().toLowerCase();
+      const ctFilter = document.getElementById('online-order-content-filter')?.value || 'all';
+      const subFilter = document.getElementById('online-order-sub-filter')?.value || 'all';
+
+      const list = state.sysOnlineOrders.filter(o => {
+        if (ctFilter !== 'all' && o.content !== ctFilter) return false;
+        if (subFilter === 'continuous' && !o.isContinuous) return false;
+        if (subFilter === 'normal' && o.isContinuous) return false;
+        if (kw) {
+          const hay = `${o.orderNo} ${o.entId} ${o.entName} ${o.packName}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      if (countEl) countEl.textContent = String(list.length);
+      tbody.innerHTML = list.map(o => `
+        <tr>
+          <td>
+            <a href="javascript:void(0)" style="color:#1890ff;" onclick="openSysOrderRefundModal('${o.orderNo}')">${o.orderNo}</a>
+            ${o.isContinuous ? '<span class="invoice-type-tag sub" style="margin-left:6px;">连续包月</span>' : ''}
+            ${o.refunded ? '<span class="invoice-type-tag onetime" style="margin-left:4px;color:#cf1322;background:#fff2f0;border-color:#ffccc7;">已退订</span>' : ''}
+          </td>
+          <td><a href="javascript:void(0)" style="color:#1890ff;">${o.entId}</a></td>
+          <td>${o.entName}</td>
+          <td>${o.content}</td>
+          <td>${o.pkgType}</td>
+          <td>${o.orderType}</td>
+          <td>${o.perfType}</td>
+          <td>${o.buyType}</td>
+          <td>
+            <div style="display:flex;align-items:center;gap:8px;white-space:nowrap;">
+              ${o.refunded
+                ? '<span style="color:#bfbfbf;">已退订</span>'
+                : `<a href="javascript:void(0)" style="color:#1890ff;" onclick="openSysOrderRefundModal('${o.orderNo}')">退订</a>`}
+              <span style="color:#e8e8e8;">|</span>
+              <a href="javascript:void(0)" style="color:#1890ff;" onclick="showToast('当前演示重点为下单与退订流程')">修改业绩归属 ▾</a>
+              <span style="color:#e8e8e8;">|</span>
+              <a href="javascript:void(0)" style="color:#1890ff;" onclick="showToast('连续包月订单不支持修改为汇款支付')">修改为汇款支付</a>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function openSysOnlineOrderCreate() {
+      document.getElementById('sys-online-order-list-view').style.display = 'none';
+      document.getElementById('sys-online-order-create-view').style.display = 'block';
+      onOnlineOrderEntChange();
+      recalcOnlineCreateOrder();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeSysOnlineOrderCreate() {
+      const listEl = document.getElementById('sys-online-order-list-view');
+      const createEl = document.getElementById('sys-online-order-create-view');
+      if (listEl) listEl.style.display = 'block';
+      if (createEl) createEl.style.display = 'none';
+    }
+
+    function onOnlineOrderEntChange() {
+      const entName = document.getElementById('online-create-ent-select').value;
+      const info = ONLINE_ENT_MAP[entName] || ONLINE_ENT_MAP['金小猿的企业'];
+      document.getElementById('online-create-ent-id').value = info.id;
+      document.getElementById('online-create-ent-plan').value = info.plan;
+      document.getElementById('online-create-contact').value = info.contact;
+      document.getElementById('online-create-phone').value = info.phone;
+    }
+
+    function changeOnlineCreateSets(delta) {
+      const input = document.getElementById('online-create-sets');
+      const next = (parseInt(input.value, 10) || 1) + delta;
+      if (next < 1) return;
+      input.value = next;
+      recalcOnlineCreateOrder();
+    }
+
+    function recalcOnlineCreateOrder() {
+      const packName = document.getElementById('online-create-pack-select').value;
+      const durUnit = document.getElementById('online-create-dur-unit').value;
+      const durNumEl = document.getElementById('online-create-dur-num');
+      const unitPriceEl = document.getElementById('online-create-unit-price');
+      const unitAddonEl = document.getElementById('online-create-unit-addon');
+      const effectEl = document.getElementById('online-create-effect-time');
+      const tipEl = document.getElementById('online-create-continuous-tip');
+      const sets = parseInt(document.getElementById('online-create-sets').value, 10) || 1;
+
+      const isFlag = packName.includes('商业旗舰版');
+      let unitPrice = 816.67;
+      let total = 0;
+
+      if (durUnit === 'continuous') {
+        durNumEl.value = 1;
+        durNumEl.disabled = true;
+        durNumEl.style.background = '#f5f5f5';
+        durNumEl.style.color = '#8c8c8c';
+        unitPrice = isFlag ? 49.92 : 816.67;
+        unitPriceEl.value = unitPrice.toFixed(2);
+        unitAddonEl.textContent = '元/月';
+        effectEl.value = '签约支付后立即生效（按月自动续期，首期至2026-12-29）';
+        effectEl.style.background = '#f0f7ff';
+        effectEl.style.color = '#1890ff';
+        effectEl.style.borderColor = '#bae0ff';
+        if (tipEl) tipEl.style.display = 'block';
+        total = sets * unitPrice;
+      } else if (durUnit === 'month') {
+        durNumEl.disabled = false;
+        durNumEl.style.background = '#ffffff';
+        durNumEl.style.color = '#262626';
+        const durNum = Math.max(1, parseInt(durNumEl.value, 10) || 1);
+        unitPrice = isFlag ? 59.00 : 980.00;
+        unitPriceEl.value = unitPrice.toFixed(2);
+        unitAddonEl.textContent = '元/月';
+        const endMonth = 11 + durNum;
+        const endYear = 2026 + Math.floor((endMonth - 1) / 12);
+        const normMonth = ((endMonth - 1) % 12) + 1;
+        effectEl.value = `2026-11-29 ~ ${endYear}-${String(normMonth).padStart(2, '0')}-29`;
+        effectEl.style.background = '#f5f5f5';
+        effectEl.style.color = '#595959';
+        effectEl.style.borderColor = '#d9d9d9';
+        if (tipEl) tipEl.style.display = 'none';
+        total = sets * durNum * unitPrice;
+      } else {
+        durNumEl.disabled = false;
+        durNumEl.style.background = '#ffffff';
+        durNumEl.style.color = '#262626';
+        const durNum = Math.max(1, parseInt(durNumEl.value, 10) || 1);
+        unitPrice = isFlag ? 599.00 : 9800.00;
+        unitPriceEl.value = unitPrice.toFixed(2);
+        unitAddonEl.textContent = '元/年';
+        effectEl.value = `2026-11-29 ~ ${2026 + durNum}-11-29`;
+        effectEl.style.background = '#f5f5f5';
+        effectEl.style.color = '#595959';
+        effectEl.style.borderColor = '#d9d9d9';
+        if (tipEl) tipEl.style.display = 'none';
+        total = sets * durNum * unitPrice;
+      }
+
+      document.getElementById('online-create-payable').value = total.toFixed(2);
+      document.getElementById('online-create-actual').value = total.toFixed(2);
+      syncOnlineCreateTotals();
+    }
+
+    function syncOnlineCreateTotals() {
+      const payable = parseFloat(document.getElementById('online-create-payable').value) || 0;
+      const actual = parseFloat(document.getElementById('online-create-actual').value) || 0;
+      document.getElementById('online-create-total-payable').textContent = `¥ ${payable.toFixed(2)} 元`;
+      document.getElementById('online-create-total-actual').textContent = `¥ ${actual.toFixed(2)} 元`;
+    }
+
+    function submitSysOnlineOrder() {
+      const entName = document.getElementById('online-create-ent-select').value;
+      const entId = document.getElementById('online-create-ent-id').value;
+      const contentType = document.getElementById('online-create-content-type').value;
+      const packName = document.getElementById('online-create-pack-select').value;
+      const orderType = document.getElementById('online-create-ordertype').value;
+      const durUnit = document.getElementById('online-create-dur-unit').value;
+      const durNum = parseInt(document.getElementById('online-create-dur-num').value, 10) || 1;
+      const sets = parseInt(document.getElementById('online-create-sets').value, 10) || 1;
+      const actual = parseFloat(document.getElementById('online-create-actual').value) || 0;
+      const isContinuous = durUnit === 'continuous';
+
+      const newOrderNo = 'P20261129' + String(Math.floor(100000000000 + Math.random() * 899999999999));
+      const newProtocolId = isContinuous ? ('SUB20261129' + String(Math.floor(100000 + Math.random() * 899999))) : null;
+
+      state.sysOnlineOrders.unshift({
+        orderNo: newOrderNo,
+        entId,
+        entName,
+        content: contentType,
+        pkgType: contentType === '权益包' ? '不可分配' : '-',
+        orderType: isContinuous ? `${orderType}(连续订阅)` : orderType,
+        perfType: orderType,
+        buyType: '企业购买',
+        isContinuous,
+        protocolId: newProtocolId,
+        packName,
+        qtyText: `${sets}套`,
+        durText: isContinuous ? '连续包月（首期）' : (durUnit === 'year' ? `${durNum}年` : `${durNum}个月`),
+        amount: actual,
+        refunded: false
+      });
+
+      document.getElementById('sys-succ-ent-name').textContent = entName;
+      document.getElementById('sys-succ-pay-link').textContent =
+        `https://plus.wps.cn/createPay?newOrderId=${newOrderNo}&comp_id=${entId}&source=admin_online_order`;
+      document.getElementById('sys-succ-proxy-upload-btn').style.display = isContinuous ? 'none' : 'inline-block';
+      document.getElementById('sys-succ-continuous-tip').style.display = isContinuous ? 'block' : 'none';
+      document.getElementById('sys-order-success-modal').style.display = 'flex';
+    }
+
+    function copySysOrderPayLink() {
+      showToast('已复制支付链接，可发送给企业用户打开并扫码签约/支付');
+    }
+
+    function closeSysOrderSuccessModal() {
+      document.getElementById('sys-order-success-modal').style.display = 'none';
+      closeSysOnlineOrderCreate();
+      renderSysOnlineOrdersTable();
+    }
+
+    function openSysOrderRefundModal(orderNo) {
+      const order = state.sysOnlineOrders.find(o => o.orderNo === orderNo);
+      if (!order) return;
+      state.pendingRefundOrderNo = orderNo;
+
+      document.getElementById('refund-modal-ent-name').textContent = order.entName;
+      document.getElementById('refund-modal-group-title').textContent = order.isContinuous
+        ? `${order.packName} (${order.qtyText} · 连续包月协议 ${order.protocolId || '生效中'})`
+        : `${order.packName} (${order.qtyText} · ${order.durText})`;
+      document.getElementById('refund-reason-input').value = '';
+
+      const tbody = document.getElementById('sys-refund-tbody');
+      tbody.innerHTML = `
+        <tr style="${order.isContinuous ? 'background:#f7faff;' : ''}">
+          <td><input type="checkbox" checked disabled /></td>
+          <td>
+            <div style="font-weight:500;">${order.orderNo}</div>
+            ${order.isContinuous ? `<div style="font-size:11px;color:#165dff;">协议：${order.protocolId || 'SUB20261020098001'}</div>` : ''}
+          </td>
+          <td>${order.content}</td>
+          <td>${order.orderType}</td>
+          <td>
+            <span>${order.packName}</span>
+            ${order.isContinuous ? '<span class="invoice-type-tag sub" style="margin-left:4px;">连续包月</span>' : ''}
+          </td>
+          <td>${order.qtyText}</td>
+          <td>
+            ${order.isContinuous
+              ? `<span style="color:#165dff;font-weight:500;">${order.durText}</span>`
+              : order.durText}
+          </td>
+          <td>
+            <div class="sys-refund-input-addon">
+              <input type="number" id="refund-amount-input" value="${order.amount.toFixed(2)}" step="0.01" />
+              <span>元</span>
+            </div>
+          </td>
+          <td>
+            <input type="text" class="sys-edit-control" id="refund-serial-input" placeholder="选填" style="width:105px;height:28px;" />
+          </td>
+          <td>
+            <div class="sys-refund-input-addon">
+              <input type="number" id="refund-convert-input" value="0" />
+              <span>元</span>
+            </div>
+          </td>
+        </tr>
+      `;
+      document.getElementById('sys-order-refund-modal').style.display = 'flex';
+    }
+
+    function closeSysOrderRefundModal() {
+      document.getElementById('sys-order-refund-modal').style.display = 'none';
+    }
+
+    function submitSysOrderRefund() {
+      const reason = document.getElementById('refund-reason-input').value.trim();
+      if (!reason) {
+        showToast('请输入退订订单的原因');
+        return;
+      }
+      const order = state.sysOnlineOrders.find(o => o.orderNo === state.pendingRefundOrderNo);
+      if (!order) return;
+
+      if (order.isContinuous) {
+        document.getElementById('refund-alert-prod-info').textContent =
+          `${order.packName} · 协议号 ${order.protocolId || 'SUB20261020098001'}`;
+        document.getElementById('sys-refund-continuous-alert-modal').style.display = 'flex';
+      } else {
+        order.refunded = true;
+        closeSysOrderRefundModal();
+        renderSysOnlineOrdersTable();
+        showToast(`订单 ${order.orderNo} 退订申请已提交并完成处理`);
+      }
+    }
+
+    function closeRefundContinuousAlertModal() {
+      document.getElementById('sys-refund-continuous-alert-modal').style.display = 'none';
+    }
+
+    function finalizeSysRefundOnly() {
+      const order = state.sysOnlineOrders.find(o => o.orderNo === state.pendingRefundOrderNo);
+      if (order) order.refunded = true;
+      closeRefundContinuousAlertModal();
+      closeSysOrderRefundModal();
+      renderSysOnlineOrdersTable();
+      showToast('已完成当前订单退订；已提示由用户自行前往管理后台或支付宝解除连续包月协议');
+    }
+
+    function finalizeSysRefundAndProxyCancel() {
+      const order = state.sysOnlineOrders.find(o => o.orderNo === state.pendingRefundOrderNo);
+      if (order) {
+        order.refunded = true;
+        if (order.protocolId) {
+          syncProtocolStateToViews(order.protocolId, false);
+        }
+      }
+      closeRefundContinuousAlertModal();
+      closeSysOrderRefundModal();
+      renderSysOnlineOrdersTable();
+      renderProxyCancelTable();
+      updateUI();
+      showToast(`已完成订单 ${order ? order.orderNo : ''} 退订，并已通过系统后台接口同步代客解约！`);
     }
 
     function renderSysProductTable() {
@@ -6204,17 +8492,47 @@
       document.getElementById('edit-pkg-product').value = target.product;
       document.getElementById('edit-pkg-name').value = target.name;
       document.getElementById('edit-pkg-uid').value = target.uid || ('wps_pkg_' + target.code);
-      document.getElementById('edit-pkg-year-price').value = target.yearPrice || (target.monthPrice * 10);
+      const yearVal = target.yearPrice || (target.monthPrice * 10);
+      document.getElementById('edit-pkg-year-price').value = yearVal;
       document.getElementById('edit-pkg-month-price').value = target.monthPrice;
       document.getElementById('edit-pkg-first-month-price').value =
         target.firstMonthPrice != null ? target.firstMonthPrice : Math.floor(target.monthPrice * 0.85);
-      document.getElementById('edit-pkg-continuous-price').value =
-        target.continuousMonthPrice != null ? target.continuousMonthPrice : '';
+
+      const modeEl = document.getElementById('edit-pkg-continuous-mode');
+      const priceEl = document.getElementById('edit-pkg-continuous-price');
+      const modeVal = target.continuousPriceMode === 'custom' ? 'custom' : 'standard';
+      if (modeEl) modeEl.value = modeVal;
+      if (priceEl) {
+        priceEl.value = target.continuousMonthPrice != null
+          ? target.continuousMonthPrice
+          : calcStandardMonthPrice(yearVal);
+      }
 
       syncEditPkgSwitchUI();
+      onContinuousPriceModeChange();
+      onEditPkgYearPriceInput();
       document.getElementById('sys-pkg-list-view').style.display = 'none';
       document.getElementById('sys-pkg-edit-view').style.display = 'block';
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function onContinuousPriceModeChange() {
+      const modeEl = document.getElementById('edit-pkg-continuous-mode');
+      const previewEl = document.getElementById('edit-pkg-continuous-standard-preview');
+      const customGroupEl = document.getElementById('edit-pkg-continuous-custom-group');
+      if (!modeEl || !previewEl || !customGroupEl) return;
+      const isCustom = modeEl.value === 'custom';
+      previewEl.style.display = isCustom ? 'none' : 'block';
+      customGroupEl.style.display = isCustom ? 'flex' : 'none';
+    }
+
+    function onEditPkgYearPriceInput() {
+      const yearEl = document.getElementById('edit-pkg-year-price');
+      const calcValEl = document.getElementById('edit-pkg-standard-calc-val');
+      if (!yearEl || !calcValEl) return;
+      const yearVal = parseFloat(yearEl.value);
+      const stdVal = !isNaN(yearVal) && yearVal > 0 ? calcStandardMonthPrice(yearVal) : 0;
+      calcValEl.textContent = '¥' + stdVal.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
     }
 
     function closeSysPkgEdit() {
@@ -6255,8 +8573,14 @@
       const newMonthPrice = parseFloat(document.getElementById('edit-pkg-month-price').value);
       const newYearPrice = parseFloat(document.getElementById('edit-pkg-year-price').value);
       const newFirstMonthPrice = parseFloat(document.getElementById('edit-pkg-first-month-price').value);
+      const contMode = document.getElementById('edit-pkg-continuous-mode').value;
       const rawContinuousVal = document.getElementById('edit-pkg-continuous-price').value.trim();
-      const newContinuousPrice = rawContinuousVal === '' ? null : parseFloat(rawContinuousVal);
+      const newContinuousPrice = rawContinuousVal === '' ? NaN : parseFloat(rawContinuousVal);
+
+      if (target && state.editingPkgAllowContinuous && contMode === 'custom' && (isNaN(newContinuousPrice) || newContinuousPrice < 0)) {
+        showToast('选择「运营配置价格」时，请输入有效的连续包月价格');
+        return;
+      }
 
       if (newName) target.name = newName;
       target.product = newProduct;
@@ -6267,9 +8591,10 @@
         if (!isNaN(newFirstMonthPrice) && newFirstMonthPrice >= 0) {
           target.firstMonthPrice = newFirstMonthPrice;
         }
-        target.continuousMonthPrice = (newContinuousPrice !== null && !isNaN(newContinuousPrice) && newContinuousPrice >= 0)
+        target.continuousPriceMode = contMode;
+        target.continuousMonthPrice = contMode === 'custom'
           ? newContinuousPrice
-          : null;
+          : calcStandardMonthPrice(target.yearPrice);
       }
 
       checkAndEnforceContinuousLimit();
@@ -6278,8 +8603,12 @@
       if (!target.allowContinuous) {
         showToast(`已保存「${target.name}」配置（连续订阅：关闭）`);
       } else {
-        const effectiveContPrice = target.continuousMonthPrice != null ? target.continuousMonthPrice : target.monthPrice;
-        const contNote = target.continuousMonthPrice != null ? `¥${effectiveContPrice}/月` : `留空，按月单价 ¥${target.monthPrice}/月`;
+        const effectiveContPrice = target.continuousPriceMode === 'custom'
+          ? target.continuousMonthPrice
+          : calcStandardMonthPrice(target.yearPrice);
+        const contNote = target.continuousPriceMode === 'custom'
+          ? `运营配置价 ¥${effectiveContPrice}/月`
+          : `标准月套餐价格（年单价/12 = ¥${effectiveContPrice}/月）`;
         showToast(`已保存「${target.name}」配置（首月优惠：¥${target.firstMonthPrice}/月，连续包月价：${contNote}）`);
       }
     }
@@ -6406,15 +8735,18 @@
     }
 
     function quickTestOverLimitOnPurchase() {
-      // 确保购买套数 3 套（3 × 833 = 2499 元 > 2000 元上限），跳转购买页直接展示置灰与自动切换 1 个月效果
-      if (state.autoDebitLimit >= 2499) {
+      // 确保购买套数超过上限，跳转购买页直接展示置灰与自动切换 1 个月效果
+      if (state.autoDebitLimit >= 2400) {
         state.autoDebitLimit = 2000;
       }
-      state.quotaSets = Math.floor(state.autoDebitLimit / CONTINUOUS_MONTH_UNIT_PRICE) + 1;
+      const { continuousUnitPrice } = getPackPricing();
+      state.quotaSets = Math.floor(state.autoDebitLimit / continuousUnitPrice) + 1;
       document.getElementById('quota-sets-input').value = state.quotaSets;
+      const pmodalSetsEl = document.getElementById('pmodal-sets-input');
+      if (pmodalSetsEl) pmodalSetsEl.value = state.quotaSets;
       state.quotaDuration = 'month';
       switchConsoleView('purchase');
-      showToast(`已模拟选购 ${state.quotaSets} 套（连续包月 ¥${state.quotaSets * CONTINUOUS_MONTH_UNIT_PRICE} > 上限 ¥${state.autoDebitLimit}），「连续包月」已置灰并自动切换到「1个月」`);
+      showToast(`已模拟选购 ${state.quotaSets} 套（连续包月 ¥${+(state.quotaSets * continuousUnitPrice).toFixed(2)} > 上限 ¥${state.autoDebitLimit}），「连续包月」已置灰并自动切换到「1个月」`);
     }
 
     /* ==================== 管理后台：发票合同 > 发票管理（按月/汇总开票 & 与一次性订单分拆不合并） ==================== */
@@ -6647,7 +8979,8 @@
 
     function renderPaymentTable(planInfo, durLabel) {
       const tbody = document.getElementById('pay-table-tbody');
-      const quotaName = state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包';
+      const { packTitle } = getPackPricing();
+      const quotaName = packTitle || (state.quotaPack === 'basic' ? 'AI 智点基础包' : 'AI 智点高级包');
       let quotaExpire = '2026-11-20';
       if (state.quotaDuration === 'continuous') {
         quotaExpire = '自动续期';
@@ -6673,7 +9006,7 @@
         </tr>
       `);
 
-      if (state.basePkgChecked) {
+      if (state.basePkgChecked && state.purchaseLayoutMode === 'normal') {
         const pkgExpireYear = 2026 + state.seatYears;
         rows.push(`
           <tr>
@@ -6698,7 +9031,8 @@
 
     function goToPaymentPage() {
       if (state.quotaDuration === 'continuous') {
-        const agreed = document.getElementById('agree-renew-checkbox').classList.contains('checked');
+        const activeCheckboxId = state.purchaseLayoutMode === 'modal' ? 'pmodal-agree-checkbox' : 'agree-renew-checkbox';
+        const agreed = document.getElementById(activeCheckboxId).classList.contains('checked');
         if (!agreed) {
           showToast('请先阅读并勾选同意《自动续费协议》');
           return;
@@ -6710,6 +9044,7 @@
       updateUI();
       document.getElementById('purchase-scenario-bar').style.display = 'none';
       document.getElementById('page-purchase').style.display = 'none';
+      document.getElementById('page-purchase-modal').style.display = 'none';
       document.getElementById('page-admin').style.display = 'none';
       document.getElementById('page-notify').style.display = 'none';
       document.getElementById('page-member').style.display = 'none';
@@ -6723,7 +9058,8 @@
       document.getElementById('page-notify').style.display = 'none';
       document.getElementById('page-member').style.display = 'none';
       document.getElementById('purchase-scenario-bar').style.display = 'flex';
-      document.getElementById('page-purchase').style.display = 'flex';
+      document.getElementById('page-purchase').style.display = state.purchaseLayoutMode === 'normal' ? 'flex' : 'none';
+      document.getElementById('page-purchase-modal').style.display = state.purchaseLayoutMode === 'modal' ? 'flex' : 'none';
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -6805,9 +9141,31 @@
     }
 
     /* ==================== 控制台状态：用户通知交互 ==================== */
+    function updateNotifyCounts(unreadAdd) {
+      const imItems = document.querySelectorAll('#notify-im-feed .notify-scene-item');
+      const payerItems = document.querySelectorAll('#notify-im-feed .notify-scene-item[data-scene="payer"]');
+      const allBtn = document.getElementById('notify-filter-all');
+      if (allBtn) allBtn.textContent = `全部通知（${imItems.length}）`;
+      const payerCountEl = document.getElementById('notify-payer-count');
+      if (payerCountEl) {
+        payerCountEl.textContent = String(payerItems.length);
+        payerCountEl.style.display = payerItems.length > 0 ? 'inline-block' : 'none';
+      }
+      if (unreadAdd && state.consoleView !== 'notify') {
+        const tabBadge = document.getElementById('notify-tab-badge');
+        if (tabBadge) {
+          const cur = parseInt(tabBadge.textContent, 10) || 0;
+          tabBadge.textContent = String(cur + unreadAdd);
+          tabBadge.style.display = 'inline-block';
+        }
+      }
+    }
+
     function filterNotifyScene(scene) {
       state.notifyFilter = scene;
       document.getElementById('notify-filter-all').classList.toggle('active', scene === 'all');
+      const payerBtn = document.getElementById('notify-filter-payer');
+      if (payerBtn) payerBtn.classList.toggle('active', scene === 'payer');
       document.getElementById('notify-filter-success').classList.toggle('active', scene === 'success');
       document.getElementById('notify-filter-fail').classList.toggle('active', scene === 'fail');
       document.getElementById('notify-filter-renew').classList.toggle('active', scene === 'renew');
@@ -6818,22 +9176,136 @@
       });
     }
 
-    /* ==================== 控制台状态：成员订单中心（订单记录 & 发票管理） ==================== */
+    /* ==================== 控制台状态：成员订单中心（订单记录 / 发票管理 / 支付设置） ==================== */
     function switchMemberSubPage(sub) {
       state.memberSubPage = sub;
       document.getElementById('member-nav-orders').classList.toggle('active', sub === 'orders');
       document.getElementById('member-nav-invoice').classList.toggle('active', sub === 'invoice');
+      document.getElementById('member-nav-paysettings').classList.toggle('active', sub === 'paysettings');
 
       document.getElementById('member-subview-orders').style.display = sub === 'orders' ? 'block' : 'none';
       document.getElementById('member-subview-invoice').style.display = sub === 'invoice' ? 'block' : 'none';
+      document.getElementById('member-subview-paysettings').style.display = sub === 'paysettings' ? 'block' : 'none';
 
       if (sub === 'orders') {
         renderMemberOrdersList();
-      } else {
+      } else if (sub === 'invoice') {
         renderMemberOrderDropdown();
         renderMemberInvoiceTitles();
         renderMemberInvoiceRecords();
+      } else if (sub === 'paysettings') {
+        renderMemberPaySettings();
       }
+    }
+
+    function renderMemberPaySettings() {
+      const cardsEl = document.getElementById('member-paysettings-cards');
+      const logsEl = document.getElementById('member-paysettings-logs-tbody');
+      if (cardsEl) {
+        cardsEl.innerHTML = state.memberSubscriptions.map(sub => `
+          <div class="sub-detail-card">
+            <div class="sub-card-top">
+              <div class="sub-product-info">
+                <span class="sub-product-name">${sub.productName}</span>
+                <span class="status-tag ${sub.active ? 'active' : 'canceled'}">
+                  ${sub.active ? '● 自动续费生效中' : `● 已关闭自动续费（当期至 ${sub.nextDate}）`}
+                </span>
+              </div>
+              <div class="sub-actions-group">
+                <button
+                  type="button"
+                  class="admin-btn ${sub.active ? 'danger-outline' : 'primary'}"
+                  onclick="toggleMemberSubStatus('${sub.id}')"
+                >
+                  ${sub.active ? '关闭自动续费' : '重新开启自动续费'}
+                </button>
+              </div>
+            </div>
+            <div class="sub-info-grid">
+              <div class="sub-info-item">
+                <span class="sub-info-label">扣款账号与签约人</span>
+                <div class="sub-info-value">${sub.channel}（${sub.account}）</div>
+                <span class="sub-info-subtext">成员自助购买绑定账户</span>
+              </div>
+              <div class="sub-info-item">
+                <span class="sub-info-label">扣款周期与状态</span>
+                <div class="sub-info-value">${sub.cycleText}</div>
+                <span class="sub-info-subtext">
+                  ${sub.active ? `下次扣款日：${sub.nextDate}（扣款前站内信提醒）` : `已停止下期自动扣款，当期权益保留至 ${sub.nextDate}`}
+                </span>
+              </div>
+              <div class="sub-info-item">
+                <span class="sub-info-label">每期扣款金额</span>
+                <div class="sub-info-value" style="color:#f04134;font-size:18px;font-weight:700;">¥${formatMoney(sub.amount)} / 月</div>
+                <span class="sub-info-subtext">${sub.spec}</span>
+              </div>
+              <div class="sub-info-item">
+                <span class="sub-info-label">签约协议编号</span>
+                <div class="sub-info-value">${sub.id}</div>
+                <span class="sub-info-subtext">签约时间：${sub.signTime}</span>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+      if (logsEl) {
+        logsEl.innerHTML = state.memberSubLogs.map(log => `
+          <tr>
+            <td>${log.orderNo}</td>
+            <td>${log.product}</td>
+            <td>${log.period}</td>
+            <td>${log.payTime}</td>
+            <td>${log.account}</td>
+            <td>¥${formatMoney(log.amount)}</td>
+            <td><span style="color:#00b42a;font-weight:500;">${log.status}</span></td>
+            <td>
+              <div class="pay-table-actions">
+                <a href="javascript:void(0)" onclick="switchMemberSubPage('invoice')">去开具发票</a>|
+                <a href="javascript:void(0)" onclick="openAgreementModal(event)">查看协议</a>
+              </div>
+            </td>
+          </tr>
+        `).join('');
+      }
+    }
+
+    function toggleMemberSubStatus(subId) {
+      const target = state.memberSubscriptions.find(s => s.id === subId);
+      if (!target) return;
+      if (target.active) {
+        target.active = false;
+        syncProtocolStateToViews(subId, false);
+        renderMemberPaySettings();
+        renderProxyCancelTable();
+        showToast(`已关闭「${target.productName}」自动续费，当期权益保留至 ${target.nextDate}`);
+      } else {
+        openMemberResignModal(subId);
+      }
+    }
+
+    function openMemberResignModal(subId) {
+      const target = state.memberSubscriptions.find(s => s.id === subId);
+      if (!target) return;
+      state.pendingMemberResignId = subId;
+      document.getElementById('mresign-product-name').textContent = target.productName;
+      document.getElementById('mresign-amount').textContent = `¥${formatMoney(target.amount)} / 月`;
+      document.getElementById('mresign-next-date').textContent = target.nextDate;
+      document.getElementById('member-resign-modal').style.display = 'flex';
+    }
+
+    function closeMemberResignModal() {
+      document.getElementById('member-resign-modal').style.display = 'none';
+    }
+
+    function confirmMemberResignScan() {
+      const target = state.memberSubscriptions.find(s => s.id === state.pendingMemberResignId);
+      if (!target) return;
+      target.active = true;
+      syncProtocolStateToViews(target.id, true);
+      closeMemberResignModal();
+      renderMemberPaySettings();
+      renderProxyCancelTable();
+      showToast(`扫码重签成功！已重新开启「${target.productName}」自动续费`);
     }
 
     function renderMemberOrdersList() {
@@ -7156,6 +9628,14 @@
     }
 
     function openChangePayerModal() {
+      const { packTitle } = getPackPricing();
+      const prodEl = document.getElementById('cp-current-product');
+      const payerEl = document.getElementById('cp-current-payer');
+      if (prodEl) prodEl.textContent = `${packTitle || 'AI 智点基础包'}（连续包月）`;
+      if (payerEl) payerEl.textContent = `${state.payerChannel}（${state.payerAccount} · ${state.payerName}）`;
+      document.getElementById('change-payer-step1').style.display = 'block';
+      document.getElementById('change-payer-step2').style.display = 'none';
+      document.getElementById('cp-step1-btn').style.display = 'inline-block';
       document.getElementById('change-payer-modal').style.display = 'flex';
     }
 
@@ -7163,18 +9643,99 @@
       document.getElementById('change-payer-modal').style.display = 'none';
     }
 
-    function confirmChangePayer() {
-      const nameVal = document.getElementById('input-payer-name').value.trim() || '李明';
-      const channelVal = document.getElementById('input-payer-channel').value;
-      const phoneVal = document.getElementById('input-payer-phone').value.trim() || '139****8866';
+    function proceedChangePayerQrStep() {
+      document.getElementById('change-payer-step1').style.display = 'none';
+      document.getElementById('cp-step1-btn').style.display = 'none';
+      document.getElementById('change-payer-step2').style.display = 'block';
+      showToast('已立即解约原扣款人协议（当期不退、权益保留），请新扣款人使用支付宝扫码签约');
+    }
 
-      state.payerName = nameVal;
-      state.payerChannel = channelVal;
-      state.payerAccount = phoneVal;
+    function simulateNewPayerScanSign() {
+      const oldName = state.payerName;
+      const oldChannel = state.payerChannel;
+      const oldAccount = state.payerAccount;
+
+      const nextIsLiMing = !state.payerAccount.includes('139');
+      state.payerName = nextIsLiMing ? '李明' : '王芳';
+      state.payerChannel = '支付宝';
+      state.payerAccount = nextIsLiMing ? '139****8866' : '136****6622';
       state.subActive = true;
       closeChangePayerModal();
       updateUI();
-      showToast(`已成功更换扣款人为：${channelVal}（${phoneVal} · ${nameVal}）`);
+
+      const { continuousUnitPrice, packTitle } = getPackPricing();
+      const monthlyAmount = formatMoney(state.quotaSets * continuousUnitPrice);
+      const productLabel = packTitle || 'AI 智点基础包';
+
+      const oldMsg = `您好，企业「香香的测试企业」订阅的「${productLabel}（连续包月）」已由管理员在管理后台发起「更换扣款人」，您原绑定的${oldChannel}（${oldAccount}）代扣协议已于今日立即解约（解约原因：企业更换扣款人，原扣款账号授权终止）。当期已生效权益不影响，下个周期起将不再从您的账户扣款。`;
+      const newMsg = `您好，您已扫码完成企业「香香的测试企业」订阅的「${productLabel}（连续包月）」代扣协议签署，当前已改签绑定您的${state.payerChannel}账户（${state.payerAccount}）。本次签约扣款 ¥0.00，将从下个计费周期（2026-11-20）起按期从您的账户自动扣款 ¥${monthlyAmount}/月。`;
+
+      // 写入「用户通知」中心（站内消息 + 短信）
+      const imFeed = document.getElementById('notify-im-feed');
+      const smsList = document.querySelector('#page-notify .sms-list');
+      if (imFeed) {
+        imFeed.insertAdjacentHTML('afterbegin', `
+          <div class="notify-scene-item" data-scene="payer">
+            <div class="im-time-divider">刚刚 · 更换扣款人触发（给原付款人）</div>
+            <div class="im-msg-row">
+              <div class="im-bot-avatar">🧾</div>
+              <div class="im-msg-card" style="border-color:#ffccc7;">
+                <div class="im-msg-card-header warn">
+                  <span>【原付款人 ${oldName} · ${oldAccount}】代扣协议已解约通知</span>
+                  <span style="font-size:10px;background:#ff4d4f;color:#fff;padding:1px 6px;border-radius:10px;">NEW</span>
+                </div>
+                <div class="im-msg-card-body">${oldMsg}</div>
+              </div>
+            </div>
+          </div>
+          <div class="notify-scene-item" data-scene="payer">
+            <div class="im-time-divider">刚刚 · 更换扣款人触发（给现付款人）</div>
+            <div class="im-msg-row">
+              <div class="im-bot-avatar">🧾</div>
+              <div class="im-msg-card" style="border-color:#bae0ff;">
+                <div class="im-msg-card-header">
+                  <span>【现付款人 ${state.payerName} · ${state.payerAccount}】账户改签成功通知</span>
+                  <span style="font-size:10px;background:#165dff;color:#fff;padding:1px 6px;border-radius:10px;">NEW</span>
+                </div>
+                <div class="im-msg-card-body">${newMsg}</div>
+              </div>
+            </div>
+          </div>
+        `);
+        imFeed.scrollTop = 0;
+      }
+      if (smsList) {
+        smsList.insertAdjacentHTML('afterbegin', `
+          <div class="sms-item-box notify-scene-item" data-scene="payer" style="border-color:#ffccc7;background:#fffafa;">
+            <div class="sms-item-meta">
+              <span class="sms-tag fail">发送给原付款人（${oldName} · ${oldAccount}） · NEW</span>
+              <span>刚刚 · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">【WPS 365】${oldMsg}</div>
+          </div>
+          <div class="sms-item-box notify-scene-item" data-scene="payer" style="border-color:#bae0ff;background:#f7faff;">
+            <div class="sms-item-meta">
+              <span class="sms-tag success">发送给现付款人（${state.payerName} · ${state.payerAccount}） · NEW</span>
+              <span>刚刚 · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">【WPS 365】${newMsg}</div>
+          </div>
+        `);
+      }
+      updateNotifyCounts(2);
+      filterNotifyScene('all');
+
+      document.getElementById('dual-old-head').textContent = `📩 原付款人（${oldName} · ${oldAccount}）`;
+      document.getElementById('dual-old-body').innerHTML = `<div><strong>【协议已解约通知】</strong></div><div style="margin-top:4px;">${oldMsg}</div>`;
+      document.getElementById('dual-new-head').textContent = `📩 现付款人（${state.payerName} · ${state.payerAccount}）`;
+      document.getElementById('dual-new-body').innerHTML = `<div><strong>【改签新账户通知】</strong></div><div style="margin-top:4px;">${newMsg}</div>`;
+      document.getElementById('payer-notify-result-modal').style.display = 'flex';
+
+      showToast(`已完成扫码重签并触发原/现付款人双端通知！`);
+    }
+
+    function closePayerNotifyResultModal() {
+      document.getElementById('payer-notify-result-modal').style.display = 'none';
     }
 
     function openAgreementModal(e) {
@@ -7209,6 +9770,9 @@
     } else if (window.location.hash === '#sys') {
       switchConsoleView('sys');
       switchSysSubPage('sub');
+    } else if (window.location.hash === '#sys-online') {
+      switchConsoleView('sys');
+      switchSysSubPage('onlineOrder');
     } else if (window.location.hash === '#sys-pkg') {
       switchConsoleView('sys');
       switchSysSubPage('pkg');
@@ -7227,6 +9791,12 @@
     } else if (window.location.hash === '#member-invoice') {
       switchConsoleView('member');
       switchMemberSubPage('invoice');
+    } else if (window.location.hash === '#member-paysettings') {
+      switchConsoleView('member');
+      switchMemberSubPage('paysettings');
+    } else if (window.location.hash === '#purchase-modal') {
+      switchConsoleView('purchase');
+      switchPurchaseLayout('modal');
     } else if (window.location.hash === '#purchase-upgrade') {
       switchConsoleView('purchase');
       switchPurchaseScenario('upgrade');
