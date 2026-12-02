@@ -1411,62 +1411,62 @@
       cursor: pointer;
     }
 
-    /* 支付宝自动续费手机界面（复刻截图2） */
+    /* 支付宝自动续费手机界面（严格复刻截图2） */
     #mobile-view-ali {
       flex: 1;
       display: flex;
       flex-direction: column;
-      background: linear-gradient(180deg, #e9f1ff 0%, #f5f7fa 36%, #f5f7fa 100%);
-      padding: 0 16px 20px;
+      background: linear-gradient(180deg, #e5f1ff 0%, #f4f7fb 40%, #f5f7fa 100%);
+      padding: 0 16px 16px;
     }
 
     .ali-header {
       text-align: center;
-      margin-top: 8px;
-      margin-bottom: 24px;
+      margin-top: 4px;
+      margin-bottom: 18px;
     }
 
     .ali-merchant-icon {
-      width: 56px;
-      height: 56px;
+      width: 52px;
+      height: 52px;
       border-radius: 12px;
-      background: #3d7eff;
+      background: linear-gradient(180deg, #1b9af7 0%, #0b78e3 100%);
       color: #ffffff;
       margin: 0 auto;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 24px;
-      box-shadow: 0 4px 12px rgba(61, 126, 255, 0.25);
+      box-shadow: 0 4px 12px rgba(22, 119, 255, 0.22);
     }
 
     .ali-merchant-name {
       margin-top: 10px;
       font-size: 15px;
-      font-weight: 600;
+      font-weight: 500;
       color: #1f2329;
     }
 
     .ali-amount {
-      margin-top: 14px;
-      font-size: 40px;
+      margin-top: 10px;
+      font-size: 38px;
       font-weight: 700;
       color: #1f2329;
       letter-spacing: -0.5px;
+      line-height: 1.1;
     }
 
     .ali-amount .yen {
-      font-size: 26px;
+      font-size: 24px;
       margin-right: 2px;
     }
 
     .ali-meta-rows {
-      padding: 0 8px;
-      margin-bottom: 16px;
+      padding: 0 4px;
+      margin-bottom: 14px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      font-size: 14px;
+      gap: 10px;
+      font-size: 13px;
     }
 
     .ali-meta-row {
@@ -1487,8 +1487,9 @@
     .ali-card {
       background: #ffffff;
       border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
+      padding: 14px 14px 16px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
     }
 
     .ali-card-head {
@@ -1509,24 +1510,87 @@
       color: #8f959e;
     }
 
-    .ali-deduct-inner {
-      background: #f6f8fc;
-      border-radius: 8px;
-      padding: 14px 16px;
+    .ali-timeline {
+      position: relative;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .ali-timeline::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 22px;
+      bottom: 22px;
+      border-left: 1.5px dashed #3b82f6;
+    }
+
+    .ali-step-box {
+      position: relative;
+      border-radius: 10px;
+      padding: 10px 12px 10px 8px;
       display: flex;
       align-items: center;
-      gap: 18px;
+      gap: 10px;
+    }
+
+    .ali-step-box::before {
+      content: "";
+      position: absolute;
+      left: -13.5px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #1677ff;
+    }
+
+    .ali-step-box.first {
+      background: #f7f9fc;
+    }
+
+    .ali-step-box.next {
+      background: linear-gradient(90deg, #f3f8ff 0%, #dbeeff 100%);
+    }
+
+    .ali-step-pill {
+      width: 22px;
+      padding: 6px 0;
+      border-radius: 11px;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.25;
+      text-align: center;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ali-step-pill.first {
+      background: #e6f0ff;
+      color: #2f7bff;
+    }
+
+    .ali-step-pill.next {
+      background: linear-gradient(180deg, #2790ff 0%, #1668ff 100%);
+      color: #ffffff;
     }
 
     .ali-deduct-price {
-      font-size: 24px;
+      font-size: 20px;
       font-weight: 700;
-      color: #1f2329;
+      color: #1677ff;
       flex-shrink: 0;
+      min-width: 82px;
     }
 
     .ali-deduct-price .yen {
-      font-size: 16px;
+      font-size: 14px;
       margin-right: 1px;
     }
 
@@ -1534,46 +1598,47 @@
       display: flex;
       flex-direction: column;
       gap: 2px;
-      font-size: 12px;
-      color: #646a73;
+      font-size: 11px;
+      color: #8f959e;
     }
 
     .ali-deduct-info strong {
       font-size: 13px;
-      color: #1f2329;
+      color: #1677ff;
       font-weight: 600;
     }
 
     .ali-method-card {
       background: #ffffff;
       border-radius: 12px;
-      padding: 15px 16px;
+      padding: 14px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       font-size: 14px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
     }
 
     .ali-footer {
       margin-top: auto;
       text-align: center;
-      padding: 0 12px 14px;
+      padding: 12px 8px 10px;
     }
 
     .ali-agree-text {
       font-size: 12px;
       color: #4e5969;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .ali-agree-text a {
-      color: #4b659b;
+      color: #3678ff;
     }
 
     .ali-submit-btn {
       width: 100%;
-      height: 46px;
-      background: #3678ff;
+      height: 44px;
+      background: linear-gradient(90deg, #1ea1ff 0%, #1677ff 100%);
       color: #ffffff;
       font-size: 16px;
       font-weight: 500;
@@ -4099,6 +4164,77 @@
       border: 1px solid #e5e6eb;
     }
 
+    /* 系统后台：连续订阅设置 > 扣款前提醒配置与免提醒企业名单 */
+    .sys-remind-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(220px, 1fr));
+      gap: 14px 20px;
+      align-items: start;
+    }
+
+    .sys-remind-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      color: #262626;
+    }
+
+    .sys-remind-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #595959;
+    }
+
+    .sys-remind-targets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      padding: 6px 0;
+    }
+
+    .sys-remind-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #262626;
+      cursor: pointer;
+    }
+
+    .sys-remind-summary-bar {
+      margin-top: 12px;
+      padding: 8px 12px;
+      background: #f0f7ff;
+      border: 1px solid #bae0ff;
+      border-radius: 4px;
+      font-size: 12px;
+      color: #0958d9;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .sys-exclude-box {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px dashed #e8e8e8;
+    }
+
+    .sys-exclude-add-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 10px 0 12px;
+      padding: 10px 12px;
+      background: #fafafa;
+      border: 1px solid #f0f0f0;
+      border-radius: 4px;
+    }
+
     /* 线上订单 - 新增订单表单（复刻截图2） */
     .sys-order-section {
       margin-top: 18px;
@@ -4509,7 +4645,7 @@
             <div class="order-item-sub" id="summary-quota-sub">1套 × 连续包月</div>
             <div class="auto-renew-order-tip" id="auto-renew-order-tip">
               <div><strong>自动续费说明：</strong>下次扣款时间 <span id="next-deduct-date">2026/11/20</span>，扣款金额 ￥<span id="next-deduct-amount">816.67</span> 元</div>
-              <div>扣款前X日提醒，随时可关。</div>
+              <div>扣款前<span id="purchase-remind-days">5</span>日提醒，随时可关。</div>
             </div>
             <div class="upgrade-summary-box" id="upgrade-summary-box">
               <div><strong>变更签约明细：</strong></div>
@@ -4688,7 +4824,7 @@
 
             <!-- 补全：弹窗样式下的自动续费说明 -->
             <div class="pmodal-auto-renew-box" id="pmodal-auto-renew-box">
-              <strong>自动续费说明：</strong>本次购买后按月自动续费，下次扣款时间 <span id="pmodal-next-deduct-date">2026/11/20</span>，扣款金额 ￥<span id="pmodal-next-deduct-amount">140.00</span> 元，<strong>扣款前X日提醒，随时可关。</strong>
+              <strong>自动续费说明：</strong>本次购买后按月自动续费，下次扣款时间 <span id="pmodal-next-deduct-date">2026/11/20</span>，扣款金额 ￥<span id="pmodal-next-deduct-amount">140.00</span> 元，<strong>扣款前<span id="pmodal-remind-days">5</span>日提醒，随时可关。</strong>
             </div>
           </div>
         </div>
@@ -4815,11 +4951,11 @@
           <div class="qr-bottom-bar" id="qr-bottom-bar">请打开手机支付宝，扫一扫完成支付</div>
         </div>
 
-        <!-- 需求 1：支付页自动续费说明换行格式 -->
+        <!-- 需求 1：支付页自动续费说明换行格式（带出商品名称与扣款周期起止） -->
         <div class="qr-side-auto-renew-desc" id="pay-auto-renew-desc">
           <div class="desc-title">自动续费：</div>
-          <span class="desc-bullet">· 下个月开始，按照<span class="highlight-price" id="pay-monthly-deduct-text">￥980/月</span>发起自动扣费；</span>
-          <span class="desc-bullet">· 每月将持续按月定期扣款，直至您根据我们的服务条款取消服务；</span>
+          <span class="desc-bullet">· <span id="pay-auto-renew-product-name">「AI 智点基础包」</span>将按 <span class="highlight-price" id="pay-monthly-deduct-text">￥816.67/月</span> 进行自动扣费；</span>
+          <span class="desc-bullet">· 自 <span id="pay-auto-renew-start-date">2026年11月20日</span> 开始，每月 <span id="pay-auto-renew-day">20</span> 日将持续按月定期付款，直至您根据我们的服务条款取消服务；</span>
           <span class="desc-bullet">· 您可在续费日前至少 3 天，前往「<a href="javascript:void(0)" onclick="switchConsoleView('admin')">管理后台-订单权益-支付设置页</a>」关闭自动续费</span>
         </div>
       </div>
@@ -4911,36 +5047,53 @@
           </div>
         </div>
 
-        <!-- 支付宝自动续费手机界面（参考截图2，内容换成 WPS 365） -->
+        <!-- 支付宝自动续费手机界面（严格复刻截图2） -->
         <div id="mobile-view-ali">
           <div class="ali-header">
-            <div class="ali-merchant-icon">🏪</div>
-            <div class="ali-merchant-name">WPS 365 | 金山办公</div>
-            <div class="ali-amount"><span class="yen">¥</span><span id="ali-mobile-total-amount">1975.00</span></div>
+            <div class="ali-merchant-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 9.5V19C4 19.5523 4.44772 20 5 20H12.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M3 6.5L5 4H19L21 6.5V8.5C21 9.60457 20.1046 10.5 19 10.5C17.8954 10.5 17 9.60457 17 8.5C17 9.60457 16.1046 10.5 15 10.5C13.8954 10.5 13 9.60457 13 8.5C13 9.60457 12.1046 10.5 11 10.5C9.89543 10.5 9 9.60457 9 8.5C9 9.60457 8.10457 10.5 7 10.5C5.89543 10.5 5 9.60457 5 8.5V10.5H3V6.5Z" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="17" cy="16.5" r="4" fill="#ffffff"/>
+                <text x="17" y="18.7" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1677ff">¥</text>
+              </svg>
+            </div>
+            <div class="ali-merchant-name" id="ali-mobile-header-title">AI 智点基础包-自动续费</div>
+            <div class="ali-amount"><span class="yen">¥</span><span id="ali-mobile-total-amount">816.67</span></div>
           </div>
 
           <div class="ali-meta-rows">
             <div class="ali-meta-row">
               <span class="ali-meta-label">服务内容</span>
-              <span class="ali-meta-val" id="ali-mobile-service-name">AI 智点基础包</span>
+              <span class="ali-meta-val" id="ali-mobile-service-name">AI 智点基础包（连续包月）</span>
             </div>
             <div class="ali-meta-row">
               <span class="ali-meta-label">服务商户</span>
-              <span class="ali-meta-val">WPS 365 | 金山办公</span>
+              <span class="ali-meta-val">金山办公（WPS 365）</span>
             </div>
           </div>
 
           <div class="ali-card">
             <div class="ali-card-head">
-              <span class="ali-card-title">扣款详情</span>
+              <span class="ali-card-title">自动续费说明</span>
               <span class="ali-card-note">可随时取消，取消后不再扣款</span>
             </div>
-            <div class="ali-deduct-inner">
-              <div class="ali-deduct-price"><span class="yen">¥</span><span id="ali-mobile-monthly-price">980.00</span></div>
-              <div class="ali-deduct-info">
-                <strong>每隔1个月扣款</strong>
-                <span id="ali-mobile-sets-text">共计1套额度包</span>
-                <span>预计下次扣款时间 2026-11-20</span>
+            <div class="ali-timeline">
+              <div class="ali-step-box first">
+                <div class="ali-step-pill first"><span>首</span><span>次</span></div>
+                <div class="ali-deduct-price"><span class="yen">¥</span><span id="ali-mobile-first-price">816.67</span></div>
+                <div class="ali-deduct-info">
+                  <strong>首次扣款</strong>
+                </div>
+              </div>
+              <div class="ali-step-box next">
+                <div class="ali-step-pill next"><span>后</span><span>续</span></div>
+                <div class="ali-deduct-price"><span class="yen">¥</span><span id="ali-mobile-monthly-price">816.67</span></div>
+                <div class="ali-deduct-info">
+                  <strong>每隔1个月扣款</strong>
+                  <span>预计下次扣款时间2026-11-20</span>
+                  <span id="ali-mobile-sets-text" style="display:none;">共计1套额度包</span>
+                </div>
               </div>
             </div>
           </div>
@@ -4951,7 +5104,7 @@
           </div>
 
           <div class="ali-footer">
-            <div class="ali-agree-text">查看并同意协议<a href="javascript:void(0)" onclick="openAgreementModal(event)">《付款授权服务协议》</a></div>
+            <div class="ali-agree-text">查看并同意协议 <a href="javascript:void(0)" onclick="openAgreementModal(event)">《付款授权服务协议》</a></div>
             <button type="button" class="ali-submit-btn" onclick="completeMobilePayment('ali')">付款并开通</button>
           </div>
         </div>
@@ -5395,29 +5548,145 @@
               <button type="button" class="sys-top-btn" onclick="SwitchToPurchaseVerify()">前往购买页验证拦截效果</button>
             </div>
 
-            <!-- 自动扣款金额上限全局配置栏 -->
-            <div class="sys-cap-config-bar">
-              <div class="sys-cap-left">
-                <span class="sys-cap-title">🛡️ 连续包月自动扣款金额上限设置：</span>
-                <div class="sys-cap-input-group">
-                  <span>单笔自动续费订单金额上限</span>
-                  <input type="number" class="sys-cap-input" id="sys-cap-limit-input" value="2000" min="100" step="100" />
-                  <span>元</span>
-                  <button type="button" class="sys-btn-query" onclick="saveAutoDebitCap()">保存上限配置</button>
+            <!-- 页面内子 Tab 导航（将互不相关的 3 个能力拆分为独立子页签） -->
+            <div class="sys-ent-tabs" style="margin-top:12px;">
+              <div class="sys-ent-tab active" id="sys-sub-tab-cap" style="font-size:13px;" onclick="switchSysSubTab('cap')">自动扣款金额上限</div>
+              <div class="sys-ent-tab" id="sys-sub-tab-remind" style="font-size:13px;" onclick="switchSysSubTab('remind')">扣款前提醒规则</div>
+              <div class="sys-ent-tab" id="sys-sub-tab-proxy" style="font-size:13px;" onclick="switchSysSubTab('proxy')">代客解约管理</div>
+            </div>
+
+            <!-- 子 Tab 1：自动扣款金额上限 -->
+            <div id="sys-sub-panel-cap">
+              <!-- 自动扣款金额上限全局配置栏 -->
+              <div class="sys-cap-config-bar">
+                <div class="sys-cap-left">
+                  <span class="sys-cap-title">🛡️ 连续包月自动扣款金额上限设置：</span>
+                  <div class="sys-cap-input-group">
+                    <span>单笔自动续费订单金额上限</span>
+                    <input type="number" class="sys-cap-input" id="sys-cap-limit-input" value="2000" min="100" step="100" />
+                    <span>元</span>
+                    <button type="button" class="sys-btn-query" onclick="saveAutoDebitCap()">保存上限配置</button>
+                  </div>
+                  <span class="sys-cap-hint" id="sys-cap-rule-desc">
+                    （当前生效上限：<strong id="sys-cap-current-val" style="color:#1890ff;">2000</strong> 元；当购买页所选连续包月商品金额超过该上限时，将自动置灰“连续包月”并切换至“1个月”，悬停提示“订单金额超过<span id="sys-cap-tip-preview">2000</span>元，无法选择自动续费，可选择单次采购”）
+                  </span>
                 </div>
-                <span class="sys-cap-hint" id="sys-cap-rule-desc">
-                  （当前生效上限：<strong id="sys-cap-current-val" style="color:#1890ff;">2000</strong> 元；当购买页所选连续包月商品金额超过该上限时，将自动置灰“连续包月”并切换至“1个月”，悬停提示“订单金额超过<span id="sys-cap-tip-preview">2000</span>元，无法选择自动续费，可选择单次采购”）
-                </span>
-              </div>
-              <div style="display:flex;align-items:center;gap:8px;">
-                <button type="button" class="sys-btn-clear" style="border-color:#91caff;color:#1890ff;" onclick="quickTestOverLimitOnPurchase()">
-                  ⚡ 一键模拟超限并跳转购买页预览
-                </button>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <button type="button" class="sys-btn-clear" style="border-color:#91caff;color:#1890ff;" onclick="quickTestOverLimitOnPurchase()">
+                    ⚡ 一键模拟超限并跳转购买页预览
+                  </button>
+                </div>
               </div>
             </div>
 
-            <!-- 需求 4：代客解约入口（支持指定企业或指定企业成员解除自动续费协议） -->
-            <div class="sys-proxy-panel">
+            <!-- 子 Tab 2：扣款前提醒规则与免提醒企业配置 -->
+            <div id="sys-sub-panel-remind" style="display:none;">
+              <div class="sys-proxy-panel">
+                <div class="sys-proxy-header">
+                  <div>
+                    <div class="sys-proxy-title">🔔 连续包月扣款前提醒规则配置</div>
+                    <div style="font-size:12px;color:#8c8c8c;margin-top:2px;">
+                      统一配置扣款前提醒提前天数、触达频率与发送对象，并支持配置对指定企业不发送提醒
+                    </div>
+                  </div>
+                  <label class="sys-remind-check" style="font-weight:500;">
+                    <input type="checkbox" id="sys-remind-enabled-checkbox" checked onchange="toggleSysRemindEnabled()" />
+                    <span>开启扣款前自动提醒</span>
+                  </label>
+                </div>
+
+                <div class="sys-proxy-body" id="sys-remind-config-body">
+                  <div class="sys-remind-grid">
+                    <div class="sys-remind-field">
+                      <span class="sys-remind-label">扣款前提醒天数（X 天）</span>
+                      <div style="display:flex;align-items:center;gap:8px;">
+                        <span>扣款前</span>
+                        <input type="number" class="sys-cap-input" id="sys-remind-days-input" value="5" min="1" max="30" style="width:76px;" />
+                        <span>天发送提醒</span>
+                      </div>
+                    </div>
+
+                    <div class="sys-remind-field">
+                      <span class="sys-remind-label">发送提醒频率</span>
+                      <select class="sys-edit-control" id="sys-remind-freq-select" style="height:30px;">
+                        <option value="once">仅提醒 1 次（扣款前第 X 天发送）</option>
+                        <option value="twice">提醒 2 次（扣款前第 X 天 &amp; 扣款前 1 天）</option>
+                        <option value="daily">每天提醒 1 次（扣款前 X 天起至扣款前 1 天）</option>
+                      </select>
+                    </div>
+
+                    <div class="sys-remind-field">
+                      <span class="sys-remind-label">发送对象（支持多选）</span>
+                      <div class="sys-remind-targets">
+                        <label class="sys-remind-check">
+                          <input type="checkbox" id="sys-remind-target-super" value="企业超级管理员" checked />
+                          <span>企业超级管理员</span>
+                        </label>
+                        <label class="sys-remind-check">
+                          <input type="checkbox" id="sys-remind-target-payer" value="签约扣款人" checked />
+                          <span>签约扣款人</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sys-remind-summary-bar">
+                    <span id="sys-remind-effective-summary">
+                      当前生效规则：扣款前 5 天发送，仅提醒 1 次（扣款前第 X 天发送），发送对象：企业超级管理员、签约扣款人
+                    </span>
+                    <button type="button" class="sys-btn-query" onclick="saveSysRemindConfig()">保存提醒规则</button>
+                  </div>
+
+                  <!-- 指定企业免提醒名单 -->
+                  <div class="sys-exclude-box">
+                    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+                      <div>
+                        <div style="font-size:13px;font-weight:600;color:#262626;">🚫 指定企业不发送提醒名单（免打扰配置）</div>
+                        <div style="font-size:12px;color:#8c8c8c;margin-top:2px;">
+                          名单内企业在自动扣款前将不会收到站内信与短信提醒（不影响正常扣款与协议状态）
+                        </div>
+                      </div>
+                      <span style="font-size:12px;color:#595959;">已配置 <strong id="sys-remind-exclude-count" style="color:#1890ff;">1</strong> 家免提醒企业</span>
+                    </div>
+
+                    <div class="sys-exclude-add-row">
+                      <span style="font-size:12px;color:#595959;">快捷选择企业：</span>
+                      <select class="sys-filter-control" id="sys-exclude-ent-preset" style="width:210px;" onchange="onRemindExcludePresetChange()">
+                        <option value="">-- 可选择预设企业或手动输入 --</option>
+                        <option value="303022330519|香香的测试企业">香香的测试企业（303022330519）</option>
+                        <option value="687279086|金小猿的企业">金小猿的企业（687279086）</option>
+                        <option value="692715325|测试分配">测试分配（692715325）</option>
+                        <option value="658090540|电子合同测试用企业">电子合同测试用企业（658090540）</option>
+                      </select>
+                      <input type="text" class="sys-filter-control" id="sys-exclude-ent-id" placeholder="企业 ID（如 303022330519）" style="width:170px;" />
+                      <input type="text" class="sys-filter-control" id="sys-exclude-ent-name" placeholder="企业名称" style="width:160px;" />
+                      <input type="text" class="sys-filter-control" id="sys-exclude-reason" placeholder="免提醒原因（选填，如客户要求免打扰）" style="width:210px;" />
+                      <button type="button" class="sys-btn-query" onclick="addRemindExcludeEnterprise()">+ 添加不提醒企业</button>
+                    </div>
+
+                    <table class="sys-table">
+                      <thead>
+                        <tr>
+                          <th>企业 ID</th>
+                          <th>企业名称</th>
+                          <th>免提醒说明 / 原因</th>
+                          <th>操作人</th>
+                          <th>添加时间</th>
+                          <th>操作</th>
+                        </tr>
+                      </thead>
+                      <tbody id="sys-remind-exclude-tbody">
+                        <!-- 由 JS 渲染 -->
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 子 Tab 3：代客解约管理（支持指定企业或指定企业成员解除自动续费协议） -->
+            <div id="sys-sub-panel-proxy" style="display:none;">
+              <div class="sys-proxy-panel">
               <div class="sys-proxy-header">
                 <div>
                   <div class="sys-proxy-title">🔓 代客解约管理（客诉应急解除连续包月协议）</div>
@@ -5474,6 +5743,7 @@
                     <!-- 由 JS 渲染 -->
                   </tbody>
                 </table>
+              </div>
               </div>
             </div>
           </div>
@@ -6981,7 +7251,15 @@
       editingPkgCode: null,
       editingPkgAllowContinuous: true,
       sysEnterprise: '冰淇淋公司',
+      sysSubTab: 'cap',            // 'cap' | 'remind' | 'proxy'
       autoDebitLimit: 2000,        // 自动扣款金额上限（元），默认 2000 元
+      remindEnabled: true,         // 是否开启扣款前提醒
+      remindBeforeDays: 5,         // 扣款前 X 天提醒
+      remindFrequency: 'once',     // 'once' | 'twice' | 'daily'
+      remindTargets: ['企业超级管理员', '签约扣款人'],
+      remindExcludedEnterprises: [
+        { entId: '692715325', entName: '测试分配', reason: '内部测试企业，免发续费提醒', operator: '黄雅娟', addedAt: '2026-11-28 14:20' }
+      ],
       quotaPack: 'basic',          // 'basic' | 'pro'
       quotaSets: 1,
       quotaDuration: 'continuous', // 'continuous' | 'month' | 'year'
@@ -7762,6 +8040,8 @@
       // 5. 同步支付页数据
       const monthlyAmount = +(state.quotaSets * continuousUnitPrice).toFixed(2);
       document.getElementById('pay-page-amount').textContent = formatMoney(grandTotal);
+      const payProdNameEl = document.getElementById('pay-auto-renew-product-name');
+      if (payProdNameEl) payProdNameEl.textContent = `「${quotaPackTitle}」`;
       document.getElementById('pay-monthly-deduct-text').textContent = `￥${formatMoney(monthlyAmount)}/月`;
       document.getElementById('pay-auto-renew-desc').style.display = isContinuous ? 'block' : 'none';
 
@@ -7774,10 +8054,14 @@
         ? `本次为变更签约：升级为「${quotaPackTitle}」每月自动续费，扣费金额为${monthlyAmount}元/月。新协议签约成功后将自动解约原「AI 智点基础包」代扣协议。`
         : `该线上 ${quotaPackTitle}服务每月自动续费，扣费金额为${monthlyAmount}元/月。服务到期当天自动通过微信支付为你发起扣费，自动延长服务有效期。服务关闭后将不再继续扣费。`;
 
+      const aliHeaderEl = document.getElementById('ali-mobile-header-title');
+      if (aliHeaderEl) aliHeaderEl.textContent = `${quotaPackTitle}-自动续费`;
       document.getElementById('ali-mobile-total-amount').textContent = grandTotal.toFixed(2);
       document.getElementById('ali-mobile-service-name').textContent = isUpgrade
         ? `${quotaPackTitle}（变更签约替换套餐A）`
-        : quotaPackTitle;
+        : `${quotaPackTitle}（连续包月）`;
+      const aliFirstPriceEl = document.getElementById('ali-mobile-first-price');
+      if (aliFirstPriceEl) aliFirstPriceEl.textContent = grandTotal.toFixed(2);
       document.getElementById('ali-mobile-monthly-price').textContent = monthlyAmount.toFixed(2);
       document.getElementById('ali-mobile-sets-text').textContent = `共计${state.quotaSets}套额度包`;
 
@@ -7796,13 +8080,31 @@
       const statusTag = document.getElementById('admin-sub-status-tag');
       const toggleBtn = document.getElementById('admin-toggle-renew-btn');
       const remindText = document.getElementById('admin-deduct-remind');
+      const isDemoEntExcluded = state.remindExcludedEnterprises.some(e => e.entId === '303022330519');
+      const freqTextMap = {
+        once: '仅提醒1次',
+        twice: '提醒2次',
+        daily: '每天提醒1次'
+      };
+      const prDaysEl = document.getElementById('purchase-remind-days');
+      const pmDaysEl = document.getElementById('pmodal-remind-days');
+      if (prDaysEl) prDaysEl.textContent = state.remindBeforeDays;
+      if (pmDaysEl) pmDaysEl.textContent = state.remindBeforeDays;
+
       if (state.subActive) {
         statusTag.className = 'status-tag active';
         statusTag.textContent = '● 自动续费生效中';
         toggleBtn.className = 'admin-btn danger-outline';
         toggleBtn.textContent = '关闭自动续费';
         toggleBtn.onclick = openCancelRenewModal;
-        remindText.textContent = '下次扣款日：2026-11-20（扣款前 5 日短信/站内信提醒超管与扣款人）';
+        if (!state.remindEnabled) {
+          remindText.textContent = '下次扣款日：2026-11-20（系统后台已全局关闭扣款前提醒）';
+        } else if (isDemoEntExcluded) {
+          remindText.textContent = '下次扣款日：2026-11-20（当前企业已配置在免提醒名单中，扣款前不发送提醒）';
+        } else {
+          const tText = state.remindTargets.length > 0 ? state.remindTargets.join('、') : '暂未选择发送对象';
+          remindText.textContent = `下次扣款日：2026-11-20（扣款前 ${state.remindBeforeDays} 日 · ${freqTextMap[state.remindFrequency] || '仅提醒1次'} · 提醒${tText}）`;
+        }
       } else {
         statusTag.className = 'status-tag canceled';
         statusTag.textContent = '● 已关闭自动续费（当期至 2026-11-20）';
@@ -7828,6 +8130,7 @@
       renderSysEnterpriseOrdersTable();
       renderInvoiceOrderTable();
       renderInvoiceRecordsTable();
+      renderSysRemindPanel();
       renderProxyCancelTable();
     }
 
@@ -7958,7 +8261,7 @@
       if (onlineView) onlineView.style.display = sub === 'onlineOrder' ? 'block' : 'none';
 
       if (sub === 'sub') {
-        renderProxyCancelTable();
+        switchSysSubTab(state.sysSubTab || 'cap');
       } else if (sub === 'pkg') {
         closeSysPkgEdit();
         renderSysProductTable();
@@ -7968,6 +8271,168 @@
         closeSysOnlineOrderCreate();
         renderSysOnlineOrdersTable();
       }
+    }
+
+    /* 系统后台：连续订阅设置页内子 Tab 切换（自动扣款金额上限 / 扣款前提醒规则 / 代客解约管理） */
+    function switchSysSubTab(tab) {
+      state.sysSubTab = tab;
+      const capTab = document.getElementById('sys-sub-tab-cap');
+      const remindTab = document.getElementById('sys-sub-tab-remind');
+      const proxyTab = document.getElementById('sys-sub-tab-proxy');
+      if (capTab) capTab.classList.toggle('active', tab === 'cap');
+      if (remindTab) remindTab.classList.toggle('active', tab === 'remind');
+      if (proxyTab) proxyTab.classList.toggle('active', tab === 'proxy');
+
+      const capPanel = document.getElementById('sys-sub-panel-cap');
+      const remindPanel = document.getElementById('sys-sub-panel-remind');
+      const proxyPanel = document.getElementById('sys-sub-panel-proxy');
+      if (capPanel) capPanel.style.display = tab === 'cap' ? 'block' : 'none';
+      if (remindPanel) remindPanel.style.display = tab === 'remind' ? 'block' : 'none';
+      if (proxyPanel) proxyPanel.style.display = tab === 'proxy' ? 'block' : 'none';
+
+      if (tab === 'remind') {
+        renderSysRemindPanel();
+      } else if (tab === 'proxy') {
+        renderProxyCancelTable();
+      }
+    }
+
+    /* 系统后台：连续订阅设置 > 扣款前提醒规则与免提醒企业名单 */
+    function renderSysRemindPanel() {
+      const enabledCb = document.getElementById('sys-remind-enabled-checkbox');
+      const bodyEl = document.getElementById('sys-remind-config-body');
+      const daysInput = document.getElementById('sys-remind-days-input');
+      const freqSelect = document.getElementById('sys-remind-freq-select');
+      const cbSuper = document.getElementById('sys-remind-target-super');
+      const cbPayer = document.getElementById('sys-remind-target-payer');
+      const summaryEl = document.getElementById('sys-remind-effective-summary');
+
+      if (enabledCb) enabledCb.checked = state.remindEnabled;
+      if (bodyEl) {
+        bodyEl.style.opacity = state.remindEnabled ? '1' : '0.55';
+      }
+      if (daysInput && document.activeElement !== daysInput) daysInput.value = state.remindBeforeDays;
+      if (freqSelect) freqSelect.value = state.remindFrequency;
+      if (cbSuper) cbSuper.checked = state.remindTargets.includes('企业超级管理员');
+      if (cbPayer) cbPayer.checked = state.remindTargets.includes('签约扣款人');
+
+      const freqFullMap = {
+        once: '仅提醒 1 次（扣款前第 X 天发送）',
+        twice: '提醒 2 次（扣款前第 X 天 & 扣款前 1 天）',
+        daily: '每天提醒 1 次（扣款前 X 天起至扣款前 1 天）'
+      };
+      if (summaryEl) {
+        if (!state.remindEnabled) {
+          summaryEl.textContent = '当前状态：已关闭扣款前自动提醒（所有企业均不发送扣款前提醒）';
+        } else {
+          const targetStr = state.remindTargets.length ? state.remindTargets.join('、') : '未勾选发送对象';
+          summaryEl.textContent = `当前生效规则：扣款前 ${state.remindBeforeDays} 天起，${freqFullMap[state.remindFrequency] || freqFullMap.once}，发送对象：${targetStr}（已豁免 ${state.remindExcludedEnterprises.length} 家企业）`;
+        }
+      }
+
+      const tbody = document.getElementById('sys-remind-exclude-tbody');
+      const countEl = document.getElementById('sys-remind-exclude-count');
+      if (countEl) countEl.textContent = String(state.remindExcludedEnterprises.length);
+      if (tbody) {
+        if (state.remindExcludedEnterprises.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:24px;color:#8c8c8c;">暂无免提醒企业，当前所有企业均按上方规则正常接收提醒</td></tr>';
+        } else {
+          tbody.innerHTML = state.remindExcludedEnterprises.map(item => `
+            <tr>
+              <td><span style="color:#1890ff;font-weight:500;">${item.entId}</span></td>
+              <td style="font-weight:500;">${item.entName}</td>
+              <td>${item.reason || '-'}</td>
+              <td>${item.operator}</td>
+              <td>${item.addedAt}</td>
+              <td>
+                <a href="javascript:void(0)" style="color:#ff4d4f;" onclick="removeRemindExcludeEnterprise('${item.entId}')">移出名单</a>
+              </td>
+            </tr>
+          `).join('');
+        }
+      }
+    }
+
+    function toggleSysRemindEnabled() {
+      const cb = document.getElementById('sys-remind-enabled-checkbox');
+      state.remindEnabled = cb ? cb.checked : true;
+      updateUI();
+      showToast(state.remindEnabled ? '已开启扣款前自动提醒' : '已关闭扣款前自动提醒');
+    }
+
+    function saveSysRemindConfig() {
+      const daysVal = parseInt(document.getElementById('sys-remind-days-input')?.value, 10);
+      if (!daysVal || daysVal < 1 || daysVal > 30) {
+        showToast('请输入有效的提前提醒天数（1 ~ 30 天）');
+        return;
+      }
+      const freq = document.getElementById('sys-remind-freq-select')?.value || 'once';
+      const targets = [];
+      [
+        'sys-remind-target-super',
+        'sys-remind-target-payer'
+      ].forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.checked) targets.push(el.value);
+      });
+      if (state.remindEnabled && targets.length === 0) {
+        showToast('请至少选择一个发送对象');
+        return;
+      }
+
+      state.remindBeforeDays = daysVal;
+      state.remindFrequency = freq;
+      state.remindTargets = targets;
+      updateUI();
+      showToast(`已保存提醒规则：扣款前 ${daysVal} 天提醒，发送对象（${targets.join('、')}）`);
+    }
+
+    function onRemindExcludePresetChange() {
+      const val = document.getElementById('sys-exclude-ent-preset')?.value || '';
+      if (!val) return;
+      const [entId, entName] = val.split('|');
+      const idEl = document.getElementById('sys-exclude-ent-id');
+      const nameEl = document.getElementById('sys-exclude-ent-name');
+      if (idEl) idEl.value = entId || '';
+      if (nameEl) nameEl.value = entName || '';
+    }
+
+    function addRemindExcludeEnterprise() {
+      const idEl = document.getElementById('sys-exclude-ent-id');
+      const nameEl = document.getElementById('sys-exclude-ent-name');
+      const reasonEl = document.getElementById('sys-exclude-reason');
+      const entId = (idEl?.value || '').trim();
+      const entName = (nameEl?.value || '').trim();
+      const reason = (reasonEl?.value || '').trim() || '运营配置指定企业不发送提醒';
+
+      if (!entId || !entName) {
+        showToast('请先选择预设企业，或填写完整的企业 ID 与企业名称');
+        return;
+      }
+      if (state.remindExcludedEnterprises.some(e => e.entId === entId)) {
+        showToast(`企业「${entName}（${entId}）」已在免提醒名单中`);
+        return;
+      }
+      state.remindExcludedEnterprises.unshift({
+        entId,
+        entName,
+        reason,
+        operator: '黄雅娟',
+        addedAt: '2026-12-02 19:35'
+      });
+      if (document.getElementById('sys-exclude-ent-preset')) document.getElementById('sys-exclude-ent-preset').value = '';
+      if (idEl) idEl.value = '';
+      if (nameEl) nameEl.value = '';
+      if (reasonEl) reasonEl.value = '';
+      updateUI();
+      showToast(`已将「${entName}（${entId}）」加入不发送提醒名单`);
+    }
+
+    function removeRemindExcludeEnterprise(entId) {
+      const target = state.remindExcludedEnterprises.find(e => e.entId === entId);
+      state.remindExcludedEnterprises = state.remindExcludedEnterprises.filter(e => e.entId !== entId);
+      updateUI();
+      showToast(`已将「${target ? target.entName : entId}」移出免提醒名单，恢复正常发送扣款前提醒`);
     }
 
     /* 需求 4：系统后台 - 连续订阅设置 > 代客解约管理 */
@@ -9117,8 +9582,8 @@
       const statusbar = document.getElementById('mobile-statusbar');
       const navbar = document.getElementById('mobile-navbar');
       if (ch === 'ali') {
-        statusbar.style.background = '#e9f1ff';
-        navbar.style.background = '#e9f1ff';
+        statusbar.style.background = '#e5f1ff';
+        navbar.style.background = '#e5f1ff';
       } else {
         statusbar.style.background = '#ffffff';
         navbar.style.background = '#ffffff';
