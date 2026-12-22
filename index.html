@@ -3513,6 +3513,7 @@
     .sms-tag.success { background: #e8ffea; color: #009a29; }
     .sms-tag.fail { background: #ffece8; color: #f53f3f; }
     .sms-tag.renew { background: #fff7e8; color: #d25f00; }
+    .sms-tag.resign { background: #f2ecff; color: #5b21b6; }
 
     .sms-bubble {
       background: #e9edf5;
@@ -7462,6 +7463,14 @@
                     <option value="upgrade">升级</option>
                   </select>
                 </div>
+
+                <div class="promo-field" id="promo-cycle-field">
+                  <span class="promo-field-label">参与周期：</span>
+                  <label class="sys-remind-check" style="font-size:12px;">
+                    <input type="checkbox" id="promo-cycle-once-year" checked onchange="state.promoOncePerYear = this.checked" />
+                    <span>一年内仅限领取一次</span>
+                  </label>
+                </div>
               </div>
             </div>
 
@@ -7574,11 +7583,12 @@
         <div style="font-size:12px;color:#646a73;margin-top:2px;">展示连续包月全生命周期消息触达：扣款成功权益生效通知、扣款失败通知、断约续购邀请/通知</div>
       </div>
       <div class="notify-filter-pills">
-        <button type="button" class="notify-filter-btn active" id="notify-filter-all" onclick="filterNotifyScene('all')">全部通知（3）</button>
+        <button type="button" class="notify-filter-btn active" id="notify-filter-all" onclick="filterNotifyScene('all')">全部通知（4）</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-payer" onclick="filterNotifyScene('payer')">更换扣款人通知<span id="notify-payer-count" style="display:none;margin-left:4px;background:#ff4d4f;color:#ffffff;border-radius:10px;padding:0 5px;font-size:10px;">0</span></button>
         <button type="button" class="notify-filter-btn" id="notify-filter-success" onclick="filterNotifyScene('success')">扣款成功权益生效</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-fail" onclick="filterNotifyScene('fail')">扣款失败提醒</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-renew" onclick="filterNotifyScene('renew')">断约续购邀请</button>
+        <button type="button" class="notify-filter-btn" id="notify-filter-resign" onclick="filterNotifyScene('resign')">离职场景通知</button>
       </div>
     </div>
 
@@ -7662,6 +7672,25 @@
                 </div>
               </div>
             </div>
+
+            <!-- 通知 4：离职场景 · 企业购买（发送给企业超管，超管仍在企业内可接收站内消息） -->
+            <div class="notify-scene-item" data-scene="resign">
+              <div class="im-time-divider">12月22日 11:30</div>
+              <div class="im-msg-row">
+                <div class="im-bot-avatar">🧾</div>
+                <div class="im-msg-card" style="border-color:#ffd591;">
+                  <div class="im-msg-card-header warn">
+                    <span>原扣款人已离职，请尽快更换扣款人</span>
+                  </div>
+                  <div class="im-msg-card-body">
+                    您企业「香香的测试企业」订阅的「AI 智点基础包（连续包月）」原签约扣款人已离职。为避免下个周期企业权益无法正常续上，请尽快前往管理后台更换扣款人并完成重新签约。
+                  </div>
+                  <div class="im-msg-card-footer">
+                    <button type="button" class="im-msg-action-btn" onclick="switchConsoleView('admin');switchAdminSubPage('paysettings');">立即更换扣款人</button>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -7701,6 +7730,36 @@
             </div>
             <div class="sms-bubble">
               【WPS 365】断约续购邀请：您企业的「AI 智点基础包」连续订阅服务已因扣款失败自动断约，当前剩余智点权益将于3日后到期。点击 https://365.wps.cn/renew 立即重新续购连续包月，继续尊享月单价85折（833元/月）保障企业AI办公不断档！
+            </div>
+          </div>
+
+          <div class="sms-item-box notify-scene-item" data-scene="resign" style="border-color:#d3adf7;background:#fcfaff;">
+            <div class="sms-item-meta">
+              <span class="sms-tag resign">离职场景 · 成员自购（发送给扣款人）</span>
+              <span>接收人：离职成员（原扣款人） · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">
+              【WPS 365】连续订阅解约通知：检测到您已从企业「香香的测试企业」离职，您个人自购的「AI 智点基础包（连续包月）」代扣协议已解约。当期剩余权益可正常使用至本周期结束，下个周期起将不再从您的账户自动扣款。
+            </div>
+          </div>
+
+          <div class="sms-item-box notify-scene-item" data-scene="resign" style="border-color:#d3adf7;background:#fcfaff;">
+            <div class="sms-item-meta">
+              <span class="sms-tag resign">离职场景 · 企业购买（发送给扣款人）</span>
+              <span>接收人：离职原扣款人（138****4247） · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">
+              【WPS 365】连续订阅提醒：检测到您已从企业「香香的测试企业」离职，您为该企业签约的「AI 智点基础包（连续包月）」仍绑定您的扣款账户。为避免下个周期继续扣款，请尽快前往支付宝「免密支付/自动扣款」自行解约，或联系企业管理员在管理后台更换扣款人。
+            </div>
+          </div>
+
+          <div class="sms-item-box notify-scene-item" data-scene="resign" style="border-color:#ffd591;background:#fffcf5;">
+            <div class="sms-item-meta">
+              <span class="sms-tag resign" style="background:#fff7e6;color:#d46b08;">离职场景 · 企业购买（发送给企业超管）</span>
+              <span>接收人：企业超级管理员 · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">
+              【WPS 365】重要提醒：您企业「香香的测试企业」订阅的「AI 智点基础包（连续包月）」原签约扣款人已离职。为避免下个周期企业权益无法正常续上，请尽快登录「企业管理后台 > 订单权益 > 支付设置」更换扣款人并完成重新签约。
             </div>
           </div>
         </div>
@@ -8462,6 +8521,7 @@
       sysSubPage: 'sub',           // 'sub' (连续订阅设置) | 'pkg' (套餐配置) | 'ent' (企业信息) | 'onlineOrder' (线上订单) | 'promo' (促销管理)
       sysProxyScope: 'all',        // 'all' | 'enterprise' | 'member'
       promoActivityType: 'first_month',
+      promoOncePerYear: true,
       promoSelectedCodes: ['33105'],
       promoDraftCodes: ['33105'],
       promoModalTab: 'all',
@@ -10233,6 +10293,11 @@
       const hintEl = document.getElementById('promo-product-filter-hint');
       if (hintEl) hintEl.style.display = isFirstMonth ? 'inline-block' : 'none';
 
+      const cycleFieldEl = document.getElementById('promo-cycle-field');
+      if (cycleFieldEl) cycleFieldEl.style.display = isFirstMonth ? 'flex' : 'none';
+      const cycleCb = document.getElementById('promo-cycle-once-year');
+      if (cycleCb) cycleCb.checked = !!state.promoOncePerYear;
+
       const tagsEl = document.getElementById('promo-selected-tags');
       if (tagsEl) {
         if (state.promoSelectedCodes.length === 0) {
@@ -10513,7 +10578,11 @@
           showToast('请填写有效的「首月立减」优惠金额');
           return;
         }
-        showToast(`已保存「${subName}」（首月优惠 · 首月立减 ¥${firstTier.firstMonthCut}，已关联 ${state.promoSelectedCodes.length} 个连续订阅商品）`);
+        const cycleCb = document.getElementById('promo-cycle-once-year');
+        const oncePerYear = cycleCb ? !!cycleCb.checked : !!state.promoOncePerYear;
+        state.promoOncePerYear = oncePerYear;
+        const cycleDesc = oncePerYear ? ' · 一年内仅限领取一次' : '';
+        showToast(`已保存「${subName}」（首月优惠 · 首月立减 ¥${firstTier.firstMonthCut}${cycleDesc}，已关联 ${state.promoSelectedCodes.length} 个连续订阅商品）`);
       } else {
         showToast(`已保存「${subName}」促销子活动配置`);
       }
@@ -12199,6 +12268,8 @@
       document.getElementById('notify-filter-success').classList.toggle('active', scene === 'success');
       document.getElementById('notify-filter-fail').classList.toggle('active', scene === 'fail');
       document.getElementById('notify-filter-renew').classList.toggle('active', scene === 'renew');
+      const resignBtn = document.getElementById('notify-filter-resign');
+      if (resignBtn) resignBtn.classList.toggle('active', scene === 'resign');
 
       document.querySelectorAll('.notify-scene-item').forEach(el => {
         const s = el.getAttribute('data-scene');
