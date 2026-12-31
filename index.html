@@ -13357,6 +13357,17 @@
 
       // 成员购买：保持原流程（无授权中间页，不弹企业留证回执，直接完成并跳转成员订单中心）
       if (state.purchaseRole === 'member') {
+        if (state.pendingMemberResignId) {
+          const mTarget = state.memberSubscriptions.find(s => s.id === state.pendingMemberResignId);
+          if (mTarget) {
+            mTarget.active = true;
+            mTarget.channel = chName;
+            syncProtocolStateToViews(mTarget.id, true, `${chName}（${mTarget.account}）`);
+          }
+          state.pendingMemberResignId = null;
+          renderMemberPaySettings();
+          renderProxyCancelTable();
+        }
         showToast(`成员已通过${chName}完成支付并开通连续包月！正在跳转至成员订单中心...`);
         setTimeout(() => {
           switchConsoleView('member');
@@ -13533,18 +13544,62 @@
         renderProxyCancelTable();
         showToast(`已关闭「${target.productName}」自动续费，当期权益保留至 ${target.nextDate}`);
       } else {
-        openMemberResignModal(subId);
+        reopenMemberSubscription(subId);
       }
     }
 
-    function openMemberResignModal(subId) {
+    /* 成员订单中心 > 重新开启自动续费：跳转至购买页并自动选中对应商品，由用户勾选协议后提交订单 */
+    function reopenMemberSubscription(subId) {
       const target = state.memberSubscriptions.find(s => s.id === subId);
       if (!target) return;
       state.pendingMemberResignId = subId;
-      document.getElementById('mresign-product-name').textContent = target.productName;
-      document.getElementById('mresign-amount').textContent = `¥${formatMoney(target.amount)} / 月`;
-      document.getElementById('mresign-next-date').textContent = target.nextDate;
-      document.getElementById('member-resign-modal').style.display = 'flex';
+
+      const isPro = /Pro|高级/i.test(target.productName);
+      const targetPack = isPro ? 'pro' : 'basic';
+      const modalPack = isPro ? 'pro' : 'starter';
+
+      state.purchaseScenario = 'new';
+      state.purchaseRole = 'member';
+      state.quotaPack = targetPack;
+      state.modalQuotaPack = modalPack;
+      state.quotaDuration = 'continuous';
+      state.basePkgChecked = false;
+
+      document.getElementById('scenario-tab-new')?.classList.add('active');
+      document.getElementById('scenario-tab-upgrade')?.classList.remove('active');
+      document.getElementById('role-tab-admin')?.classList.remove('active');
+      document.getElementById('role-tab-member')?.classList.add('active');
+
+      document.getElementById('quota-card-basic')?.classList.toggle('active', targetPack === 'basic');
+      document.getElementById('quota-card-pro')?.classList.toggle('active', targetPack === 'pro');
+      document.getElementById('pmodal-card-starter')?.classList.toggle('active', modalPack === 'starter');
+      document.getElementById('pmodal-card-basic')?.classList.toggle('active', modalPack === 'basic');
+      document.getElementById('pmodal-card-pro')?.classList.toggle('active', modalPack === 'pro');
+      document.getElementById('base-pkg-checkbox')?.classList.remove('checked');
+
+      if (state.planFirst && Array.isArray(state.planFirst.entitlements)) {
+        state.planFirst.mode = 'combo';
+        state.planFirst.entitlements.forEach(e => {
+          if (e.key === targetPack) {
+            e.checked = true;
+            e.sets = 1;
+            e.dur = 'continuous';
+          } else if (e.supportsContinuous && e.dur === 'continuous') {
+            e.dur = 'month';
+          }
+        });
+      }
+
+      updatePurchaseScenarioHint();
+      switchConsoleView('purchase');
+      checkAndEnforceContinuousLimit();
+      updateUI();
+
+      showToast(`已跳转至购买页并自动选中「${target.productName}」对应商品，请勾选协议后提交订单`);
+    }
+
+    function openMemberResignModal(subId) {
+      reopenMemberSubscription(subId);
     }
 
     function closeMemberResignModal() {
