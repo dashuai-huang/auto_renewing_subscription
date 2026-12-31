@@ -5114,6 +5114,352 @@
       align-items: baseline;
       gap: 6px;
     }
+
+    /* 支付页二维码中转角标 & 演示说明 */
+    .qr-top-tag {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1677ff;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 10px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(22, 119, 255, 0.25);
+      z-index: 3;
+    }
+    .pay-demo-ext-note {
+      max-width: 1080px;
+      margin: 14px auto 24px;
+      padding: 0 16px;
+      font-size: 12px;
+      color: #86909c;
+      line-height: 1.65;
+      text-align: center;
+    }
+
+    /* 手机端两步步骤指示条 */
+    .mobile-step-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 2px;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 5px 10px;
+      border-radius: 18px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.78);
+    }
+    .mobile-step-pill {
+      padding: 3px 10px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .mobile-step-pill.active {
+      background: #1677ff;
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .mobile-step-pill.done {
+      background: rgba(24, 201, 100, 0.25);
+      color: #b7f4c9;
+    }
+
+    /* 手机端 H5 个人代付知情确认页（支付宝/微信内置 WebView 形态） */
+    #mobile-view-h5-consent {
+      flex: 1;
+      display: none;
+      flex-direction: column;
+      background: #f5f6f8;
+      overflow: hidden;
+      min-height: 0;
+    }
+    .h5-webview-head {
+      background: #ffffff;
+      padding: 0 14px 6px;
+      border-bottom: 1px solid #eef0f3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .h5-webview-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1f2329;
+    }
+    .h5-webview-env {
+      font-size: 10px;
+      color: #1677ff;
+      background: #e8f3ff;
+      padding: 2px 7px;
+      border-radius: 10px;
+      font-weight: 500;
+    }
+    .h5-scroll-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 12px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-height: 0;
+    }
+    .h5-scroll-body::-webkit-scrollbar {
+      width: 4px;
+    }
+    .h5-scroll-body::-webkit-scrollbar-thumb {
+      background: #d9dce0;
+      border-radius: 2px;
+    }
+    .h5-alert-bar {
+      background: #fff7e6;
+      border: 1px solid #ffd591;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 11.5px;
+      color: #ad4e00;
+      line-height: 1.45;
+    }
+    .h5-card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 8px 11px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+    .h5-card-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: #1f2329;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .h5-ent-badge {
+      font-size: 10px;
+      color: #1677ff;
+      background: #eef5ff;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+    .h5-kv-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+    }
+    .h5-kv-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.45;
+    }
+    .h5-kv-k {
+      color: #86909c;
+      flex-shrink: 0;
+    }
+    .h5-kv-v {
+      color: #1f2329;
+      text-align: right;
+      word-break: break-all;
+    }
+    .h5-kv-v.strong {
+      font-weight: 700;
+      color: #1f2329;
+      font-size: 13px;
+    }
+    .h5-rules-list {
+      margin: 0;
+      padding-left: 15px;
+      font-size: 11.5px;
+      color: #4e5969;
+      line-height: 1.45;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .h5-phone-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .h5-phone-input {
+      flex: 1;
+      height: 28px;
+      border: 1px solid #d9d9d9;
+      border-radius: 6px;
+      padding: 0 9px;
+      font-size: 12px;
+      color: #1f2329;
+      outline: none;
+      min-width: 0;
+    }
+    .h5-phone-input:focus {
+      border-color: #1677ff;
+    }
+    .h5-phone-auth-btn {
+      height: 28px;
+      padding: 0 9px;
+      border: 1px solid #1677ff;
+      background: #f0f7ff;
+      color: #1677ff;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .h5-phone-auth-btn.counting {
+      border-color: #d9d9d9;
+      background: #f5f6f8;
+      color: #86909c;
+      cursor: not-allowed;
+    }
+    .h5-sms-row {
+      margin-top: 5px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .h5-sms-status {
+      min-width: 68px;
+      height: 28px;
+      padding: 0 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f6f8;
+      color: #86909c;
+      flex-shrink: 0;
+    }
+    .h5-sms-status.ok {
+      background: #e8ffea;
+      color: #009a29;
+      border: 1px solid #b7eb8f;
+    }
+    .h5-sms-status.err {
+      background: #fff1f0;
+      color: #cf1322;
+      border: 1px solid #ffa39e;
+    }
+    .h5-phone-tip {
+      margin-top: 4px;
+      font-size: 10.5px;
+      color: #86909c;
+      line-height: 1.4;
+    }
+    .h5-phone-tip a {
+      color: #1677ff;
+      text-decoration: none;
+    }
+    .h5-phone-subdesc {
+      margin-top: 4px;
+      margin-bottom: 5px;
+      font-size: 10.5px;
+      color: #86909c;
+      line-height: 1.38;
+    }
+    .h5-footer {
+      background: #ffffff;
+      border-top: 1px solid #eef0f3;
+      padding: 7px 12px 8px;
+      flex-shrink: 0;
+    }
+    .h5-consent-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 10.5px;
+      color: #4e5969;
+      line-height: 1.42;
+      margin-bottom: 7px;
+      cursor: pointer;
+      padding: 3px 4px;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+    }
+    .h5-consent-row.shake {
+      background: #fff1f0;
+      outline: 1px solid #ffa39e;
+    }
+    .h5-consent-row input[type="checkbox"] {
+      margin-top: 2px;
+      width: 14px;
+      height: 14px;
+      accent-color: #1677ff;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .h5-submit-btn {
+      width: 100%;
+      height: 36px;
+      border: none;
+      border-radius: 8px;
+      background: #1677ff;
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .h5-submit-btn.wx {
+      background: #07c160;
+    }
+    .h5-submit-btn.inactive {
+      opacity: 0.52;
+    }
+
+    /* 支付成功 + 法务授权留证快照回执弹窗 */
+    .evidence-grid {
+      background: #f7f8fa;
+      border: 1px solid #ebedf0;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 12px;
+      text-align: left;
+    }
+    .evidence-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      line-height: 1.5;
+    }
+    .evidence-k {
+      color: #86909c;
+      flex-shrink: 0;
+    }
+    .evidence-v {
+      color: #1f2329;
+      font-weight: 500;
+      text-align: right;
+      word-break: break-all;
+    }
+    .evidence-note {
+      margin-top: 10px;
+      padding: 9px 11px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      line-height: 1.6;
+      text-align: left;
+      background: #eef5ff;
+      border: 1px solid #bedaff;
+      color: #1d42d8;
+    }
   </style>
 </head>
 <body>
@@ -5136,12 +5482,19 @@
     <div class="demo-console-right">支持在「购买页 / 管理后台 / 系统后台 / 用户通知 / 成员订单中心」间完整闭环体验</div>
   </div>
 
-  <!-- 购买页场景切换栏：新购场景 / 变更签约 + 样式切换（正常样式 / 弹窗样式） -->
+  <!-- 购买页场景切换栏：新购场景 / 变更签约 + 购买角色（超管购买 / 成员购买） + 样式切换 -->
   <div class="purchase-scenario-bar" id="purchase-scenario-bar">
     <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
       <div class="scenario-pills">
         <button type="button" class="scenario-pill-btn active" id="scenario-tab-new" onclick="switchPurchaseScenario('new')">新购场景</button>
         <button type="button" class="scenario-pill-btn" id="scenario-tab-upgrade" onclick="switchPurchaseScenario('upgrade')">变更签约（套餐A → 套餐B 升级重签）</button>
+      </div>
+      <div class="layout-style-switcher">
+        <span>购买角色：</span>
+        <div class="scenario-pills">
+          <button type="button" class="scenario-pill-btn active" id="role-tab-admin" onclick="switchPurchaseRole('admin')">超管购买（含H5授权页）</button>
+          <button type="button" class="scenario-pill-btn" id="role-tab-member" onclick="switchPurchaseRole('member')">成员购买（直达支付）</button>
+        </div>
       </div>
       <div class="layout-style-switcher">
         <span>页面样式：</span>
@@ -5153,7 +5506,7 @@
       </div>
     </div>
     <div style="font-size:12px;color:#646a73;" id="purchase-scenario-hint">
-      当前演示：新购连续包月 AI 额度包流程
+      当前演示：超管新购连续包月（扫码后手机端先出现个人知情授权页并记录服务端快照）
     </div>
   </div>
 
@@ -5168,7 +5521,7 @@
 
         <!-- 变更签约场景说明横幅 -->
         <div class="scenario-upgrade-banner" id="purchase-upgrade-banner">
-          🔄 <strong>变更签约场景：</strong>您当前已签约连续订阅 <strong>套餐A「AI 智点基础包（1套 · 连续包月 · ¥833/月 · 支付宝 138****4247）」</strong>。
+          🔄 <strong>变更签约场景：</strong>您当前已签约连续订阅 <strong>套餐A「AI 智点基础包（1套 · 连续包月 · ¥833/月 · 支付宝 · 签约人：张珊）」</strong>。
           升级为连续订阅 <strong>套餐B「AI 智点高级包」</strong> 需要重新签署代扣协议；新协议签约支付生效后，系统将自动解约原套餐A代扣协议，不会重复扣款。
         </div>
 
@@ -5834,6 +6187,7 @@
       <div class="pay-qr-section">
         <div class="qr-box-wrapper">
           <div class="qr-code-frame">
+            <div class="qr-top-tag" id="s1-qr-top-tag">个人授权中转码</div>
             <svg width="156" height="156" viewBox="0 0 33 33" fill="#000000" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
               <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2z"/>
               <path d="M26 0h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2z"/>
@@ -5892,19 +6246,28 @@
       </div>
     </div>
 
-    <!-- 需求 2：悬浮按钮“模拟支付” -->
-    <button type="button" class="simulate-pay-fab" id="simulate-pay-fab" onclick="openMobileSimulateModal()">
+    <div class="pay-demo-ext-note" id="s1-pay-notice">
+      演示说明（仅超管/企业购买生效）：🔒 扫码后手机端先进入「WPS 365 付款授权确认页」，用户核对企业与扣款信息并勾选同意后，服务端实时留存授权快照证据链，再呼起支付宝/微信完成签约；成员购买则跳过授权页直达支付。
+    </div>
+
+    <!-- 需求 2：悬浮按钮“模拟手机扫码” -->
+    <button type="button" class="simulate-pay-fab" id="simulate-pay-fab" onclick="openMobileSimulateModal('purchase')">
       <span>📱</span>
-      <span>模拟支付</span>
+      <span id="s1-fab-label">模拟手机扫码</span>
     </button>
   </div>
 
-  <!-- ==================== 需求 2：手机端模拟支付弹窗（微信截图1 & 支付宝截图2） ==================== -->
+  <!-- ==================== 需求 2：手机端模拟支付弹窗（超管/企业含 Step 1 H5 个人知情确认 → Step 2 原生签约） ==================== -->
   <div class="mobile-sim-mask" id="mobile-sim-mask" onclick="closeMobileSimulateOnMask(event)">
     <div class="mobile-sim-wrapper">
       <div class="mobile-channel-switcher">
-        <button type="button" class="mobile-switch-btn" id="mob-tab-wx" onclick="switchMobilePreviewChannel('wx')">微信支付界面（参考截图1）</button>
-        <button type="button" class="mobile-switch-btn active" id="mob-tab-ali" onclick="switchMobilePreviewChannel('ali')">支付宝界面（参考截图2）</button>
+        <button type="button" class="mobile-switch-btn" id="mob-tab-wx" onclick="switchMobilePreviewChannel('wx')">微信扫码流程</button>
+        <button type="button" class="mobile-switch-btn active" id="mob-tab-ali" onclick="switchMobilePreviewChannel('ali')">支付宝扫码流程</button>
+      </div>
+      <div class="mobile-step-pills" id="s1-mobile-step-pills">
+        <span class="mobile-step-pill active" id="mob-step-pill-1" onclick="goMobileStep(1)">Step 1 · H5 个人知情确认</span>
+        <span>→</span>
+        <span class="mobile-step-pill" id="mob-step-pill-2" onclick="tryGoMobileStep2()">Step 2 · 支付宝/微信原生签约</span>
       </div>
 
       <div class="mobile-phone-frame">
@@ -5916,7 +6279,73 @@
           </div>
         </div>
         <div class="mobile-navbar" id="mobile-navbar">
-          <span class="mobile-back-arrow" onclick="closeMobileSimulateModal()">‹</span>
+          <span class="mobile-back-arrow" onclick="onMobileBackClick()">‹</span>
+        </div>
+
+        <!-- 扫码中转 H5「个人代付及自动扣款知情确认页」（仅超管/企业购买、换绑扣款人、管理后台重签出现） -->
+        <div id="mobile-view-h5-consent">
+          <div class="h5-webview-head">
+            <span class="h5-webview-title">WPS 365 付款授权确认</span>
+            <span class="h5-webview-env" id="h5-webview-env">支付宝内打开 · 无需跨App</span>
+          </div>
+
+          <div class="h5-scroll-body">
+            <div class="h5-alert-bar" id="h5-alert-bar">
+              ⚠️ 您正在为以下企业开通连续包月自动扣款，请核对企业与扣款信息后授权确认。
+            </div>
+
+            <div class="h5-card">
+              <div class="h5-card-title">
+                <span>订阅企业信息</span>
+                <span class="h5-ent-badge" id="h5-context-badge" style="display:none;">升级重签</span>
+              </div>
+              <div class="h5-kv-list">
+                <div class="h5-kv-row">
+                  <span class="h5-kv-k">订阅企业</span>
+                  <span class="h5-kv-v strong" id="h5-ent-name">香香的测试企业</span>
+                </div>
+                <div class="h5-kv-row">
+                  <span class="h5-kv-k">服务提供方</span>
+                  <span class="h5-kv-v">珠海金山办公软件有限公司</span>
+                </div>
+                <div class="h5-kv-row">
+                  <span class="h5-kv-k">订阅服务</span>
+                  <span class="h5-kv-v" id="h5-product-spec">AI 智点基础包（1套 · 1.5万智点/月）</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="h5-card">
+              <div class="h5-card-title"><span>重要告知</span></div>
+              <ul class="h5-rules-list">
+                <li><strong>个人账户扣款</strong>：<span id="h5-rule-fee-prefix">首期</span> <span style="color:#f04134;font-weight:600;" id="h5-rule-first-fee">￥816.67</span><span id="h5-rule-combo-note"></span>，后续续费 <span style="color:#f04134;font-weight:600;" id="h5-rule-monthly-fee">￥816.67/月</span>（连续包月，自 2026/11/20 起每月 20 日<strong>直接从您本人支付账户</strong>扣除，自动扣款）</li>
+                <li><strong>续费提示</strong>：不再代付的，请及时关闭自动续费或解除<span id="h5-unbind-channel">支付宝</span>扣款授权。</li>
+                <li><strong>随时自助解约</strong>：无需超管配合，您随时可在<span id="h5-cancel-channel">支付宝「支付设置-免密支付/自动扣款」</span>中关闭。</li>
+              </ul>
+            </div>
+
+            <div class="h5-card">
+              <div class="h5-card-title"><span>扣款提醒手机号（选填）</span></div>
+              <div class="h5-phone-row">
+                <input type="tel" maxlength="11" class="h5-phone-input" id="h5-payer-phone" placeholder="请输入常用手机号" oninput="onH5PhoneInput()" />
+                <button type="button" class="h5-phone-auth-btn" id="h5-sms-send-btn" onclick="sendH5SmsCode()">获取验证码</button>
+              </div>
+              <div class="h5-phone-subdesc" id="h5-phone-subdesc">用于接收企业订阅续费扣款前提醒及扣款异常通知。</div>
+              <div class="h5-sms-row" style="margin-top:0;">
+                <input type="tel" maxlength="6" class="h5-phone-input" id="h5-sms-code" placeholder="请输入短信验证码" oninput="onH5SmsCodeInput()" />
+                <span class="h5-sms-status" id="h5-sms-status">选填</span>
+              </div>
+              <div class="h5-phone-tip" id="h5-phone-tip">手机号仅用于上述通知目的，具体处理规则详见<a href="javascript:void(0)" onclick="openPrivacyPolicyModal(event)">《WPS隐私保护政策》</a>。</div>
+            </div>
+          </div>
+
+          <div class="h5-footer">
+            <label class="h5-consent-row" id="h5-consent-row">
+              <input type="checkbox" id="h5-consent-checkbox" onchange="updateH5SubmitState()" />
+              <span id="h5-consent-statement">本人已知悉上述企业订阅及付款安排，自愿使用本人支付账户为【<strong id="h5-consent-ent">香香的测试企业</strong>】支付本次及后续订阅费用，并同意金山办公按照支付渠道签约协议及相关服务约定发起自动扣款。</span>
+            </label>
+            <button type="button" class="h5-submit-btn inactive" id="h5-submit-btn" onclick="confirmH5ConsentAndProceed()">确认授权并前往支付宝签约</button>
+          </div>
         </div>
 
         <!-- 微信自动续费手机界面（参考截图1，内容换成 WPS 365） -->
@@ -6237,9 +6666,9 @@
 
             <div class="sub-info-grid">
               <div class="sub-info-item">
-                <span class="sub-info-label">扣款账号与扣款人</span>
-                <div class="sub-info-value" id="admin-payer-account">支付宝（138****4247 · 张珊）</div>
-                <span class="sub-info-subtext" id="admin-payer-role">企业超级管理员 · 签约绑定账户</span>
+                <span class="sub-info-label">支付渠道与扣款人</span>
+                <div class="sub-info-value" id="admin-payer-account">支付宝（张珊）</div>
+                <span class="sub-info-subtext" id="admin-payer-role">企业超级管理员 · WPS 注册用户</span>
               </div>
 
               <div class="sub-info-item">
@@ -6277,7 +6706,7 @@
                 <th>订阅商品</th>
                 <th>计费周期</th>
                 <th>扣款时间</th>
-                <th>扣款账号</th>
+                <th>支付渠道与扣款人</th>
                 <th>扣款金额</th>
                 <th>状态</th>
                 <th>操作</th>
@@ -6289,7 +6718,7 @@
                 <td id="admin-log-product">AI 智点基础包（1套）</td>
                 <td>2026-10-20 至 2026-11-20</td>
                 <td>2026-10-20 12:08:15</td>
-                <td id="admin-log-payer">支付宝（138****4247 · 张珊）</td>
+                <td id="admin-log-payer">支付宝（张珊）</td>
                 <td id="admin-log-amount">¥980.00</td>
                 <td><span style="color:#00b42a;font-weight:500;">扣款成功 · 智点已发放</span></td>
                 <td>
@@ -6706,7 +7135,7 @@
                       <th>主体类型</th>
                       <th>企业 / 成员信息</th>
                       <th>连续订阅商品</th>
-                      <th>支付渠道与扣款账号</th>
+                      <th>支付渠道与扣款人</th>
                       <th>每期金额</th>
                       <th>产品内续约状态</th>
                       <th>平台方(支付宝)协议状态</th>
@@ -7585,6 +8014,7 @@
       <div class="notify-filter-pills">
         <button type="button" class="notify-filter-btn active" id="notify-filter-all" onclick="filterNotifyScene('all')">全部通知（4）</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-payer" onclick="filterNotifyScene('payer')">更换扣款人通知<span id="notify-payer-count" style="display:none;margin-left:4px;background:#ff4d4f;color:#ffffff;border-radius:10px;padding:0 5px;font-size:10px;">0</span></button>
+        <button type="button" class="notify-filter-btn" id="notify-filter-cancel" onclick="filterNotifyScene('cancel')">关闭续费通知<span id="notify-cancel-count" style="display:none;margin-left:4px;background:#ff4d4f;color:#ffffff;border-radius:10px;padding:0 5px;font-size:10px;">0</span></button>
         <button type="button" class="notify-filter-btn" id="notify-filter-success" onclick="filterNotifyScene('success')">扣款成功权益生效</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-fail" onclick="filterNotifyScene('fail')">扣款失败提醒</button>
         <button type="button" class="notify-filter-btn" id="notify-filter-renew" onclick="filterNotifyScene('renew')">断约续购邀请</button>
@@ -7699,7 +8129,7 @@
       <div class="notify-channel-card">
         <div class="notify-channel-title">
           <span>📱 手机短信通知（SMS 触达）</span>
-          <span style="font-size:11px;color:#8f959e;font-weight:400;">接收人：企业超级管理员 / 签约扣款人（138****4247）</span>
+          <span style="font-size:11px;color:#8f959e;font-weight:400;">接收人：企业超级管理员 / 签约扣款人（张珊）</span>
         </div>
 
         <div class="sms-list">
@@ -7746,7 +8176,7 @@
           <div class="sms-item-box notify-scene-item" data-scene="resign" style="border-color:#d3adf7;background:#fcfaff;">
             <div class="sms-item-meta">
               <span class="sms-tag resign">离职场景 · 企业购买（发送给扣款人）</span>
-              <span>接收人：离职原扣款人（138****4247） · 发件号 10690365</span>
+              <span>接收人：离职原扣款人（张珊） · 发件号 10690365</span>
             </div>
             <div class="sms-bubble">
               【WPS 365】连续订阅提醒：检测到您已从企业「香香的测试企业」离职，您为该企业签约的「AI 智点基础包（连续包月）」仍绑定您的扣款账户。为避免下个周期继续扣款，请尽快前往支付宝「免密支付/自动扣款」自行解约，或联系企业管理员在管理后台更换扣款人。
@@ -7949,7 +8379,7 @@
                 <th>订阅产品</th>
                 <th>计费周期</th>
                 <th>扣款时间</th>
-                <th>扣款账户</th>
+                <th>支付渠道与扣款人</th>
                 <th>扣款金额</th>
                 <th>状态</th>
                 <th>操作</th>
@@ -8035,14 +8465,14 @@
       </div>
       <div class="modal-body">
         <div style="font-size:12px;color:#d46b08;background:#fff9eb;border:1px solid #ffe7ba;padding:10px 12px;border-radius:6px;line-height:1.65;">
-          <strong>⚠️ 变更规则说明：</strong>因代扣协议强绑定原扣款人支付宝账号，更换扣款人将<strong>立即取消原扣款人代扣协议（当期已扣费用不退还，当期权益正常保留至周期末）</strong>，并由新扣款人立即使用支付宝扫码签署新协议（本次签约扣款 ¥0.00，下个周期起按期扣款）。
+          <strong>⚠️ 变更规则说明：</strong>因代扣协议强绑定原扣款人支付授权，更换扣款人将<strong>立即取消原扣款人代扣协议（当期已扣费用不退还，当期权益正常保留至周期末）</strong>，并由新扣款人扫码进入<strong>个人知情授权页确认后</strong>再使用支付宝/微信签署新协议（本次签约扣款 ¥0.00，下个周期起按期扣款）。
         </div>
 
         <!-- 步骤 1：确认立即解约旧协议 -->
         <div id="change-payer-step1">
           <div style="margin-top:14px;padding:12px 14px;background:#f7f8fa;border-radius:6px;font-size:13px;display:flex;flex-direction:column;gap:6px;">
             <div><span style="color:#8f959e;">当前签约商品：</span><strong id="cp-current-product">AI 智点基础包（连续包月）</strong></div>
-            <div><span style="color:#8f959e;">当前扣款人：</span><strong id="cp-current-payer">支付宝（138****4247 · 张珊）</strong></div>
+            <div><span style="color:#8f959e;">当前扣款人：</span><strong id="cp-current-payer">支付宝（张珊）</strong></div>
             <div><span style="color:#8f959e;">原协议编号：</span><span>SUB20261020098001</span></div>
           </div>
           <div style="margin-top:12px;font-size:12px;color:#646a73;line-height:1.6;">
@@ -8077,12 +8507,12 @@
               <div class="payer-qr-center">支</div>
             </div>
             <div style="flex:1;display:flex;flex-direction:column;gap:8px;font-size:12px;color:#4e5969;">
-              <div style="font-size:14px;font-weight:600;color:#1f2329;">请新扣款人使用支付宝扫码签约</div>
-              <div>· 本次重签仅绑定代扣授权（首笔扣款 <strong style="color:#1f2329;">¥0.00</strong>）</div>
-              <div>· 下个扣款周期（2026-11-20）起将从新签约账户自动扣款</div>
+              <div style="font-size:14px;font-weight:600;color:#1f2329;">请新扣款人扫码完成授权并签约</div>
+              <div>· 扫码后先进入「付款授权确认页」勾选知情同意（服务端留存快照）</div>
+              <div>· 本次重签仅绑定代扣授权（首笔扣款 <strong style="color:#1f2329;">¥0.00</strong>），下个周期（2026-11-20）起自动扣款</div>
               <div>· 二维码有效期：<span style="color:#f04134;font-weight:600;">14:58</span></div>
               <div style="display:flex;align-items:center;gap:8px;margin-top:4px;">
-                <button type="button" class="admin-btn primary" onclick="simulateNewPayerScanSign()">📱 模拟新扣款人扫码签约</button>
+                <button type="button" class="admin-btn primary" onclick="startChangePayerMobileScan()">📱 模拟新扣款人扫码签约</button>
                 <button type="button" class="admin-btn" onclick="showToast('已复制新扣款人签约链接，可发送给新管理员')">复制签约链接</button>
               </div>
             </div>
@@ -8234,6 +8664,106 @@
     </div>
   </div>
 
+  <!-- 管理后台 > 支付设置：重新开启自动续费扫码重签弹窗（与成员保持一致，且企业扫码后须先经 H5 个人知情授权页） -->
+  <div class="modal-mask" id="admin-resign-modal">
+    <div class="modal-box" style="width:540px;">
+      <div class="modal-header">
+        <span>重新开启企业自动续费（扫码重新签约）</span>
+        <span class="modal-close" onclick="closeAdminResignModal()">×</span>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:12px;color:#0958d9;background:#f0f7ff;border:1px solid #bae0ff;padding:10px 12px;border-radius:6px;line-height:1.65;">
+          原企业连续订阅协议已关闭解约，<strong>无法直接开启</strong>；重新开启自动续费需由扣款人重新扫码，在手机端<strong>先完成「个人付款授权确认页」（服务端记录知情快照）</strong>，再进入支付宝/微信签署代扣协议（本次签约扣款 ¥0.00，将从下个周期 <strong id="aresign-next-date">2026-11-20</strong> 起按期自动扣款）。
+        </div>
+        <div class="payer-qr-box">
+          <div class="payer-qr-frame">
+            <svg width="124" height="124" viewBox="0 0 33 33" fill="#000000" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+              <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2z"/>
+              <path d="M26 0h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2z"/>
+              <path d="M0 26h7v7H0v-7zm1 1v5h5v-5H1zm1 1h3v3H2v-3z"/>
+              <rect x="8" y="0" width="2" height="1"/><rect x="11" y="0" width="1" height="2"/><rect x="14" y="0" width="3" height="1"/><rect x="19" y="0" width="2" height="2"/><rect x="23" y="0" width="1" height="1"/>
+              <rect x="8" y="2" width="1" height="2"/><rect x="10" y="3" width="3" height="1"/><rect x="15" y="2" width="2" height="2"/><rect x="18" y="3" width="1" height="2"/><rect x="21" y="2" width="3" height="1"/>
+              <rect x="9" y="5" width="2" height="1"/><rect x="12" y="5" width="2" height="2"/><rect x="16" y="5" width="1" height="1"/><rect x="20" y="5" width="2" height="2"/><rect x="24" y="5" width="1" height="2"/>
+              <rect x="0" y="8" width="2" height="2"/><rect x="3" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="2"/><rect x="8" y="8" width="2" height="1"/><rect x="11" y="8" width="3" height="1"/><rect x="16" y="8" width="2" height="2"/><rect x="20" y="8" width="1" height="1"/><rect x="23" y="8" width="2" height="2"/><rect x="27" y="8" width="2" height="1"/><rect x="31" y="8" width="2" height="2"/>
+              <rect x="1" y="11" width="2" height="1"/><rect x="4" y="10" width="2" height="2"/><rect x="8" y="10" width="1" height="2"/><rect x="10" y="11" width="2" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="19" y="11" width="2" height="1"/><rect x="22" y="10" width="1" height="2"/><rect x="25" y="11" width="3" height="1"/><rect x="29" y="10" width="2" height="2"/>
+              <rect x="0" y="13" width="1" height="2"/><rect x="3" y="13" width="2" height="1"/><rect x="6" y="13" width="2" height="2"/><rect x="9" y="14" width="2" height="1"/><rect x="22" y="13" width="2" height="1"/><rect x="26" y="13" width="1" height="2"/><rect x="28" y="14" width="3" height="1"/><rect x="32" y="13" width="1" height="2"/>
+              <rect x="1" y="16" width="2" height="2"/><rect x="5" y="16" width="1" height="1"/><rect x="8" y="16" width="2" height="2"/><rect x="11" y="16" width="1" height="1"/><rect x="21" y="16" width="2" height="1"/><rect x="24" y="16" width="2" height="2"/><rect x="27" y="17" width="2" height="1"/><rect x="30" y="16" width="2" height="2"/>
+              <rect x="0" y="19" width="2" height="1"/><rect x="3" y="20" width="3" height="1"/><rect x="7" y="19" width="1" height="2"/><rect x="10" y="20" width="2" height="1"/><rect x="22" y="19" width="1" height="2"/><rect x="25" y="20" width="2" height="1"/><rect x="29" y="19" width="1" height="2"/><rect x="31" y="20" width="2" height="1"/>
+              <rect x="1" y="22" width="1" height="2"/><rect x="4" y="22" width="2" height="1"/><rect x="8" y="22" width="2" height="2"/><rect x="11" y="22" width="2" height="1"/><rect x="14" y="22" width="2" height="2"/><rect x="18" y="22" width="2" height="1"/><rect x="21" y="22" width="2" height="2"/><rect x="24" y="23" width="2" height="1"/><rect x="27" y="22" width="2" height="2"/><rect x="31" y="23" width="2" height="1"/>
+              <rect x="8" y="25" width="2" height="1"/><rect x="12" y="25" width="1" height="2"/><rect x="15" y="25" width="3" height="1"/><rect x="19" y="25" width="1" height="2"/><rect x="22" y="25" width="2" height="1"/><rect x="25" y="25" width="2" height="2"/><rect x="29" y="25" width="2" height="1"/><rect x="32" y="26" width="1" height="2"/>
+              <rect x="9" y="28" width="2" height="2"/><rect x="13" y="28" width="2" height="1"/><rect x="16" y="27" width="1" height="2"/><rect x="18" y="28" width="2" height="1"/><rect x="21" y="28" width="2" height="2"/><rect x="24" y="28" width="1" height="1"/><rect x="27" y="28" width="3" height="1"/><rect x="31" y="29" width="2" height="1"/>
+              <rect x="8" y="31" width="3" height="2"/><rect x="12" y="30" width="2" height="2"/><rect x="15" y="31" width="2" height="1"/><rect x="19" y="30" width="2" height="2"/><rect x="23" y="31" width="2" height="2"/><rect x="26" y="30" width="2" height="2"/><rect x="29" y="31" width="3" height="2"/>
+            </svg>
+            <div class="payer-qr-center">支</div>
+          </div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:8px;font-size:12px;color:#4e5969;">
+            <div style="font-size:14px;font-weight:600;color:#1f2329;" id="aresign-product-name">AI 智点基础包（连续包月）</div>
+            <div>· 订阅企业：<strong style="color:#1f2329;">香香的测试企业</strong></div>
+            <div>· 每期续费金额：<strong style="color:#f04134;" id="aresign-amount">¥816.67 / 月</strong></div>
+            <div>· 扫码后先进入「付款授权确认页」，授权后再签约</div>
+            <div style="display:flex;align-items:center;gap:8px;margin-top:4px;">
+              <button type="button" class="admin-btn primary" onclick="startAdminReopenMobileScan()">📱 模拟扫码完成重签</button>
+              <button type="button" class="admin-btn" onclick="showToast('已复制企业重新签约链接，可转发给扣款人')">复制签约链接</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="modal-btn secondary" onclick="closeAdminResignModal()">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WPS 隐私保护政策摘要弹窗（H5 授权页选填手机号说明） -->
+  <div class="modal-mask" id="privacy-policy-modal">
+    <div class="modal-box" style="width:520px;">
+      <div class="modal-header">
+        <span>《WPS隐私保护政策》· 扣款提醒手机号说明</span>
+        <span class="modal-close" onclick="closePrivacyPolicyModal()">×</span>
+      </div>
+      <div class="modal-body" style="max-height:60vh;overflow-y:auto;line-height:1.75;font-size:13px;color:#4e5969;">
+        <p><strong>1. 最小必要与自主选择：</strong>填写手机号为<strong>选填项</strong>，并非完成连续包月授权签约的必要条件。如您不提供手机号，仍可正常完成本次支付签约，后续扣款通知将由支付宝/微信等支付渠道直接向您推送。</p>
+        <p style="margin-top:10px;"><strong>2. 信息使用目的：</strong>您自愿填写并通过短信验证码核验的手机号，仅用于向您发送企业订阅续费扣款前提醒（如扣款前 5 日提醒）及扣款异常通知，不会用于营销推广或与本订阅通知无关的用途。</p>
+        <p style="margin-top:10px;"><strong>3. 存储与保护：</strong>金山办公将严格按照《WPS隐私保护政策》采取加密存储与访问控制措施保障您的个人信息安全。</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="modal-btn" onclick="closePrivacyPolicyModal()">我知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 支付/签约成功 + 服务端个人知情授权快照回执弹窗（企业购买 / 更换扣款人 / 重新开启订阅） -->
+  <div class="modal-mask" id="pay-success-modal">
+    <div class="modal-box" style="width:570px;text-align:center;">
+      <div class="modal-header" style="border-bottom:none;padding-bottom:0;">
+        <span>签约完成 · 授权快照已存证</span>
+        <span class="modal-close" onclick="closePaySuccessModal()">×</span>
+      </div>
+      <div class="modal-body" style="padding-top:4px;max-height:none;overflow:visible;">
+        <div style="width:48px;height:48px;border-radius:50%;background:#18c964;color:#ffffff;font-size:26px;display:inline-flex;align-items:center;justify-content:center;margin:2px auto 8px;">✓</div>
+        <div style="font-size:17px;font-weight:700;color:#1f2329;" id="ps-title">支付成功，连续包月代扣已开通</div>
+        <div style="font-size:12px;color:#646a73;margin-top:4px;" id="ps-subtitle">已完成个人付款人知情确认与支付渠道代扣协议绑定</div>
+
+        <div class="evidence-grid">
+          <div style="font-size:12px;font-weight:700;color:#1f2329;padding-bottom:5px;border-bottom:1px solid #e5e6eb;">📑 服务端个人知情授权快照回执（法务证据链已落库）</div>
+          <div class="evidence-row"><span class="evidence-k">授权快照编号</span><span class="evidence-v" id="ev-snapshot-id">-</span></div>
+          <div class="evidence-row"><span class="evidence-k">业务场景 / 路径</span><span class="evidence-v" id="ev-path">-</span></div>
+          <div class="evidence-row"><span class="evidence-k">订阅企业与订单/协议</span><span class="evidence-v" id="ev-ent-order">香香的测试企业</span></div>
+          <div class="evidence-row"><span class="evidence-k">订购商品与续费金额</span><span class="evidence-v" id="ev-product">-</span></div>
+          <div class="evidence-row"><span class="evidence-k">WPS 签约用户 / 提醒手机</span><span class="evidence-v" id="ev-payer">-</span></div>
+          <div class="evidence-row"><span class="evidence-k">授权勾选时间与文案版本</span><span class="evidence-v" id="ev-consent-time">-</span></div>
+          <div class="evidence-row"><span class="evidence-k">绑定支付渠道协议号</span><span class="evidence-v" id="ev-protocol-no">-</span></div>
+        </div>
+
+        <div class="evidence-note" id="ev-legal-note">-</div>
+      </div>
+      <div class="modal-footer" style="justify-content:center;">
+        <button type="button" class="modal-btn secondary" onclick="closePaySuccessModal()">留在当前页</button>
+        <button type="button" class="modal-btn" id="ev-primary-action-btn" onclick="onPaySuccessPrimaryAction()">前往企业管理后台-支付设置</button>
+      </div>
+    </div>
+  </div>
+
   <!-- 需求 1：成员订单中心 > 支付设置：重新开启自动续费扫码重签弹窗 -->
   <div class="modal-mask" id="member-resign-modal">
     <div class="modal-box" style="width:520px;">
@@ -8295,11 +8825,11 @@
         </div>
         <div class="dual-notify-grid">
           <div class="dual-notify-card">
-            <div class="dual-notify-head old" id="dual-old-head">📩 发送给原付款人（张珊 · 138****4247）</div>
+            <div class="dual-notify-head old" id="dual-old-head">📩 发送给原付款人（张珊）</div>
             <div class="dual-notify-body" id="dual-old-body"></div>
           </div>
           <div class="dual-notify-card">
-            <div class="dual-notify-head new" id="dual-new-head">📩 发送给现付款人（李明 · 139****8866）</div>
+            <div class="dual-notify-head new" id="dual-new-head">📩 发送给现付款人（李明）</div>
             <div class="dual-notify-body" id="dual-new-body"></div>
           </div>
         </div>
@@ -8450,7 +8980,7 @@
           <div><span style="color:#8c8c8c;">协议编号：</span><strong id="proxy-modal-id">SUB20261020098001</strong></div>
           <div><span style="color:#8c8c8c;">主体类型 / 名称：</span><strong id="proxy-modal-target">企业 · 香香的测试企业</strong></div>
           <div><span style="color:#8c8c8c;">订阅商品：</span><span id="proxy-modal-product">AI 智点基础包（连续包月）</span></div>
-          <div><span style="color:#8c8c8c;">绑定支付账号：</span><span id="proxy-modal-account">支付宝（138****4247）</span></div>
+          <div><span style="color:#8c8c8c;">支付渠道与扣款人：</span><span id="proxy-modal-account">支付宝（张珊）</span></div>
         </div>
         <div class="form-field">
           <label>客诉工单号 / 代客解约原因</label>
@@ -8511,7 +9041,10 @@
     const state = {
       consoleView: 'purchase',     // 'purchase' | 'admin' | 'sys' | 'notify' | 'member'
       purchaseScenario: 'new',     // 'new' (新购场景) | 'upgrade' (变更签约)
-      purchaseLayoutMode: 'normal', // 'normal' (正常样式) | 'modal' (弹窗样式)
+      purchaseRole: 'admin',       // 'admin' (超管/企业购买 · 需H5授权页) | 'member' (成员购买 · 直达支付)
+      purchaseLayoutMode: 'normal', // 'normal' (正常样式) | 'modal' (弹窗样式) | 'planFirst' (套餐优先)
+      consentSnapshots: [],        // 服务端留存的个人知情授权快照证据链
+      lastOrderSummary: null,
       modalQuotaPack: 'starter',   // 'starter' | 'basic' | 'pro'
       notifyFilter: 'all',         // 'all' | 'success' | 'fail' | 'renew'
       memberSubPage: 'orders',     // 'orders' | 'invoice' | 'paysettings'
@@ -8662,7 +9195,6 @@
       subActive: true,
       payerName: '张珊',
       payerChannel: '支付宝',
-      payerAccount: '138****4247',
       // 系统后台：线上订单列表（融合普通订单与连续包月订单）
       sysOnlineOrders: [
         {
@@ -8734,14 +9266,14 @@
           refunded: false
         }
       ],
-      // 系统后台：连续订阅设置 > 代客解约协议台账（含企业与成员维度）
+      // 系统后台：连续订阅设置 > 代客解约协议台账（含企业与成员维度，不展示支付宝账号，仅展示WPS注册用户名）
       proxyCancelProtocols: [
         {
           id: 'SUB20261020098001',
           scope: 'enterprise',
           targetLabel: '香香的测试企业（ID: 303022330519）',
           productName: 'AI 智点基础包（连续包月）',
-          channelAccount: '支付宝 · 138****4247（张珊）',
+          channelAccount: '支付宝（张珊）',
           amount: 816.67,
           productStatus: 'active',
           platformStatus: 'active',
@@ -8753,7 +9285,7 @@
           scope: 'enterprise',
           targetLabel: '金小猿的企业（ID: 687279086）',
           productName: 'AI 智点高级包（连续包月）',
-          channelAccount: '支付宝 · 132****9861（金小猿）',
+          channelAccount: '支付宝（金小猿）',
           amount: 816.67,
           productStatus: 'active',
           platformStatus: 'active',
@@ -8763,9 +9295,9 @@
         {
           id: 'MSUB20261028001',
           scope: 'member',
-          targetLabel: '张珊（138****4247 · 香香的测试企业成员）',
+          targetLabel: '张珊（香香的测试企业成员）',
           productName: 'WPS 超级会员 Pro（连续包月）',
-          channelAccount: '支付宝 · 138****4247（张珊）',
+          channelAccount: '支付宝（张珊）',
           amount: 25.00,
           productStatus: 'active',
           platformStatus: 'active',
@@ -8775,9 +9307,9 @@
         {
           id: 'MSUB20260905002',
           scope: 'member',
-          targetLabel: '张珊（138****4247 · 香香的测试企业成员）',
+          targetLabel: '张珊（香香的测试企业成员）',
           productName: 'WPS AI 成员个人智点包（连续包月）',
-          channelAccount: '支付宝 · 138****4247（张珊）',
+          channelAccount: '支付宝（张珊）',
           amount: 39.00,
           productStatus: 'canceled',
           platformStatus: 'canceled',
@@ -8785,7 +9317,7 @@
           cancelReason: '成员自行关闭'
         }
       ],
-      // 成员订单中心 > 支付设置：成员自助购买的连续订阅产品
+      // 成员订单中心 > 支付设置：成员自助购买的连续订阅产品（仅展示WPS注册用户名）
       memberSubscriptions: [
         {
           id: 'MSUB20261028001',
@@ -8793,7 +9325,7 @@
           spec: '1人 × 个人AI办公全套权益（到期自动续期）',
           active: true,
           channel: '支付宝',
-          account: '138****4247 · 张珊',
+          account: '张珊',
           cycleText: '每月 28 日定期自动扣款',
           nextDate: '2026-11-28',
           amount: 25.00,
@@ -8805,7 +9337,7 @@
           spec: '5000智点/月 · 成员自助订阅',
           active: false,
           channel: '支付宝',
-          account: '138****4247 · 张珊',
+          account: '张珊',
           cycleText: '每月 05 日定期自动扣款',
           nextDate: '2026-12-05',
           amount: 39.00,
@@ -8813,8 +9345,8 @@
         }
       ],
       memberSubLogs: [
-        { orderNo: 'MINV20261028001', product: 'WPS 超级会员 Pro（连续包月）', period: '2026-10-28 至 2026-11-28', payTime: '2026-10-28 09:15:10', account: '支付宝（138****4247）', amount: 25.00, status: '扣款成功 · 权益已生效' },
-        { orderNo: 'MINV20260905001', product: 'WPS AI 成员个人智点包（连续包月）', period: '2026-09-05 至 2026-10-05', payTime: '2026-09-05 14:22:31', account: '支付宝（138****4247）', amount: 39.00, status: '扣款成功 · 权益已生效' }
+        { orderNo: 'MINV20261028001', product: 'WPS 超级会员 Pro（连续包月）', period: '2026-10-28 至 2026-11-28', payTime: '2026-10-28 09:15:10', account: '支付宝（张珊）', amount: 25.00, status: '扣款成功 · 权益已生效' },
+        { orderNo: 'MINV20260905001', product: 'WPS AI 成员个人智点包（连续包月）', period: '2026-09-05 至 2026-10-05', payTime: '2026-09-05 14:22:31', account: '支付宝（张珊）', amount: 39.00, status: '扣款成功 · 权益已生效' }
       ],
       // 系统后台商品列表（参考截图 + 连续订阅开关与连续包月价格配置，不含首月优惠价）
       sysProducts: [
@@ -9399,6 +9931,31 @@
       selectQuotaDuration(dur);
     }
 
+    /* 购买角色切换：超管购买（含H5知情授权页） vs 成员购买（直达支付） */
+    function switchPurchaseRole(role) {
+      state.purchaseRole = role;
+      const adminBtn = document.getElementById('role-tab-admin');
+      const memberBtn = document.getElementById('role-tab-member');
+      if (adminBtn) adminBtn.classList.toggle('active', role === 'admin');
+      if (memberBtn) memberBtn.classList.toggle('active', role === 'member');
+      updatePurchaseScenarioHint();
+      updateUI();
+    }
+
+    function updatePurchaseScenarioHint() {
+      const hintEl = document.getElementById('purchase-scenario-hint');
+      if (!hintEl) return;
+      if (state.purchaseScenario === 'upgrade') {
+        hintEl.textContent = state.purchaseRole === 'admin'
+          ? '当前演示：超管变更签约（套餐A → 套餐B，扫码后须先经手机 H5 知情授权并留存快照）'
+          : '当前演示：成员变更签约（扫码后直接进入支付宝/微信支付签约界面，无授权中间页）';
+      } else {
+        hintEl.textContent = state.purchaseRole === 'admin'
+          ? '当前演示：超管新购连续包月（扫码后手机端先出现个人知情授权页并记录服务端快照）'
+          : '当前演示：成员新购连续包月（保持原流程，扫码直接进入支付界面，不加授权中间页）';
+      }
+    }
+
     /* 购买页场景切换：新购场景 vs 变更签约 */
     function switchPurchaseScenario(scenario) {
       state.purchaseScenario = scenario;
@@ -9416,8 +9973,6 @@
         document.getElementById('pmodal-card-starter').classList.remove('active');
         document.getElementById('pmodal-card-basic').classList.remove('active');
         document.getElementById('pmodal-card-pro').classList.add('active');
-        document.getElementById('purchase-scenario-hint').textContent =
-          '当前演示：已签约连续订阅套餐A（AI 智点基础包），升级变更为连续订阅套餐B（AI 智点高级包）并重新签约';
       } else {
         state.quotaPack = 'basic';
         state.modalQuotaPack = 'starter';
@@ -9429,9 +9984,8 @@
         document.getElementById('pmodal-card-starter').classList.add('active');
         document.getElementById('pmodal-card-basic').classList.remove('active');
         document.getElementById('pmodal-card-pro').classList.remove('active');
-        document.getElementById('purchase-scenario-hint').textContent =
-          '当前演示：新购连续包月 AI 额度包流程';
       }
+      updatePurchaseScenarioHint();
       checkAndEnforceContinuousLimit();
       updateUI();
     }
@@ -9926,6 +10480,18 @@
 
       // 5. 同步支付页数据（对照截图1完整披露8项信息）
       const monthlyAmount = activeMonthlyAmount;
+      state.lastOrderSummary = {
+        enterpriseName: '香香的测试企业',
+        orderNo: 'P20261020120541000001',
+        packTitle: activePackTitle,
+        sets: activeSets,
+        totalPoints: activeTotalPoints,
+        grandTotal,
+        monthlyAmount,
+        oneTimeAmount: Math.max(0, +(grandTotal - monthlyAmount).toFixed(2)),
+        isContinuous: activeContinuous,
+        isUpgrade
+      };
       document.getElementById('pay-page-amount').textContent = formatMoney(grandTotal);
       const payEntEl = document.getElementById('pay-desc-enterprise');
       if (payEntEl) payEntEl.textContent = '香香的测试企业';
@@ -9969,16 +10535,16 @@
       document.getElementById('ali-mobile-monthly-price').textContent = monthlyAmount.toFixed(2);
       document.getElementById('ali-mobile-sets-text').textContent = `共计${state.quotaSets}套额度包`;
 
-      // 7. 同步管理后台支付设置页数据
+      // 7. 同步管理后台支付设置页数据（隐藏支付宝账号，仅展示WPS注册用户名称）
       document.getElementById('admin-sub-name').textContent = isUpgrade
         ? `${quotaPackTitle}（连续包月 · 已从套餐A升级重签）`
         : `${quotaPackTitle}（连续包月）`;
       document.getElementById('cancel-modal-pack-name').textContent = quotaPackTitle;
-      document.getElementById('admin-payer-account').textContent = `${state.payerChannel}（${state.payerAccount} · ${state.payerName}）`;
+      document.getElementById('admin-payer-account').textContent = `${state.payerChannel}（${state.payerName}）`;
       document.getElementById('admin-deduct-amount').textContent = `¥${formatMoney(monthlyAmount)} / 月`;
       document.getElementById('admin-deduct-spec').textContent = `${state.quotaSets}套 × ${totalPoints}万智点/月（到期自动续期）`;
       document.getElementById('admin-log-product').textContent = `${quotaPackTitle}（${state.quotaSets}套）`;
-      document.getElementById('admin-log-payer').textContent = `${state.payerChannel}（${state.payerAccount} · ${state.payerName}）`;
+      document.getElementById('admin-log-payer').textContent = `${state.payerChannel}（${state.payerName}）`;
       document.getElementById('admin-log-amount').textContent = `¥${formatMoney(monthlyAmount)}`;
 
       const statusTag = document.getElementById('admin-sub-status-tag');
@@ -10029,6 +10595,8 @@
         toggleBtn.onclick = reopenAutoRenew;
         remindText.textContent = '已停止下期自动扣款，当期智点权益保留至 2026-11-20';
       }
+
+      if (typeof syncPaymentQrAuthHint === 'function') syncPaymentQrAuthHint();
 
       // 8. 同步系统后台配置展示与表格
       const capInput = document.getElementById('sys-cap-limit-input');
@@ -10836,12 +11404,12 @@
       const kw = kwEl ? kwEl.value.trim().toLowerCase() : '';
       const stFilter = stEl ? stEl.value : 'all';
 
-      // 保证表格与当前管理后台/成员中心实时状态一致
+      // 保证表格与当前管理后台/成员中心实时状态一致（仅展示WPS注册用户名称，隐藏支付宝账号）
       const adminProto = state.proxyCancelProtocols.find(p => p.id === 'SUB20261020098001');
       if (adminProto) {
         adminProto.productStatus = state.subActive ? 'active' : 'canceled';
         adminProto.platformStatus = state.subActive ? 'active' : 'canceled';
-        adminProto.channelAccount = `${state.payerChannel} · ${state.payerAccount}（${state.payerName}）`;
+        adminProto.channelAccount = `${state.payerChannel}（${state.payerName}）`;
       }
       state.memberSubscriptions.forEach(ms => {
         const mp = state.proxyCancelProtocols.find(p => p.id === ms.id);
@@ -12158,6 +12726,100 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    /* 手机端 H5 个人知情授权确认状态（仅超管/企业购买、更换扣款人、管理后台重新开启订阅生效） */
+    const s1State = {
+      mobileFlowContext: 'purchase', // 'purchase' | 'changePayer' | 'adminReopen'
+      mobileStep: 1,                 // 1 = H5知情授权页 | 2 = 支付宝/微信原生签约页
+      h5Consented: false,
+      h5ConsentTime: '',
+      h5Phone: '',
+      h5SmsSent: false,
+      h5SmsVerified: false,
+      h5SmsExpectedCode: '268519',
+      h5SmsCooldown: 0,
+      h5SmsTimer: null,
+      lastSnapshot: null,
+      pendingSuccessAction: 'admin'  // 'admin' | 'dualNotify'
+    };
+
+    function maskMobilePhone(phone) {
+      if (!phone || phone.length !== 11) return phone || '';
+      return phone.slice(0, 3) + '****' + phone.slice(7);
+    }
+
+    function clearH5SmsTimer() {
+      if (s1State.h5SmsTimer) {
+        clearInterval(s1State.h5SmsTimer);
+        s1State.h5SmsTimer = null;
+      }
+      s1State.h5SmsCooldown = 0;
+    }
+
+    function resetH5ConsentState() {
+      clearH5SmsTimer();
+      s1State.mobileStep = 1;
+      s1State.h5Consented = false;
+      s1State.h5ConsentTime = '';
+      s1State.h5Phone = '';
+      s1State.h5SmsSent = false;
+      s1State.h5SmsVerified = false;
+      const cb = document.getElementById('h5-consent-checkbox');
+      if (cb) cb.checked = false;
+      const phoneInput = document.getElementById('h5-payer-phone');
+      if (phoneInput) phoneInput.value = '';
+      const codeInput = document.getElementById('h5-sms-code');
+      if (codeInput) codeInput.value = '';
+      const sendBtn = document.getElementById('h5-sms-send-btn');
+      if (sendBtn) {
+        sendBtn.classList.remove('counting');
+        sendBtn.disabled = false;
+        sendBtn.textContent = '获取验证码';
+      }
+      const statusEl = document.getElementById('h5-sms-status');
+      if (statusEl) {
+        statusEl.className = 'h5-sms-status';
+        statusEl.textContent = '选填';
+      }
+      const subdescEl = document.getElementById('h5-phone-subdesc');
+      if (subdescEl) {
+        subdescEl.style.color = '#86909c';
+        subdescEl.textContent = '用于接收企业订阅续费扣款前提醒及扣款异常通知。';
+      }
+      updateH5SubmitState();
+    }
+
+    function needsH5ConsentForCurrentFlow() {
+      if (s1State.mobileFlowContext === 'changePayer' || s1State.mobileFlowContext === 'adminReopen') {
+        return true;
+      }
+      const s = state.lastOrderSummary;
+      const isCont = !s || s.isContinuous;
+      return isCont && state.purchaseRole === 'admin';
+    }
+
+    function syncPaymentQrAuthHint() {
+      const s = state.lastOrderSummary || { isContinuous: true };
+      const isAdminCont = s.isContinuous && state.purchaseRole === 'admin' && state.payChannel !== 'bank';
+      const topTag = document.getElementById('s1-qr-top-tag');
+      const notice = document.getElementById('s1-pay-notice');
+      const fabLabel = document.getElementById('s1-fab-label');
+      if (topTag) {
+        topTag.style.display = isAdminCont ? 'block' : 'none';
+        topTag.style.background = state.payChannel === 'wx' ? '#07c160' : '#1677ff';
+      }
+      if (notice) notice.style.display = isAdminCont ? 'block' : 'none';
+      if (fabLabel) fabLabel.textContent = isAdminCont ? '模拟手机扫码' : '模拟支付';
+
+      const bar = document.getElementById('qr-bottom-bar');
+      if (bar) {
+        if (state.payChannel === 'wx') {
+          bar.textContent = isAdminCont ? '微信扫一扫，确认知情授权后签约' : '请打开手机微信，扫一扫完成支付';
+        } else if (state.payChannel === 'ali') {
+          bar.textContent = isAdminCont ? '支付宝扫一扫，确认知情授权后签约' : '请打开手机支付宝，扫一扫完成支付';
+        }
+      }
+    }
+
     function selectPayChannel(channel) {
       state.payChannel = channel;
       document.getElementById('channel-wx').classList.toggle('active', channel === 'wx');
@@ -12170,13 +12832,11 @@
       if (channel === 'wx') {
         logo.textContent = '微';
         logo.style.background = '#07c160';
-        bar.textContent = '请打开手机微信，扫一扫完成支付';
         bar.style.background = '#07c160';
         if (arrangeEl) arrangeEl.textContent = '使用本人微信账户支付该企业订阅费用，按约定续费日发起扣款';
       } else if (channel === 'ali') {
         logo.textContent = '支';
         logo.style.background = '#1677ff';
-        bar.textContent = '请打开手机支付宝，扫一扫完成支付';
         bar.style.background = '#1677ff';
         if (arrangeEl) arrangeEl.textContent = '使用本人支付宝账户支付该企业订阅费用，按约定续费日发起扣款';
       } else {
@@ -12186,16 +12846,107 @@
         bar.style.background = '#ff6a00';
         if (arrangeEl) arrangeEl.textContent = '连续包月需使用本人支付宝或微信账户签约代扣，不支持汇款';
       }
+      syncPaymentQrAuthHint();
     }
 
-    /* 需求 2：手机模拟支付弹窗控制 */
-    function openMobileSimulateModal() {
-      const targetChannel = state.payChannel === 'wx' ? 'wx' : 'ali';
-      switchMobilePreviewChannel(targetChannel);
+    function populateMobileModalData(ctx) {
+      const s = state.lastOrderSummary || {
+        enterpriseName: '香香的测试企业',
+        orderNo: 'P20261020120541000001',
+        packTitle: 'AI 智点基础包',
+        sets: state.quotaSets || 1,
+        totalPoints: 1.5,
+        grandTotal: 816.67,
+        monthlyAmount: 816.67,
+        oneTimeAmount: 0,
+        isContinuous: true,
+        isUpgrade: false
+      };
+      const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+      const { continuousUnitPrice, packTitle } = getPackPricing();
+      const adminProdName = packTitle || 'AI 智点基础包';
+      const adminMonthly = +(state.quotaSets * continuousUnitPrice).toFixed(2);
+      const adminPoints = +(state.quotaSets * (state.quotaPack === 'pro' ? 3 : 1.5)).toFixed(1);
+
+      const isZeroFirst = ctx === 'changePayer' || ctx === 'adminReopen';
+      const displayProd = isZeroFirst ? adminProdName : s.packTitle;
+      const displaySets = isZeroFirst ? state.quotaSets : s.sets;
+      const displayPoints = isZeroFirst ? adminPoints : s.totalPoints;
+      const displayMonthly = isZeroFirst ? adminMonthly : s.monthlyAmount;
+      const displayFirst = isZeroFirst ? 0 : s.grandTotal;
+
+      // 填充 Step 1 H5 个人授权确认页内容
+      setText('h5-ent-name', s.enterpriseName || '香香的测试企业');
+      setText('h5-consent-ent', s.enterpriseName || '香香的测试企业');
+      setText('h5-product-spec', `${displayProd}（${displaySets}套 · ${displayPoints}万智点/月）`);
+
+      const alertBar = document.getElementById('h5-alert-bar');
+      const badgeEl = document.getElementById('h5-context-badge');
+      if (ctx === 'changePayer') {
+        if (alertBar) alertBar.textContent = '⚠️ 您正在作为新扣款人为以下企业重新签署连续包月代扣协议，请核对企业与扣款信息后授权确认。';
+        if (badgeEl) { badgeEl.style.display = 'inline-block'; badgeEl.textContent = '更换扣款人重签'; }
+        setText('h5-rule-fee-prefix', '本次签约扣款');
+        setText('h5-rule-first-fee', '￥0.00');
+        setText('h5-rule-combo-note', '（仅绑定代扣授权）');
+      } else if (ctx === 'adminReopen') {
+        if (alertBar) alertBar.textContent = '⚠️ 您正在为以下企业重新开启连续包月自动扣款，请核对企业与扣款信息后授权确认。';
+        if (badgeEl) { badgeEl.style.display = 'inline-block'; badgeEl.textContent = '重新开启订阅'; }
+        setText('h5-rule-fee-prefix', '本次签约扣款');
+        setText('h5-rule-first-fee', '￥0.00');
+        setText('h5-rule-combo-note', '（下周期起按月自动扣款）');
+      } else {
+        if (alertBar) alertBar.textContent = '⚠️ 您正在为以下企业开通连续包月自动扣款，请核对企业与扣款信息后授权确认。';
+        if (badgeEl) {
+          badgeEl.style.display = s.isUpgrade ? 'inline-block' : 'none';
+          badgeEl.textContent = '升级重签';
+        }
+        setText('h5-rule-fee-prefix', '首期');
+        setText('h5-rule-first-fee', '￥' + formatMoney(displayMonthly));
+        setText('h5-rule-combo-note', s.oneTimeAmount > 0.01 ? `（含组合单合计￥${formatMoney(s.grandTotal)}）` : '');
+      }
+      setText('h5-rule-monthly-fee', '￥' + formatMoney(displayMonthly) + '/月');
+
+      // 填充 Step 2 支付宝/微信原生签约页内容
+      setText('wx-mobile-total-amount', displayFirst.toFixed(2));
+      setText('wx-mobile-service-name', isZeroFirst
+        ? `WPS 365 ${displayProd}每月自动续费（${ctx === 'changePayer' ? '更换扣款人重签' : '重新开启签约'}）`
+        : (s.isUpgrade ? `WPS 365 ${displayProd}每月自动续费（变更签约 · 替换套餐A）` : `WPS 365 ${displayProd}每月自动续费`));
+      setText('wx-mobile-service-desc', isZeroFirst
+        ? `本次签约首笔扣款 0.00 元，下个计费周期（2026-11-20）起将每月自动从您的微信账户扣费 ${formatMoney(displayMonthly)} 元/月。`
+        : `该线上 ${displayProd}服务每月自动续费，扣费金额为${formatMoney(displayMonthly)}元/月。服务到期当天自动通过微信支付为你发起扣费，自动延长服务有效期。`);
+
+      setText('ali-mobile-header-title', `${displayProd}-自动续费`);
+      setText('ali-mobile-total-amount', displayFirst.toFixed(2));
+      setText('ali-mobile-service-name', isZeroFirst
+        ? `${displayProd}（${ctx === 'changePayer' ? '更换扣款人重签' : '重新开启订阅'}）`
+        : (s.isUpgrade ? `${displayProd}（变更签约替换套餐A）` : `${displayProd}（连续包月）`));
+      setText('ali-mobile-first-price', displayFirst.toFixed(2));
+      setText('ali-mobile-monthly-price', displayMonthly.toFixed(2));
+      setText('ali-mobile-sets-text', `共计${displaySets}套额度包`);
+    }
+
+    /* 手机模拟支付弹窗控制（超管购买/更换扣款人/管理后台重开均走 Step 1 H5 授权页 → Step 2 原生签约；成员购买直达 Step 2） */
+    function openMobileSimulateModal(ctx) {
+      const flowCtx = ctx || 'purchase';
+      if (flowCtx === 'purchase' && state.payChannel === 'bank') {
+        showToast('连续包月不支持汇款签约，请先切换为「支付宝」或「微信支付」');
+        return;
+      }
+      s1State.mobileFlowContext = flowCtx;
+      resetH5ConsentState();
+      populateMobileModalData(flowCtx);
+
+      const targetChannel = (flowCtx === 'purchase' && state.payChannel === 'wx') ? 'wx' : 'ali';
+      state.mobileChannel = targetChannel;
+      const needH5 = needsH5ConsentForCurrentFlow();
+      const pills = document.getElementById('s1-mobile-step-pills');
+      if (pills) pills.style.display = needH5 ? 'flex' : 'none';
       document.getElementById('mobile-sim-mask').style.display = 'flex';
+      goMobileStep(needH5 ? 1 : 2);
     }
 
     function closeMobileSimulateModal() {
+      clearH5SmsTimer();
       document.getElementById('mobile-sim-mask').style.display = 'none';
     }
 
@@ -12205,50 +12956,450 @@
       }
     }
 
+    function onMobileBackClick() {
+      if (needsH5ConsentForCurrentFlow() && s1State.mobileStep === 2) {
+        goMobileStep(1);
+      } else {
+        closeMobileSimulateModal();
+      }
+    }
+
     function switchMobilePreviewChannel(ch) {
       state.mobileChannel = ch;
       document.getElementById('mob-tab-wx').classList.toggle('active', ch === 'wx');
       document.getElementById('mob-tab-ali').classList.toggle('active', ch === 'ali');
 
-      document.getElementById('mobile-view-wx').style.display = ch === 'wx' ? 'flex' : 'none';
-      document.getElementById('mobile-view-ali').style.display = ch === 'ali' ? 'flex' : 'none';
+      const envEl = document.getElementById('h5-webview-env');
+      const unbindEl = document.getElementById('h5-unbind-channel');
+      const cancelEl = document.getElementById('h5-cancel-channel');
+      const submitBtn = document.getElementById('h5-submit-btn');
+      if (ch === 'wx') {
+        if (envEl) envEl.textContent = '微信内打开 · 无需跨App';
+        if (unbindEl) unbindEl.textContent = '微信';
+        if (cancelEl) cancelEl.textContent = '微信「我-服务-钱包-支付设置-扣费服务」';
+        if (submitBtn) {
+          submitBtn.textContent = '确认授权并前往微信签约';
+          submitBtn.classList.add('wx');
+        }
+      } else {
+        if (envEl) envEl.textContent = '支付宝内打开 · 无需跨App';
+        if (unbindEl) unbindEl.textContent = '支付宝';
+        if (cancelEl) cancelEl.textContent = '支付宝「支付设置-免密支付/自动扣款」';
+        if (submitBtn) {
+          submitBtn.textContent = '确认授权并前往支付宝签约';
+          submitBtn.classList.remove('wx');
+        }
+      }
+      renderMobileStepView();
+    }
 
+    function goMobileStep(step) {
+      s1State.mobileStep = step;
+      switchMobilePreviewChannel(state.mobileChannel || 'ali');
+    }
+
+    function tryGoMobileStep2() {
+      if (needsH5ConsentForCurrentFlow() && !s1State.h5Consented) {
+        showToast('按法务要求，须先在 Step 1 勾选确认授权说明（留存快照）后才能进入签约');
+        highlightH5Consent();
+        return;
+      }
+      goMobileStep(2);
+    }
+
+    function renderMobileStepView() {
+      const ch = state.mobileChannel || 'ali';
+      const step = s1State.mobileStep;
+      const h5View = document.getElementById('mobile-view-h5-consent');
+      const wxView = document.getElementById('mobile-view-wx');
+      const aliView = document.getElementById('mobile-view-ali');
       const statusbar = document.getElementById('mobile-statusbar');
       const navbar = document.getElementById('mobile-navbar');
-      if (ch === 'ali') {
-        statusbar.style.background = '#e5f1ff';
-        navbar.style.background = '#e5f1ff';
+
+      const pill1 = document.getElementById('mob-step-pill-1');
+      const pill2 = document.getElementById('mob-step-pill-2');
+      if (pill1 && pill2) {
+        pill1.className = 'mobile-step-pill ' + (step === 1 ? 'active' : 'done');
+        pill2.className = 'mobile-step-pill ' + (step === 2 ? 'active' : '');
+      }
+
+      if (step === 1) {
+        if (h5View) h5View.style.display = 'flex';
+        if (wxView) wxView.style.display = 'none';
+        if (aliView) aliView.style.display = 'none';
+        if (statusbar) statusbar.style.background = '#ffffff';
+        if (navbar) navbar.style.background = '#ffffff';
       } else {
-        statusbar.style.background = '#ffffff';
-        navbar.style.background = '#ffffff';
+        if (h5View) h5View.style.display = 'none';
+        if (wxView) wxView.style.display = ch === 'wx' ? 'flex' : 'none';
+        if (aliView) aliView.style.display = ch === 'ali' ? 'flex' : 'none';
+        if (statusbar) statusbar.style.background = ch === 'ali' ? '#e5f1ff' : '#ffffff';
+        if (navbar) navbar.style.background = ch === 'ali' ? '#e5f1ff' : '#ffffff';
       }
     }
 
-    function completeMobilePayment(ch) {
-      state.payerChannel = ch === 'wx' ? '微信支付' : '支付宝';
-      state.subActive = true;
-      closeMobileSimulateModal();
-      if (state.purchaseScenario === 'upgrade') {
-        showToast(`已完成「AI 智点高级包」重新签约！原「AI 智点基础包」代扣协议已自动解约，正在跳转至管理后台...`);
-      } else {
-        showToast(`已通过${state.payerChannel}完成支付并开通连续包月！正在为您跳转至管理后台-支付设置页...`);
+    function sendH5SmsCode() {
+      if (s1State.h5SmsCooldown > 0) return;
+      const phoneInput = document.getElementById('h5-payer-phone');
+      const raw = (phoneInput ? phoneInput.value.replace(/\D/g, '') : '');
+      if (phoneInput && phoneInput.value !== raw) phoneInput.value = raw;
+      s1State.h5Phone = raw;
+
+      if (!/^1\d{10}$/.test(raw)) {
+        showToast('请先输入正确的 11 位手机号码');
+        if (phoneInput) phoneInput.focus();
+        return;
       }
-      setTimeout(() => {
+
+      s1State.h5SmsSent = true;
+      s1State.h5SmsVerified = false;
+      s1State.h5SmsCooldown = 60;
+      const sendBtn = document.getElementById('h5-sms-send-btn');
+      const subdesc = document.getElementById('h5-phone-subdesc');
+      const statusEl = document.getElementById('h5-sms-status');
+      const codeInput = document.getElementById('h5-sms-code');
+      if (codeInput) {
+        codeInput.value = '';
+        codeInput.focus();
+      }
+      if (statusEl) {
+        statusEl.className = 'h5-sms-status';
+        statusEl.textContent = '等待输入';
+      }
+      if (subdesc) {
+        subdesc.style.color = '#1677ff';
+        subdesc.textContent = `演示模拟短信已发送至 ${maskMobilePhone(raw)}，验证码：${s1State.h5SmsExpectedCode}`;
+      }
+      if (sendBtn) {
+        sendBtn.classList.add('counting');
+        sendBtn.disabled = true;
+        sendBtn.textContent = '60s 后重发';
+      }
+      clearInterval(s1State.h5SmsTimer);
+      s1State.h5SmsTimer = setInterval(() => {
+        s1State.h5SmsCooldown -= 1;
+        if (s1State.h5SmsCooldown <= 0) {
+          clearH5SmsTimer();
+          if (sendBtn) {
+            sendBtn.classList.remove('counting');
+            sendBtn.disabled = false;
+            sendBtn.textContent = '重新获取';
+          }
+        } else if (sendBtn) {
+          sendBtn.textContent = `${s1State.h5SmsCooldown}s 后重发`;
+        }
+      }, 1000);
+      showToast(`【WPS 365】模拟短信验证码：${s1State.h5SmsExpectedCode}，请输入完成手机号核验`);
+      updateH5SubmitState();
+    }
+
+    function onH5PhoneInput() {
+      const input = document.getElementById('h5-payer-phone');
+      const digits = (input ? input.value.replace(/\D/g, '').slice(0, 11) : '');
+      if (input && input.value !== digits) input.value = digits;
+      if (digits !== s1State.h5Phone) {
+        s1State.h5Phone = digits;
+        s1State.h5SmsVerified = false;
+        const statusEl = document.getElementById('h5-sms-status');
+        const subdesc = document.getElementById('h5-phone-subdesc');
+        if (!digits) {
+          s1State.h5SmsSent = false;
+          const codeInput = document.getElementById('h5-sms-code');
+          if (codeInput) codeInput.value = '';
+          if (statusEl) {
+            statusEl.className = 'h5-sms-status';
+            statusEl.textContent = '选填';
+          }
+          if (subdesc) {
+            subdesc.style.color = '#86909c';
+            subdesc.textContent = '用于接收企业订阅续费扣款前提醒及扣款异常通知。';
+          }
+        } else if (statusEl) {
+          statusEl.className = 'h5-sms-status';
+          statusEl.textContent = '待验证';
+        }
+      }
+      updateH5SubmitState();
+    }
+
+    function onH5SmsCodeInput() {
+      const codeInput = document.getElementById('h5-sms-code');
+      const code = (codeInput ? codeInput.value.replace(/\D/g, '').slice(0, 6) : '');
+      if (codeInput && codeInput.value !== code) codeInput.value = code;
+      const statusEl = document.getElementById('h5-sms-status');
+      const subdesc = document.getElementById('h5-phone-subdesc');
+
+      if (!s1State.h5Phone && !code) {
+        s1State.h5SmsVerified = false;
+        if (statusEl) {
+          statusEl.className = 'h5-sms-status';
+          statusEl.textContent = '选填';
+        }
+        updateH5SubmitState();
+        return;
+      }
+      if (!s1State.h5SmsSent) {
+        s1State.h5SmsVerified = false;
+        if (statusEl) {
+          statusEl.className = 'h5-sms-status err';
+          statusEl.textContent = '先发短信';
+        }
+        updateH5SubmitState();
+        return;
+      }
+      if (code.length < 6) {
+        s1State.h5SmsVerified = false;
+        if (statusEl) {
+          statusEl.className = 'h5-sms-status';
+          statusEl.textContent = '输入中…';
+        }
+        updateH5SubmitState();
+        return;
+      }
+      if (code === s1State.h5SmsExpectedCode) {
+        s1State.h5SmsVerified = true;
+        if (statusEl) {
+          statusEl.className = 'h5-sms-status ok';
+          statusEl.textContent = '✓ 已核验';
+        }
+        if (subdesc) {
+          subdesc.style.color = '#009a29';
+          subdesc.textContent = `✓ 手机号 ${maskMobilePhone(s1State.h5Phone)} 验证通过，将用于接收续费提醒及扣款异常通知。`;
+        }
+      } else {
+        s1State.h5SmsVerified = false;
+        if (statusEl) {
+          statusEl.className = 'h5-sms-status err';
+          statusEl.textContent = '验证码错误';
+        }
+        if (subdesc) {
+          subdesc.style.color = '#cf1322';
+          subdesc.textContent = `验证码有误，请重新输入（演示验证码：${s1State.h5SmsExpectedCode}）`;
+        }
+      }
+      updateH5SubmitState();
+    }
+
+    function updateH5SubmitState() {
+      const cb = document.getElementById('h5-consent-checkbox');
+      const btn = document.getElementById('h5-submit-btn');
+      const phoneEmpty = !s1State.h5Phone;
+      const phoneValid = phoneEmpty || (/^1\d{10}$/.test(s1State.h5Phone) && s1State.h5SmsVerified);
+      const checked = !!(cb && cb.checked);
+      if (btn) btn.classList.toggle('inactive', !(phoneValid && checked));
+    }
+
+    function highlightH5Consent() {
+      const row = document.getElementById('h5-consent-row');
+      if (row) {
+        row.classList.remove('shake');
+        void row.offsetWidth;
+        row.classList.add('shake');
+        setTimeout(() => row.classList.remove('shake'), 1200);
+      }
+    }
+
+    function confirmH5ConsentAndProceed() {
+      const cb = document.getElementById('h5-consent-checkbox');
+      if (s1State.h5Phone) {
+        if (!/^1\d{10}$/.test(s1State.h5Phone)) {
+          showToast('已填写手机号格式不正确；请输入 11 位手机号，或清空跳过');
+          const input = document.getElementById('h5-payer-phone');
+          if (input) input.focus();
+          return;
+        }
+        if (!s1State.h5SmsSent) {
+          showToast('已填写手机号，请点击「获取验证码」校验；如不留手机号可清空跳过');
+          return;
+        }
+        if (!s1State.h5SmsVerified) {
+          showToast(`请输入正确的 6 位短信验证码（演示验证码：${s1State.h5SmsExpectedCode}），或清空手机号跳过`);
+          const codeInput = document.getElementById('h5-sms-code');
+          if (codeInput) codeInput.focus();
+          return;
+        }
+      }
+      if (!cb || !cb.checked) {
+        highlightH5Consent();
+        showToast('请先勾选确认企业订阅及自动扣款授权说明');
+        return;
+      }
+
+      const now = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      const localTs = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+      const snapshotId = `SNAP${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
+      const stmtText = (document.getElementById('h5-consent-statement')?.textContent || '').trim();
+      const prodSpecText = (document.getElementById('h5-product-spec')?.textContent || '').trim();
+
+      const snapshot = {
+        snapshotId,
+        context: s1State.mobileFlowContext,
+        enterpriseName: '香香的测试企业',
+        productSpec: prodSpecText,
+        channel: state.mobileChannel === 'wx' ? '微信支付' : '支付宝',
+        consentTime: localTs,
+        consentVersion: 'V2026.12.31-P2',
+        consentTextSnapshot: stmtText,
+        remindPhone: s1State.h5Phone && s1State.h5SmsVerified ? maskMobilePhone(s1State.h5Phone) : '',
+        protocolNo: ''
+      };
+      state.consentSnapshots.unshift(snapshot);
+      s1State.lastSnapshot = snapshot;
+      s1State.h5Consented = true;
+      s1State.h5ConsentTime = localTs;
+
+      const chName = state.mobileChannel === 'wx' ? '微信' : '支付宝';
+      showToast(`服务端已记录个人授权快照（${snapshotId}），正在进入${chName}签约页...`);
+      goMobileStep(2);
+    }
+
+    function openPrivacyPolicyModal(e) {
+      if (e) e.stopPropagation();
+      const modal = document.getElementById('privacy-policy-modal');
+      if (modal) modal.style.display = 'flex';
+    }
+
+    function closePrivacyPolicyModal() {
+      const modal = document.getElementById('privacy-policy-modal');
+      if (modal) modal.style.display = 'none';
+    }
+
+    function closePaySuccessModal() {
+      const modal = document.getElementById('pay-success-modal');
+      if (modal) modal.style.display = 'none';
+    }
+
+    function onPaySuccessPrimaryAction() {
+      closePaySuccessModal();
+      if (s1State.pendingSuccessAction === 'dualNotify') {
+        document.getElementById('payer-notify-result-modal').style.display = 'flex';
+      } else {
         switchConsoleView('admin');
         switchAdminSubPage('paysettings');
-      }, 900);
+      }
+    }
+
+    function showLegalSnapshotReceiptModal(opts) {
+      const snap = s1State.lastSnapshot || {
+        snapshotId: 'SNAP20261231164500',
+        consentTime: '2026-12-31 16:45:00',
+        consentVersion: 'V2026.12.31-P2',
+        remindPhone: ''
+      };
+      if (opts.protocolNo) snap.protocolNo = opts.protocolNo;
+      const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+      setText('ps-title', opts.title);
+      setText('ps-subtitle', opts.subtitle);
+      setText('ev-snapshot-id', `${snap.snapshotId}（已落库留证）`);
+      setText('ev-path', opts.pathDesc);
+      setText('ev-ent-order', opts.entOrder);
+      setText('ev-product', opts.productDesc);
+      setText('ev-payer', snap.remindPhone
+        ? `${opts.wpsUserName}（WPS 用户） · 提醒手机 ${snap.remindPhone}（短信已核验）`
+        : `${opts.wpsUserName}（WPS 用户） · 未选填提醒手机（由${opts.channelName}原生通知）`);
+      setText('ev-consent-time', `${snap.consentTime} · 文案版本 ${snap.consentVersion}`);
+      setText('ev-protocol-no', `${opts.protocolNo}（已与快照 ${snap.snapshotId} 强绑定）`);
+
+      const noteEl = document.getElementById('ev-legal-note');
+      if (noteEl) {
+        noteEl.innerHTML = '✅ <strong>服务端授权证据链快照已落库：</strong>完整记录实际支付人在手机 H5 页面的知情条款全文快照、勾选动作时间戳、企业主体、扣款规则与签约协议号绑定关系，满足法务举证闭环要求。';
+      }
+      const actionBtn = document.getElementById('ev-primary-action-btn');
+      s1State.pendingSuccessAction = opts.primaryAction || 'admin';
+      if (actionBtn) {
+        actionBtn.textContent = opts.primaryActionLabel || '前往企业管理后台-支付设置';
+      }
+      const modal = document.getElementById('pay-success-modal');
+      if (modal) modal.style.display = 'flex';
+    }
+
+    function completeMobilePayment(ch) {
+      const chName = ch === 'wx' ? '微信支付' : '支付宝';
+      const ctx = s1State.mobileFlowContext || 'purchase';
+      closeMobileSimulateModal();
+
+      // 场景 A：管理后台「更换扣款人」经过 Step 1 H5 授权 → Step 2 签约完成后
+      if (ctx === 'changePayer') {
+        finalizeChangePayerAfterMobileSign(chName);
+        return;
+      }
+
+      // 场景 B：管理后台「重新开启自动续费」经过 Step 1 H5 授权 → Step 2 签约完成后
+      if (ctx === 'adminReopen') {
+        state.payerChannel = chName;
+        state.subActive = true;
+        syncProtocolStateToViews('SUB20261020098001', true, `${state.payerChannel}（${state.payerName}）`);
+        updateUI();
+        const { continuousUnitPrice, packTitle } = getPackPricing();
+        const monthlyAmt = +(state.quotaSets * continuousUnitPrice).toFixed(2);
+        const protoNo = ch === 'wx' ? 'WXSUB20261231REOPEN01' : 'ALISUB20261231REOPEN01';
+        showLegalSnapshotReceiptModal({
+          title: `企业连续包月已重新签约并生效`,
+          subtitle: '已完成「手机 H5 个人知情授权（快照留证） → 支付渠道重签」闭环',
+          pathDesc: '企业管理后台 · 重新开启自动续费（H5 授权页 → 原生重签）',
+          entOrder: '香香的测试企业 · SUB20261020098001',
+          productDesc: `${packTitle || 'AI 智点基础包'}（本次签约 ¥0.00 · 后续 ¥${formatMoney(monthlyAmt)}/月）`,
+          wpsUserName: state.payerName,
+          channelName: chName,
+          protocolNo: protoNo,
+          primaryAction: 'admin',
+          primaryActionLabel: '返回企业管理后台-支付设置'
+        });
+        showToast(`已通过${chName}重新完成授权签约并开启企业自动续费！`);
+        return;
+      }
+
+      // 场景 C：购买页下单支付
+      state.payerChannel = chName;
+      state.subActive = true;
+      updateUI();
+
+      // 成员购买：保持原流程（无授权中间页，不弹企业留证回执，直接完成并跳转成员订单中心）
+      if (state.purchaseRole === 'member') {
+        showToast(`成员已通过${chName}完成支付并开通连续包月！正在跳转至成员订单中心...`);
+        setTimeout(() => {
+          switchConsoleView('member');
+          switchMemberSubPage('paysettings');
+        }, 900);
+        return;
+      }
+
+      // 超管/企业购买：弹出服务端个人知情授权快照回执弹窗
+      const s = state.lastOrderSummary || {};
+      const protoNo = ch === 'wx' ? 'WXSUB20261231098001' : 'ALISUB20261231098001';
+      showLegalSnapshotReceiptModal({
+        title: s.isUpgrade
+          ? '变更签约完成，新套餐连续包月已生效'
+          : `已通过${chName}完成支付并开通连续包月`,
+        subtitle: '已完成「超管企业购买 → 手机 H5 个人知情授权（服务端快照留证） → 支付渠道签约」证据链闭环',
+        pathDesc: '购买页（超管购买） · 手机 H5 知情授权确认后拉起签约',
+        entOrder: `${s.enterpriseName || '香香的测试企业'} · ${s.orderNo || 'P20261020120541000001'}`,
+        productDesc: `${s.packTitle || 'AI 智点基础包'}（首期 ¥${formatMoney(s.grandTotal || 0)} · 后续 ¥${formatMoney(s.monthlyAmount || 0)}/月）`,
+        wpsUserName: state.payerName,
+        channelName: chName,
+        protocolNo: protoNo,
+        primaryAction: 'admin',
+        primaryActionLabel: '前往企业管理后台-支付设置'
+      });
     }
 
     /* ==================== 控制台状态：用户通知交互 ==================== */
     function updateNotifyCounts(unreadAdd) {
       const imItems = document.querySelectorAll('#notify-im-feed .notify-scene-item');
       const payerItems = document.querySelectorAll('#notify-im-feed .notify-scene-item[data-scene="payer"]');
+      const cancelItems = document.querySelectorAll('#notify-im-feed .notify-scene-item[data-scene="cancel"]');
       const allBtn = document.getElementById('notify-filter-all');
       if (allBtn) allBtn.textContent = `全部通知（${imItems.length}）`;
       const payerCountEl = document.getElementById('notify-payer-count');
       if (payerCountEl) {
         payerCountEl.textContent = String(payerItems.length);
         payerCountEl.style.display = payerItems.length > 0 ? 'inline-block' : 'none';
+      }
+      const cancelCountEl = document.getElementById('notify-cancel-count');
+      if (cancelCountEl) {
+        cancelCountEl.textContent = String(cancelItems.length);
+        cancelCountEl.style.display = cancelItems.length > 0 ? 'inline-block' : 'none';
       }
       if (unreadAdd && state.consoleView !== 'notify') {
         const tabBadge = document.getElementById('notify-tab-badge');
@@ -12265,6 +13416,8 @@
       document.getElementById('notify-filter-all').classList.toggle('active', scene === 'all');
       const payerBtn = document.getElementById('notify-filter-payer');
       if (payerBtn) payerBtn.classList.toggle('active', scene === 'payer');
+      const cancelBtn = document.getElementById('notify-filter-cancel');
+      if (cancelBtn) cancelBtn.classList.toggle('active', scene === 'cancel');
       document.getElementById('notify-filter-success').classList.toggle('active', scene === 'success');
       document.getElementById('notify-filter-fail').classList.toggle('active', scene === 'fail');
       document.getElementById('notify-filter-renew').classList.toggle('active', scene === 'renew');
@@ -12324,9 +13477,9 @@
             </div>
             <div class="sub-info-grid">
               <div class="sub-info-item">
-                <span class="sub-info-label">扣款账号与签约人</span>
+                <span class="sub-info-label">支付渠道与签约人</span>
                 <div class="sub-info-value">${sub.channel}（${sub.account}）</div>
-                <span class="sub-info-subtext">成员自助购买绑定账户</span>
+                <span class="sub-info-subtext">成员自助购买 · WPS 注册用户</span>
               </div>
               <div class="sub-info-item">
                 <span class="sub-info-label">扣款周期与状态</span>
@@ -12703,7 +13856,7 @@
       showToast(`已新增发票抬头：${name}`);
     }
 
-    /* 管理后台：关闭自动续费 & 更换扣款人 */
+    /* 管理后台：关闭自动续费（分超管与扣款人发送站内消息与短信） & 重新开启（跳转购买页自动选中商品） & 更换扣款人 */
     function openCancelRenewModal() {
       document.getElementById('cancel-renew-modal').style.display = 'flex';
     }
@@ -12714,15 +13867,129 @@
 
     function confirmCancelRenew() {
       state.subActive = false;
+      syncProtocolStateToViews('SUB20261020098001', false);
       closeCancelRenewModal();
       updateUI();
-      showToast('已成功关闭自动续费，当期智点权益保留至 2026-11-20');
+
+      const { packTitle } = getPackPricing();
+      const productLabel = packTitle || 'AI 智点基础包';
+      const adminCancelMsg = `您好，企业「香香的测试企业」订阅的「${productLabel}（连续包月）」已在企业管理后台关闭自动续费。当期已发放智点权益保留至 2026-11-20，下个周期起将不再自动续费；如需继续保障企业 AI 办公不断档，可随时前往购买页重新下单签约。`;
+      const payerCancelMsg = `您好，您为企业「香香的测试企业」签约的「${productLabel}（连续包月）」已由企业在管理后台关闭自动续费，您本人原绑定的${state.payerChannel}委托代扣协议已于今日解除。当期已生效权益不受影响，下个周期起将不再从您的个人账户自动扣款。`;
+
+      const imFeed = document.getElementById('notify-im-feed');
+      const smsList = document.querySelector('#page-notify .sms-list');
+      if (imFeed) {
+        imFeed.insertAdjacentHTML('afterbegin', `
+          <div class="notify-scene-item" data-scene="cancel">
+            <div class="im-time-divider">刚刚 · 企业后台关闭自动续费（发送给企业超管）</div>
+            <div class="im-msg-row">
+              <div class="im-bot-avatar">🧾</div>
+              <div class="im-msg-card" style="border-color:#ffd591;">
+                <div class="im-msg-card-header warn">
+                  <span>已关闭「${productLabel}」自动续费</span>
+                  <span style="font-size:10px;background:#ff4d4f;color:#fff;padding:1px 6px;border-radius:10px;">NEW</span>
+                </div>
+                <div class="im-msg-card-body">${adminCancelMsg}</div>
+                <div class="im-msg-card-footer">
+                  <button type="button" class="im-msg-action-btn" onclick="reopenAutoRenew()">重新购买签约</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="notify-scene-item" data-scene="cancel">
+            <div class="im-time-divider">刚刚 · 企业后台关闭自动续费（发送给原扣款人）</div>
+            <div class="im-msg-row">
+              <div class="im-bot-avatar">🧾</div>
+              <div class="im-msg-card" style="border-color:#bae0ff;">
+                <div class="im-msg-card-header">
+                  <span>代扣协议已解除通知</span>
+                  <span style="font-size:10px;background:#165dff;color:#fff;padding:1px 6px;border-radius:10px;">NEW</span>
+                </div>
+                <div class="im-msg-card-body">${payerCancelMsg}</div>
+              </div>
+            </div>
+          </div>
+        `);
+        imFeed.scrollTop = 0;
+      }
+      if (smsList) {
+        smsList.insertAdjacentHTML('afterbegin', `
+          <div class="sms-item-box notify-scene-item" data-scene="cancel" style="border-color:#ffd591;background:#fffcf5;">
+            <div class="sms-item-meta">
+              <span class="sms-tag renew">关闭自动续费短信（发送给企业超管） · NEW</span>
+              <span>刚刚 · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">【WPS 365】${adminCancelMsg}</div>
+          </div>
+          <div class="sms-item-box notify-scene-item" data-scene="cancel" style="border-color:#bae0ff;background:#f7faff;">
+            <div class="sms-item-meta">
+              <span class="sms-tag success">关闭自动续费短信（发送给原扣款人：${state.payerName}） · NEW</span>
+              <span>刚刚 · 发件号 10690365</span>
+            </div>
+            <div class="sms-bubble">【WPS 365】${payerCancelMsg}</div>
+          </div>
+        `);
+      }
+      updateNotifyCounts(2);
+      showToast('已成功关闭自动续费，当期智点权益保留至 2026-11-20，已分别向企业超管与原扣款人发送站内消息和短信');
     }
 
+    function openAdminResignModal() {
+      reopenAutoRenew();
+    }
+
+    function closeAdminResignModal() {
+      const modal = document.getElementById('admin-resign-modal');
+      if (modal) modal.style.display = 'none';
+    }
+
+    function startAdminReopenMobileScan() {
+      closeAdminResignModal();
+      openMobileSimulateModal('adminReopen');
+    }
+
+    /* 重新开启企业自动续费：跳转至购买页，自动选中对应连续包月商品，由用户勾选协议后提交订单 */
     function reopenAutoRenew() {
-      state.subActive = true;
+      const targetPack = state.quotaPack === 'pro' ? 'pro' : 'basic';
+      state.purchaseScenario = 'new';
+      state.purchaseRole = 'admin';
+      state.quotaPack = targetPack;
+      state.modalQuotaPack = targetPack;
+      state.quotaDuration = 'continuous';
+      state.basePkgChecked = false;
+
+      document.getElementById('scenario-tab-new')?.classList.add('active');
+      document.getElementById('scenario-tab-upgrade')?.classList.remove('active');
+      document.getElementById('role-tab-admin')?.classList.add('active');
+      document.getElementById('role-tab-member')?.classList.remove('active');
+
+      document.getElementById('quota-card-basic')?.classList.toggle('active', targetPack === 'basic');
+      document.getElementById('quota-card-pro')?.classList.toggle('active', targetPack === 'pro');
+      document.getElementById('pmodal-card-starter')?.classList.remove('active');
+      document.getElementById('pmodal-card-basic')?.classList.toggle('active', targetPack === 'basic');
+      document.getElementById('pmodal-card-pro')?.classList.toggle('active', targetPack === 'pro');
+      document.getElementById('base-pkg-checkbox')?.classList.remove('checked');
+
+      if (state.planFirst && Array.isArray(state.planFirst.entitlements)) {
+        state.planFirst.mode = 'combo';
+        state.planFirst.entitlements.forEach(e => {
+          if (e.key === targetPack) {
+            e.checked = true;
+            e.sets = state.quotaSets || 1;
+            e.dur = 'continuous';
+          } else if (e.supportsContinuous && e.dur === 'continuous') {
+            e.dur = 'month';
+          }
+        });
+      }
+
+      updatePurchaseScenarioHint();
+      switchConsoleView('purchase');
+      checkAndEnforceContinuousLimit();
       updateUI();
-      showToast('已重新开启自动续费服务');
+
+      const { packTitle } = getPackPricing(targetPack);
+      showToast(`已跳转至购买页并自动选中「${packTitle || 'AI 智点基础包'}（连续包月）」，请勾选协议后提交订单`);
     }
 
     function openChangePayerModal() {
@@ -12730,7 +13997,7 @@
       const prodEl = document.getElementById('cp-current-product');
       const payerEl = document.getElementById('cp-current-payer');
       if (prodEl) prodEl.textContent = `${packTitle || 'AI 智点基础包'}（连续包月）`;
-      if (payerEl) payerEl.textContent = `${state.payerChannel}（${state.payerAccount} · ${state.payerName}）`;
+      if (payerEl) payerEl.textContent = `${state.payerChannel}（${state.payerName}）`;
       document.getElementById('change-payer-step1').style.display = 'block';
       document.getElementById('change-payer-step2').style.display = 'none';
       document.getElementById('cp-step1-btn').style.display = 'inline-block';
@@ -12745,30 +14012,33 @@
       document.getElementById('change-payer-step1').style.display = 'none';
       document.getElementById('cp-step1-btn').style.display = 'none';
       document.getElementById('change-payer-step2').style.display = 'block';
-      showToast('已立即解约原扣款人协议（当期不退、权益保留），请新扣款人使用支付宝扫码签约');
+      showToast('已立即解约原扣款人协议（当期不退、权益保留），请新扣款人扫码进入授权页并完成重签');
     }
 
-    function simulateNewPayerScanSign() {
+    function startChangePayerMobileScan() {
+      closeChangePayerModal();
+      openMobileSimulateModal('changePayer');
+    }
+
+    function finalizeChangePayerAfterMobileSign(signedChannel) {
       const oldName = state.payerName;
       const oldChannel = state.payerChannel;
-      const oldAccount = state.payerAccount;
 
-      const nextIsLiMing = !state.payerAccount.includes('139');
+      const nextIsLiMing = state.payerName !== '李明';
       state.payerName = nextIsLiMing ? '李明' : '王芳';
-      state.payerChannel = '支付宝';
-      state.payerAccount = nextIsLiMing ? '139****8866' : '136****6622';
+      state.payerChannel = signedChannel || '支付宝';
       state.subActive = true;
-      closeChangePayerModal();
+      syncProtocolStateToViews('SUB20261020098001', true, `${state.payerChannel}（${state.payerName}）`);
       updateUI();
 
       const { continuousUnitPrice, packTitle } = getPackPricing();
       const monthlyAmount = formatMoney(state.quotaSets * continuousUnitPrice);
       const productLabel = packTitle || 'AI 智点基础包';
 
-      const oldMsg = `您好，企业「香香的测试企业」订阅的「${productLabel}（连续包月）」已由管理员在管理后台发起「更换扣款人」，您原绑定的${oldChannel}（${oldAccount}）代扣协议已于今日立即解约（解约原因：企业更换扣款人，原扣款账号授权终止）。当期已生效权益不影响，下个周期起将不再从您的账户扣款。`;
-      const newMsg = `您好，您已扫码完成企业「香香的测试企业」订阅的「${productLabel}（连续包月）」代扣协议签署，当前已改签绑定您的${state.payerChannel}账户（${state.payerAccount}）。本次签约扣款 ¥0.00，将从下个计费周期（2026-11-20）起按期从您的账户自动扣款 ¥${monthlyAmount}/月。`;
+      const oldMsg = `您好，企业「香香的测试企业」订阅的「${productLabel}（连续包月）」已由管理员在管理后台发起「更换扣款人」，您原绑定的${oldChannel}代扣协议已于今日立即解约（解约原因：企业更换扣款人，原扣款授权终止）。当期已生效权益不影响，下个周期起将不再从您的账户扣款。`;
+      const newMsg = `您好，您已扫码完成企业「香香的测试企业」订阅的「${productLabel}（连续包月）」个人知情授权及${state.payerChannel}代扣协议签署（WPS 签约人：${state.payerName}）。本次签约扣款 ¥0.00，将从下个计费周期（2026-11-20）起按期从您的账户自动扣款 ¥${monthlyAmount}/月。`;
 
-      // 写入「用户通知」中心（站内消息 + 短信）
+      // 写入「用户通知」中心（站内消息 + 短信，不展示支付宝账号，仅展示WPS注册用户名称）
       const imFeed = document.getElementById('notify-im-feed');
       const smsList = document.querySelector('#page-notify .sms-list');
       if (imFeed) {
@@ -12779,7 +14049,7 @@
               <div class="im-bot-avatar">🧾</div>
               <div class="im-msg-card" style="border-color:#ffccc7;">
                 <div class="im-msg-card-header warn">
-                  <span>【原付款人 ${oldName} · ${oldAccount}】代扣协议已解约通知</span>
+                  <span>【原付款人 ${oldName}】代扣协议已解约通知</span>
                   <span style="font-size:10px;background:#ff4d4f;color:#fff;padding:1px 6px;border-radius:10px;">NEW</span>
                 </div>
                 <div class="im-msg-card-body">${oldMsg}</div>
@@ -12792,7 +14062,7 @@
               <div class="im-bot-avatar">🧾</div>
               <div class="im-msg-card" style="border-color:#bae0ff;">
                 <div class="im-msg-card-header">
-                  <span>【现付款人 ${state.payerName} · ${state.payerAccount}】账户改签成功通知</span>
+                  <span>【现付款人 ${state.payerName}】账户改签成功通知</span>
                   <span style="font-size:10px;background:#165dff;color:#fff;padding:1px 6px;border-radius:10px;">NEW</span>
                 </div>
                 <div class="im-msg-card-body">${newMsg}</div>
@@ -12806,14 +14076,14 @@
         smsList.insertAdjacentHTML('afterbegin', `
           <div class="sms-item-box notify-scene-item" data-scene="payer" style="border-color:#ffccc7;background:#fffafa;">
             <div class="sms-item-meta">
-              <span class="sms-tag fail">发送给原付款人（${oldName} · ${oldAccount}） · NEW</span>
+              <span class="sms-tag fail">发送给原付款人（${oldName}） · NEW</span>
               <span>刚刚 · 发件号 10690365</span>
             </div>
             <div class="sms-bubble">【WPS 365】${oldMsg}</div>
           </div>
           <div class="sms-item-box notify-scene-item" data-scene="payer" style="border-color:#bae0ff;background:#f7faff;">
             <div class="sms-item-meta">
-              <span class="sms-tag success">发送给现付款人（${state.payerName} · ${state.payerAccount}） · NEW</span>
+              <span class="sms-tag success">发送给现付款人（${state.payerName}） · NEW</span>
               <span>刚刚 · 发件号 10690365</span>
             </div>
             <div class="sms-bubble">【WPS 365】${newMsg}</div>
@@ -12821,15 +14091,31 @@
         `);
       }
       updateNotifyCounts(2);
-      filterNotifyScene('all');
 
-      document.getElementById('dual-old-head').textContent = `📩 原付款人（${oldName} · ${oldAccount}）`;
+      document.getElementById('dual-old-head').textContent = `📩 原付款人（${oldName}）`;
       document.getElementById('dual-old-body').innerHTML = `<div><strong>【协议已解约通知】</strong></div><div style="margin-top:4px;">${oldMsg}</div>`;
-      document.getElementById('dual-new-head').textContent = `📩 现付款人（${state.payerName} · ${state.payerAccount}）`;
+      document.getElementById('dual-new-head').textContent = `📩 现付款人（${state.payerName}）`;
       document.getElementById('dual-new-body').innerHTML = `<div><strong>【改签新账户通知】</strong></div><div style="margin-top:4px;">${newMsg}</div>`;
-      document.getElementById('payer-notify-result-modal').style.display = 'flex';
 
-      showToast(`已完成扫码重签并触发原/现付款人双端通知！`);
+      const protoNo = state.payerChannel === '微信支付' ? 'WXSUB20261231CHANGE01' : 'ALISUB20261231CHANGE01';
+      showLegalSnapshotReceiptModal({
+        title: `更换扣款人已完成（现签约人：${state.payerName}）`,
+        subtitle: '新扣款人已完成「H5 个人知情授权（快照留证） → 支付渠道重签」，并已触发双端通知',
+        pathDesc: '企业管理后台 · 更换扣款人信息（H5 授权页 → 原生重签）',
+        entOrder: '香香的测试企业 · SUB20261020098001',
+        productDesc: `${productLabel}（本次签约 ¥0.00 · 后续 ¥${monthlyAmount}/月）`,
+        wpsUserName: state.payerName,
+        channelName: state.payerChannel,
+        protocolNo: protoNo,
+        primaryAction: 'dualNotify',
+        primaryActionLabel: '查看原/现付款人双端通知'
+      });
+
+      showToast(`已完成授权快照留证与扫码重签，并触发原/现付款人双端通知！`);
+    }
+
+    function simulateNewPayerScanSign() {
+      startChangePayerMobileScan();
     }
 
     function closePayerNotifyResultModal() {
